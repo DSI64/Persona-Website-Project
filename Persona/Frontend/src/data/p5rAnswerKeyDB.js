@@ -49,7 +49,7 @@ const rawGuides = {
     key: "ryuji", name: "Ryuji Sakamoto", arcana: "Chariot", type: "conversation",
     ranks: {
       2: "1 * 1 t3", 3: "1 1 t1", 4: "2 1", 5: "2 1 2 t1", 6: "3 1 1 * * t3",
-      7: "2 1 t1", 8: "* 1 1 2 t2", 9: "1 3 2 1 t1"
+      7: "2 1", 8: "* 1 1 2 t2", 9: "1 3 2 1 t1"
     }
   },
   "p5-makoto": {
@@ -126,16 +126,16 @@ const rawGuides = {
     key: "hifumi", name: "Hifumi Togo", arcana: "Star", type: "conversation", romance: true,
     ranks: {
       2: "1 * 3", 3: "1 2 t1", 4: "3 2 t1", 5: "2 2 t2", 6: "2 3 t2", 7: "3 2", 7.5: "* 1 * *",
-      8: "3 * t1", "9A": "1 3 1 t3", "9R": "1 3 2 1 t3"
+      8: "3 *", "9A": "1 3 1 t3", "9R": "1 3 2 1 t3"
     }
   },
   "p5-mishima": {
-    key: "mishima", name: "Yuuki Mishima", arcana: "Moon", type: "mementos",
-    ranks: {}, note: "The rank route is gated by Mementos Requests; answer choices do not affect affinity progression."
+    key: "mishima", name: "Yuuki Mishima", arcana: "Moon", type: "conversation",
+    ranks: {}, note: "His hangout responses affect affinity, but rank availability is also gated by completing Mementos requests."
   },
   "p5-yoshida": {
-    key: "yoshida", name: "Toranosuke Yoshida", arcana: "Sun", type: "no-points",
-    ranks: {}, note: "The dialogue choices do not affect affinity progression. Focus on attending his speeches before the November cutoff."
+    key: "yoshida", name: "Toranosuke Yoshida", arcana: "Sun", type: "conversation",
+    ranks: {}, note: "Yoshida has affinity-relevant conversation choices. His Confidant becomes unavailable after November 13, so finish the route before then."
   },
   "p5-sae": {
     key: "automatic", name: "Sae Niijima", arcana: "Judgement", type: "automatic",
@@ -223,5 +223,5 @@ export const P5R_ANSWER_GUIDE_NOTES = {
   answerPositions: "Option numbers refer to the order displayed in the original in-game conversation. A star means any response is fine for affinity.",
   matchingArcana: "Carry one Persona matching the Confidant's Arcana when meeting them to receive the affinity bonus. The guide source describes this as approximately a 1.5× multiplier.",
   phoneCalls: "The phone follow-up answer is Royal-exclusive. It is shown separately from the main conversation sequence.",
-  source: "The complete answer-position sequences are cross-checked against the updated Apocanow Royal walkthrough; per-character detail and phone-call references link to RPG Site.",
+  source: "Per-character answer wording summaries, option positions, affinity values, and Royal phone follow-ups are cross-checked against the linked RPG Site Confidant guides.",
 };
