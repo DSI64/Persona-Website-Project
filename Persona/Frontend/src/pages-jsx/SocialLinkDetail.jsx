@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import { apiFetch } from "../api/api";
+import { P5R_LOCAL_ROSTER } from "../data/p5rLocalRoster";
+import ConfidantDialogue from "./components/ConfidantDialogue";
 import "../pages-css/SocialLinkDetail.css";
 
 export default function SocialLinkDetail() {
@@ -18,28 +20,30 @@ export default function SocialLinkDetail() {
       try {
         setLoading(true);
         setError("");
-
-        const data = await apiFetch(
-          `/api/social-links/${encodeURIComponent(id)}`,
-        );
+        const data = await apiFetch(`/api/social-links/${encodeURIComponent(id)}`);
+        const localFallback = P5R_LOCAL_ROSTER.find((link) => link.id === id);
+        const resolved = data || localFallback || null;
 
         if (!cancelled) {
-          setSocialLink(data);
+          setSocialLink(resolved);
+          if (!resolved) setError("Social link could not be found.");
         }
       } catch (err) {
+        const localFallback = P5R_LOCAL_ROSTER.find((link) => link.id === id);
         if (!cancelled) {
-          setSocialLink(null);
-          setError(err.message || "Social link could not be loaded.");
+          setSocialLink(localFallback || null);
+          setError(
+            localFallback
+              ? ""
+              : err.message || "Social link could not be loaded.",
+          );
         }
       } finally {
-        if (!cancelled) {
-          setLoading(false);
-        }
+        if (!cancelled) setLoading(false);
       }
     }
 
     loadSocialLink();
-
     return () => {
       cancelled = true;
     };
@@ -57,15 +61,13 @@ export default function SocialLinkDetail() {
     return (
       <div className="not-found-page">
         <h2>Social Link not found!</h2>
-
         {error && <p>{error}</p>}
-
-        <button onClick={() => navigate("/social-links")}>
-          Back to Roster
-        </button>
+        <button onClick={() => navigate("/social-links")}>Back to Roster</button>
       </div>
     );
   }
+
+  const isP5R = socialLink.game === "P5" || socialLink.game === "P5R";
 
   return (
     <div className="detail-page" data-game={socialLink.game}>
@@ -78,43 +80,28 @@ export default function SocialLinkDetail() {
       <div className="detail-container">
         <div className="detail-left-column">
           <div className="detail-image-box">
-            {socialLink.image?.includes("/") ||
-            socialLink.image?.includes(".") ? (
+            {socialLink.image?.includes("/") || socialLink.image?.includes(".") ? (
               <img src={socialLink.image} alt={socialLink.name} />
             ) : (
-              <span>{socialLink.image}</span>
+              <span>{socialLink.image || socialLink.name}</span>
             )}
           </div>
         </div>
 
         <div className="detail-right-column">
           <div className="ranks-header-wrap">
-            <span className="detail-arcana-tag">
-              {socialLink.arcana} Arcana
-            </span>
-
+            <span className="detail-arcana-tag">{socialLink.arcana} Arcana</span>
             <h1 className="detail-name">{socialLink.name}</h1>
-
             <p className="detail-subtitle">{socialLink.title}</p>
           </div>
 
           <div className="detail-bio-box">
             <ul className="detail-meta-list">
-              <li>
-                <strong>Game:</strong> {socialLink.game}
-              </li>
-
-              <li>
-                <strong>Availability:</strong> {socialLink.availability}
-              </li>
-
-              <li>
-                <strong>Requirements:</strong> {socialLink.requirements}
-              </li>
+              <li><strong>Game:</strong> {isP5R ? "Persona 5 Royal" : socialLink.game}</li>
+              <li><strong>Availability:</strong> {socialLink.availability}</li>
+              <li><strong>Requirements:</strong> {socialLink.requirements}</li>
             </ul>
-
             <hr className="detail-divider" />
-
             <div className="detail-bio-block">
               <h3>Biography</h3>
               <p>{socialLink.bio}</p>
@@ -122,6 +109,8 @@ export default function SocialLinkDetail() {
           </div>
         </div>
       </div>
+
+      {isP5R && <ConfidantDialogue socialLink={socialLink} />}
     </div>
   );
 }
