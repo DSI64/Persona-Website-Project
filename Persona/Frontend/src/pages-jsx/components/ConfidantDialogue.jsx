@@ -5,46 +5,78 @@ import {
   P5R_ANSWER_GUIDES,
   P5R_ANSWER_GUIDE_NOTES,
 } from "../../data/p5rAnswerKeyDB";
+import {
+  P5R_BEST_ANSWER_TEXT,
+  P5R_ANSWER_TEXT_NOTES,
+} from "../../data/p5rAnswerTextDB";
 import "../../pages-css/ConfidantDialogue.css";
 
 const getRankLabel = (key) => {
+  if (String(key) === "10A") return "Rank 10 — Friendship route";
+  if (String(key) === "10R") return "Rank 10 — Romance route";
   if (String(key).endsWith("A")) return "Rank 9 — Friendship";
   if (String(key).endsWith("R")) return "Rank 9 — Romance";
-  if (String(key).includes(".")) return `Extra scene after Rank ${String(key).split(".")[0]}`;
+  if (String(key).includes(".")) return `Additional scene after Rank ${String(key).split(".")[0]}`;
   return `Rank ${key}`;
 };
 
-function AnswerSequence({ sequence, phone = false }) {
-  if (!sequence) return null;
+function ChoiceList({ groups = [], phone = false }) {
+  if (!groups.length) return null;
 
-  const prompts = sequence.prompts || [];
   return (
-    <div className={phone ? "p5r-answer-sequence p5r-phone-sequence" : "p5r-answer-sequence"}>
-      {!phone && prompts.length > 0 && (
-        <ol className="p5r-prompt-answer-list">
-          {prompts.map((prompt) => (
-            <li key={prompt.prompt}>
-              <span className="p5r-prompt-label">Conversation prompt {prompt.prompt}</span>
-              {prompt.anyOptionWorks ? (
-                <strong className="p5r-any-answer">Any option works</strong>
-              ) : (
-                <strong className="p5r-best-answer">Choose option {prompt.recommendedOption}</strong>
-              )}
-            </li>
-          ))}
-        </ol>
-      )}
-      {phone && sequence.phoneOption && (
-        <div className="p5r-phone-answer">
-          <span>Royal phone follow-up</span>
-          <strong>Choose option {sequence.phoneOption}</strong>
-        </div>
-      )}
+    <div className={phone ? "p5r-choice-groups is-phone" : "p5r-choice-groups"}>
+      {groups.map((group, index) => {
+        const choices = group?.choices || [];
+        const scored = choices.filter((choice) => Number.isFinite(choice.points));
+        const bestPoints = scored.length ? Math.max(...scored.map((choice) => choice.points)) : null;
+
+        return (
+          <section className="p5r-choice-group" key={`${phone ? "phone" : "scene"}-${index}`}>
+            <div className="p5r-choice-group-heading">
+              <span>{phone ? "Phone response" : `Conversation choice ${index + 1}`}</span>
+              {phone && <span className="p5r-royal-tag">ROYAL</span>}
+            </div>
+            <ul className="p5r-choice-list">
+              {choices.map((choice, choiceIndex) => {
+                const isBest = choice.points !== null && choice.points !== undefined && choice.points === bestPoints;
+                const routeLabel = choice.route === "romance"
+                  ? "Romance route"
+                  : choice.route === "friendship"
+                    ? "Friendship route"
+                    : null;
+
+                return (
+                  <li className={`p5r-choice-option ${isBest ? "is-best" : ""}`} key={`${choice.option}-${choiceIndex}`}>
+                    <div className="p5r-choice-main">
+                      <span className="p5r-choice-quote">“{choice.text}”</span>
+                      <span className="p5r-choice-meta">
+                        <span className="p5r-option-number">Option {choice.option}</span>
+                        {choice.points !== null && choice.points !== undefined && (
+                          <span className={isBest ? "p5r-affinity-score is-best" : "p5r-affinity-score"}>
+                            +{choice.points} affinity
+                          </span>
+                        )}
+                        {routeLabel && <span className="p5r-route-label">{routeLabel}</span>}
+                        {choice.points === null && !routeLabel && <span className="p5r-any-choice">No score listed</span>}
+                      </span>
+                    </div>
+                    {isBest && <span className="p5r-best-tag">BEST</span>}
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        );
+      })}
     </div>
   );
 }
 
-function RankAnswerCard({ rankKey, sequence, label, description }) {
+function RankAnswerCard({ rankKey, textEntry, label, description }) {
+  const conversationGroups = textEntry?.conversation || [];
+  const phoneGroups = textEntry?.phone?.choices ? [textEntry.phone] : [];
+  const hasContent = conversationGroups.length > 0 || phoneGroups.length > 0;
+
   return (
     <div className="p5r-rank-answer-card">
       <div className="p5r-rank-answer-heading">
@@ -52,41 +84,66 @@ function RankAnswerCard({ rankKey, sequence, label, description }) {
           <span className="p5r-guide-kicker">{label || getRankLabel(rankKey)}</span>
           {description && <p>{description}</p>}
         </div>
-        <span className="p5r-answer-badge">ANSWER KEY</span>
+        <span className="p5r-answer-badge">ANSWER GUIDE</span>
       </div>
-      {sequence?.prompts?.length ? (
+
+      {conversationGroups.length > 0 && (
         <>
-          <h4>Conversation answers</h4>
-          <AnswerSequence sequence={sequence} />
+          <h4>Conversation choices</h4>
+          <ChoiceList groups={conversationGroups} />
         </>
-      ) : (
-        <p className="p5r-no-answer-text">There are no affinity-critical conversation answers for this stage. Any response is fine, or the stage progresses through the story.</p>
       )}
-      {sequence?.phoneOption ? (
+
+      {phoneGroups.length > 0 && (
         <>
-          <h4 className="p5r-phone-title">Royal phone call</h4>
-          <AnswerSequence sequence={sequence} phone />
+          <h4 className="p5r-phone-title">Royal phone follow-up</h4>
+          <ChoiceList groups={phoneGroups} phone />
         </>
-      ) : null}
+      )}
+
+      {!hasContent && (
+        <div className="p5r-special-answer-panel">
+          <strong>No affinity-critical response to select</strong>
+          <p>
+            This stage does not have a listed answer that changes Confidant affinity. Follow the story
+            requirement or choose the response you prefer.
+          </p>
+        </div>
+      )}
     </div>
   );
 }
 
+function getRouteEntry(textGuide, routeKey) {
+  const entry = textGuide?.[routeKey];
+  if (!entry) return null;
+  if (entry.conversation || entry.phone) return entry;
+  if (routeKey.endsWith("A")) return entry.friendship || null;
+  if (routeKey.endsWith("R")) return entry.romance || null;
+  return null;
+}
+
 export default function ConfidantDialogue({ socialLink }) {
-  const answerGuide = P5R_ANSWER_GUIDES[socialLink?.id];
-  const characterGuide = P5R_CONFIDANT_GUIDES[socialLink?.id];
+  const socialLinkId = socialLink?.id;
+  const answerGuide = P5R_ANSWER_GUIDES[socialLinkId];
+  const characterGuide = P5R_CONFIDANT_GUIDES[socialLinkId];
+  const answerText = P5R_BEST_ANSWER_TEXT[socialLinkId] || {};
   const [activeRank, setActiveRank] = useState(1);
 
   if (!answerGuide) return null;
 
-  const theme = characterGuide?.ranks?.find((item) => item.rank === activeRank)?.theme;
+  const theme = characterGuide?.ranks?.find((item) => Number(item.rank) === activeRank)?.theme;
   const rankKey = String(activeRank);
   const activeData = answerGuide.ranks[rankKey];
-  const friendshipData = answerGuide.ranks["9A"];
-  const romanceData = answerGuide.ranks["9R"];
-  const extraScene = answerGuide.ranks[`${activeRank}.5`];
+  const activeText = getRouteEntry(answerText, rankKey);
 
-  const isRankNine = activeRank === 9 && (friendshipData || romanceData);
+  const nineFriendship = getRouteEntry(answerText, "9A");
+  const nineRomance = getRouteEntry(answerText, "9R");
+  const tenFriendship = getRouteEntry(answerText, "10A");
+  const tenRomance = getRouteEntry(answerText, "10R");
+
+  const isRankNineSplit = activeRank === 9 && (nineFriendship || nineRomance);
+  const isRankTenSplit = activeRank === 10 && (tenFriendship || tenRomance);
   const progressionLabel = {
     automatic: "Automatic story progression",
     fusion: "Velvet Room fusion requests",
@@ -104,23 +161,23 @@ export default function ConfidantDialogue({ socialLink }) {
           <p className="p5r-guide-summary">{answerGuide.arcana} Arcana · {progressionLabel}</p>
         </div>
         <a className="p5r-full-guide-link" href={answerGuide.source} target="_blank" rel="noreferrer">
-          Full source guide ↗
+          Detailed source ↗
         </a>
       </div>
 
       <div className="p5r-answer-key-notice">
-        <strong>How to use this answer key</strong>
+        <strong>How to use this guide</strong>
         <p>
-          Each prompt is numbered in the order it appears in the game. Select the listed option number
-          in that conversation. “Any option works” means the answer does not affect affinity. Phone
-          answers are shown separately because they are Royal-exclusive.
+          Each answer is written as a concise paraphrase of the in-game response. The number beside it
+          is the exact option position to select. Green-highlighted answers give the highest affinity
+          for that question. Royal phone-call answers are shown separately.
         </p>
       </div>
 
       <div className="p5r-rank-selector">
         <div className="p5r-section-title">
           <h3>Choose a rank</h3>
-          <span>View the recommended answers for each rank</span>
+          <span>View the recommended responses for each rank</span>
         </div>
         <div className="p5r-rank-grid">
           {Array.from({ length: 10 }, (_, index) => index + 1).map((rank) => (
@@ -143,7 +200,7 @@ export default function ConfidantDialogue({ socialLink }) {
             <span className="p5r-guide-kicker">{getRankLabel(rankKey)}</span>
             <h3>{theme || (activeRank === 10 ? "Maximum Confidant Rank" : "Confidant story progression")}</h3>
           </div>
-          <span className="p5r-rank-type">{answerGuide.type === "conversation" ? "ANSWER KEY" : progressionLabel.toUpperCase()}</span>
+          <span className="p5r-rank-type">{answerGuide.type === "conversation" ? "ANSWER GUIDE" : progressionLabel.toUpperCase()}</span>
         </div>
 
         {answerGuide.note && <p className="p5r-rank-prompt">{answerGuide.note}</p>}
@@ -168,72 +225,75 @@ export default function ConfidantDialogue({ socialLink }) {
           </div>
         )}
 
-        {answerGuide.type === "mementos" && (
-          <div className="p5r-special-answer-panel">
-            <strong>Progression is tied to Mementos Requests</strong>
-            <p>Mishima's rank availability is gated by completing enough requests. Dialogue response selection does not determine his rank-up route.</p>
-          </div>
-        )}
-
         {answerGuide.type === "no-points" && (
           <div className="p5r-special-answer-panel">
             <strong>Choose whichever response you prefer</strong>
-            <p>Yoshida's dialogue options do not affect affinity. Attend his speeches and complete the Confidant before the November cutoff.</p>
+            <p>This stage has no affinity-critical answer. Follow the availability and story requirements in the character guide.</p>
           </div>
         )}
 
-        {answerGuide.type === "conversation" && activeRank === 1 && !answerGuide.intro && (
-          <div className="p5r-special-answer-panel">
-            <strong>Initial meeting / rank introduction</strong>
-            <p>The quick answer route begins at Rank 2 for this Confidant. Check the linked character guide for any affinity-relevant opening scene choices.</p>
-          </div>
-        )}
-
-        {answerGuide.type === "conversation" && answerGuide.intro && activeRank === 1 && (
-          <div className="p5r-special-answer-panel">
-            <strong>Opening conversation</strong>
-            <p>{answerGuide.intro}</p>
-          </div>
-        )}
-
-        {answerGuide.type === "conversation" && !isRankNine && activeData && (
-          <RankAnswerCard rankKey={rankKey} sequence={activeData} />
-        )}
-
-        {answerGuide.type === "conversation" && isRankNine && (
+        {answerGuide.type === "conversation" && isRankNineSplit && (
           <div className="p5r-romance-route-grid">
-            <RankAnswerCard rankKey="9A" label="Rank 9 — Friendship route" sequence={friendshipData} description="Use this sequence to keep the relationship platonic." />
-            <RankAnswerCard rankKey="9R" label="Rank 9 — Romance route" sequence={romanceData} description="Use this sequence to pursue the romantic relationship." />
+            {nineFriendship && (
+              <RankAnswerCard
+                rankKey="9A"
+                textEntry={nineFriendship}
+                label="Rank 9 — Friendship route"
+                description="Follow these choices to keep the relationship platonic."
+              />
+            )}
+            {nineRomance && (
+              <RankAnswerCard
+                rankKey="9R"
+                textEntry={nineRomance}
+                label="Rank 9 — Romance route"
+                description="Follow these choices to pursue the romantic relationship."
+              />
+            )}
           </div>
         )}
 
-        {answerGuide.type === "conversation" && activeRank !== 1 && activeRank !== 9 && activeRank !== 10 && !activeData && (
-          <div className="p5r-special-answer-panel">
-            <strong>No selectable answer route for this rank</strong>
-            <p>This stage is story-driven or has no affinity-critical choices in the answer route.</p>
+        {answerGuide.type === "conversation" && isRankTenSplit && (
+          <div className="p5r-romance-route-grid">
+            {tenFriendship && <RankAnswerCard rankKey="10A" textEntry={tenFriendship} label="Rank 10 — Friendship route" />}
+            {tenRomance && <RankAnswerCard rankKey="10R" textEntry={tenRomance} label="Rank 10 — Romance route" />}
           </div>
         )}
 
-        {extraScene && (
-          <RankAnswerCard
-            rankKey={`${activeRank}.5`}
-            label={`Additional scene after Rank ${activeRank}`}
-            sequence={extraScene}
-          />
+        {answerGuide.type === "conversation" && !isRankNineSplit && !isRankTenSplit && (activeText || activeData) && (
+          <RankAnswerCard rankKey={rankKey} textEntry={activeText} />
         )}
 
-        {activeRank === 10 && (
+        {answerGuide.type === "conversation" && !isRankNineSplit && !isRankTenSplit && !activeText && !activeData && (
           <div className="p5r-special-answer-panel">
-            <strong>Maximum rank</strong>
-            <p>Rank 10 completes this Confidant's standard cooperation route. Any final choices that do not affect affinity can be answered freely.</p>
+            <strong>
+              {socialLinkId === "p5-akechi" && activeRank >= 9
+                ? "Story-triggered progression"
+                : activeRank === 10
+                  ? "Maximum Confidant rank"
+                  : activeRank === 1
+                    ? "Opening story stage"
+                    : "No affinity-critical response to select"}
+            </strong>
+            <p>
+              {socialLinkId === "p5-akechi" && activeRank >= 9
+                ? "Akechi's final ranks advance through story events. Preserve the promise after the Cruiser Palace and choose to stop Maruki during the February 2 event to keep the intended Royal route."
+                : activeRank === 10
+                  ? "There is no further affinity rank to earn. Any remaining story responses can be selected freely."
+                  : activeRank === 1
+                    ? "This introduction does not have an affinity-critical answer. The guide begins with the first relevant Confidant conversation."
+                    : "This stage does not have a listed answer that changes Confidant affinity. Continue the story or choose the response you prefer."}
+            </p>
           </div>
         )}
       </article>
 
       <div className="p5r-guide-footnotes">
-        <p><strong>Matching Persona:</strong> Carry one Persona of the same Arcana when spending time with the Confidant to receive the affinity bonus.</p>
-        <p><strong>Important:</strong> The option numbers are the positions in the original game menu. This page uses concise labels rather than reproducing the game's copyrighted dialogue verbatim.</p>
-        <p><strong>Source:</strong> The complete answer-position route is cross-checked against the updated Royal walkthrough; open the character-specific source for detailed scene wording and additional notes.</p>
+        <p><strong>Affinity points:</strong> {P5R_ANSWER_TEXT_NOTES.points}</p>
+        <p><strong>Matching Persona:</strong> {P5R_ANSWER_GUIDE_NOTES.matchingArcana}</p>
+        <p><strong>Wording:</strong> {P5R_ANSWER_TEXT_NOTES.wording}</p>
+        <p><strong>Coverage:</strong> {P5R_ANSWER_TEXT_NOTES.coverage}</p>
+        <p><strong>Phone calls:</strong> {P5R_ANSWER_TEXT_NOTES.phone}</p>
       </div>
     </section>
   );
