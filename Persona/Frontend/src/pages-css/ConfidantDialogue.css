@@ -1,4 +1,4 @@
-/* Persona 5 Royal answer-guide layout */
+/* Persona 5 Royal confidant answer guide */
 .p5r-confidant-guide {
   --p5r-red: var(--p5-red, #d90016);
   width: 100%;
@@ -42,20 +42,33 @@
 .p5r-rank-type,
 .p5r-answer-badge { flex: 0 0 auto; padding: .35rem .55rem; border: 1px solid #666; color: #ddd; font-size: .65rem; font-weight: 900; letter-spacing: .1em; }
 .p5r-rank-prompt { margin: .5rem 0 1.25rem; color: #ccc; line-height: 1.5; }
-.p5r-rank-answer-card { margin-top: 1rem; padding: 1rem; background: #222; border: 1px solid #494949; }
+.p5r-rank-answer-card { min-width: 0; margin-top: 1rem; padding: 1rem; background: #222; border: 1px solid #494949; }
 .p5r-rank-answer-heading { align-items: flex-start; }
 .p5r-rank-answer-heading p { margin: .3rem 0 .6rem; color: #aaa; font-size: .85rem; }
-.p5r-rank-answer-card h4 { margin-top: .8rem; font-size: 1.1rem; }
-.p5r-prompt-answer-list { display: grid; gap: .55rem; list-style: none; margin: .65rem 0 0; padding: 0; }
-.p5r-prompt-answer-list li { display: flex; justify-content: space-between; align-items: center; gap: .8rem; padding: .65rem .75rem; background: #171717; border: 1px solid #3e3e3e; }
-.p5r-prompt-label { color: #c7c7c7; font-size: .9rem; }
-.p5r-best-answer { color: #b7e59b; white-space: nowrap; }
-.p5r-any-answer { color: #e6d28e; white-space: nowrap; }
+.p5r-rank-answer-card h4 { margin-top: .9rem; font-size: 1.1rem; }
+.p5r-choice-groups { display: grid; gap: .7rem; margin-top: .65rem; }
+.p5r-choice-group { padding: .75rem; background: #171717; border: 1px solid #3e3e3e; }
+.p5r-choice-group-heading { display: flex; align-items: center; justify-content: space-between; gap: .75rem; margin-bottom: .55rem; color: #e4e4e4; font-size: .78rem; font-weight: 850; letter-spacing: .08em; text-transform: uppercase; }
+.p5r-royal-tag { padding: .17rem .35rem; color: #ff8790; border: 1px solid #74333b; font-size: .62rem; }
+.p5r-choice-list { display: grid; gap: .45rem; list-style: none; padding: 0; margin: 0; }
+.p5r-choice-option { display: flex; align-items: center; justify-content: space-between; gap: .85rem; padding: .7rem .75rem; border: 1px solid #343434; background: #202020; }
+.p5r-choice-option.is-best { border-color: #507b48; background: #1d281d; }
+.p5r-choice-main { min-width: 0; display: grid; gap: .5rem; }
+.p5r-choice-quote { color: #f1f1f1; line-height: 1.45; }
+.p5r-choice-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
+.p5r-option-number,
+.p5r-affinity-score,
+.p5r-route-label,
+.p5r-any-choice { display: inline-flex; align-items: center; width: fit-content; padding: .22rem .45rem; border-radius: 2px; font-size: .72rem; font-weight: 850; }
+.p5r-option-number { color: #eee; background: #393939; border: 1px solid #5a5a5a; }
+.p5r-affinity-score { color: #e9dca5; background: #37311f; border: 1px solid #675b36; }
+.p5r-affinity-score.is-best { color: #c6efb9; background: #263d23; border-color: #507b48; }
+.p5r-route-label { color: #ffd0d5; background: #43252a; border: 1px solid #76434a; }
+.p5r-any-choice { color: #ccc; background: #303030; border: 1px solid #505050; }
+.p5r-best-tag { flex: 0 0 auto; color: #c6efb9; font-size: .65rem; font-weight: 950; letter-spacing: .12em; }
 .p5r-phone-title { color: #ff7782; }
-.p5r-phone-answer { display: flex; justify-content: space-between; gap: .8rem; padding: .7rem .75rem; background: #171717; border: 1px solid #63313a; }
-.p5r-phone-answer span { color: #c7c7c7; }
-.p5r-phone-answer strong { color: #b7e59b; }
 .p5r-no-answer-text { color: #bbb; line-height: 1.5; }
+.p5r-phone-fallback { margin-top: .8rem; padding: .7rem; color: #ffc2c8; background: #2a191c; border: 1px solid #63313a; font-size: .85rem; }
 .p5r-romance-route-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
 .p5r-fusion-request { display: grid; grid-template-columns: 1fr 1fr; gap: .45rem 1rem; max-width: 420px; margin-top: .9rem; padding: .85rem; background: #171717; border: 1px solid #444; }
 .p5r-fusion-request span { color: #aaa; font-size: .78rem; text-transform: uppercase; }
@@ -66,11 +79,9 @@
 @media (max-width: 760px) {
   .p5r-confidant-guide { padding: 1rem; }
   .p5r-guide-heading { flex-direction: column; }
-  .p5r-guide-meta { grid-template-columns: 1fr; }
   .p5r-rank-grid { grid-template-columns: repeat(5, minmax(34px, 1fr)); }
   .p5r-romance-route-grid { grid-template-columns: 1fr; }
-  .p5r-prompt-answer-list li,
-  .p5r-phone-answer { align-items: flex-start; flex-direction: column; }
+  .p5r-choice-option { align-items: flex-start; flex-direction: column; }
   .p5r-rank-answer-heading { flex-direction: column; }
   .p5r-answer-badge { align-self: flex-start; }
 }
