@@ -1,0 +1,16 @@
+/* FEMC labels on the Persona 3 Portable roster cards. */
+.femc-roster-badge {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  margin-top: 7px;
+  padding: 4px 8px;
+  border: 1px solid rgba(255, 143, 184, 0.55);
+  border-radius: 999px;
+  color: #ffd2e3;
+  background: rgba(255, 102, 153, 0.13);
+  font-size: 0.68rem;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: 0.035em;
+}
