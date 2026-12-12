@@ -1,4 +1,5 @@
 import { characterDB } from '../data/characterDB.js';
+import { p3pSharedSocialLinks } from "./p3pSharedSocialLinks.js";
 
 export const socialLinkDB = [
 // ==========================================
@@ -811,4 +812,5 @@ export const socialLinkDB = [
     availability: "Mon, Fri (Practice Building 1F)",
     requirements: "Must reach Rank 9 BEFORE Nov 17th to unlock 3rd Semester",
   }
+  ...p3pSharedSocialLinks,
 ];
