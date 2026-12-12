@@ -811,6 +811,6 @@ export const socialLinkDB = [
     bio: "A benevolent and deeply empathetic school counselor researching cognitive psychology. Driven by the devastating trauma of his fiancé's shattered mind, he genuinely believes that eradicating all pain, struggle, and hardship is the only path to human salvation. His story poses a profound philosophical dilemma about whether a perfect, sorrow-free reality is worth sacrificing free will, personal growth, and the truth.",
     availability: "Mon, Fri (Practice Building 1F)",
     requirements: "Must reach Rank 9 BEFORE Nov 17th to unlock 3rd Semester",
-  }
+  },
   ...p3pSharedSocialLinks,
 ];
