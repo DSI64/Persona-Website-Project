@@ -3,12 +3,7 @@ import { useNavigate } from "react-router-dom";
 import { apiFetch } from "../api/api";
 import { P5R_LOCAL_ROSTER } from "../data/p5rLocalRoster";
 import { P3_FEMC_EXCLUSIVE_IDS } from "../data/p3SocialLinkGuideDB";
-import {
-  P3_DUPLICATE_FEMC_PROFILE_IDS,
-  P3_SHARED_RELOAD_IDS,
-} from "../data/p3RouteMap";
 import "../pages-css/SocialLinks.css";
-import "../pages-css/SocialLinksFemcBadges.css";
 
 export default function SocialLinks() {
   const [socialLinks, setSocialLinks] = useState([]);
@@ -133,13 +128,6 @@ export default function SocialLinks() {
       <div className="roster-grid">
         {filteredLinks.length > 0 ? (
           filteredLinks.map((link) => {
-            const isFEMCExclusive = P3_FEMC_EXCLUSIVE_IDS.has(link.id);
-            const isSharedP3Character = P3_SHARED_RELOAD_IDS.has(link.id);
-            const femcLabel = isFEMCExclusive
-              ? "FEMC Exclusive"
-              : isSharedP3Character
-                ? "Reload + FEMC routes"
-                : null;
 
             return (
               <div
@@ -166,8 +154,6 @@ export default function SocialLinks() {
                 <div className="card-info">
                   <span className="card-arcana">{link.arcana}</span>
                   <h3 className="card-name">{link.name}</h3>
-                  {femcLabel && (
-                    <span className="femc-roster-badge">{femcLabel}</span>
                   )}
                 </div>
               </div>
