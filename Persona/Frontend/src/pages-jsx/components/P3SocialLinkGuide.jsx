@@ -30,8 +30,11 @@ function AnswerList({ answers = [] }) {
             key={`${answer.text}-${index}`}
           >
             <div className="p3-guide-answer-main">
-              <span className="p3-guide-answer-text">{answer.text}</span>
+              <span className="p3-guide-answer-text">“{answer.text}”</span>
               <div className="p3-guide-answer-meta">
+                {answer.option != null && (
+                  <span className="p3-guide-option">Option {answer.option}</span>
+                )}
                 {answer.route && (
                   <span className="p3-guide-route">{answer.route}</span>
                 )}
@@ -40,7 +43,7 @@ function AnswerList({ answers = [] }) {
                     +{answer.points} affinity
                   </span>
                 )}
-                {isBest && <span className="p3-guide-best">Best response</span>}
+                {isBest && <span className="p3-guide-best">BEST</span>}
                 {answer.points == null && !answer.route && (
                   <span className="p3-guide-no-points">Progression choice</span>
                 )}
@@ -61,32 +64,27 @@ function RouteGuideColumn({ guide, routeKind, selectedRank }) {
   const hasRankAnswers = rankGroups.some(
     (group) => Array.isArray(group.answers) && group.answers.length > 0,
   );
-  const routeTitle = isFEMC
-    ? "Persona 3 Portable"
-    : "Persona 3 Reload";
-  const protagonistLabel = isFEMC ? "Female MC · FEMC" : "Male MC";
 
   return (
     <section
       className={`p3-guide-route-column ${isFEMC ? "is-femc" : "is-reload"}`}
-      aria-label={`${routeTitle} ${protagonistLabel} answer guide`}
+      aria-label={`${isFEMC ? "Persona 3 Portable Female MC" : "Persona 3 Reload Male MC"} answer guide`}
     >
       <header className="p3-guide-route-header">
         <div>
-          <p className="p3-guide-route-kicker">{routeTitle}</p>
-          <h3>{protagonistLabel}</h3>
+          <span className="p3-guide-route-kicker">
+            {isFEMC ? "PERSONA 3 PORTABLE" : "PERSONA 3 RELOAD"}
+          </span>
+          <h3>{isFEMC ? "Female MC · FEMC" : "Male MC"}</h3>
         </div>
-        <span className="p3-guide-version-tag">
-          {isFEMC ? "FEMC ROUTE" : "RELOAD ROUTE"}
-        </span>
       </header>
 
       <div className="p3-guide-roster-note">
-        <strong>{isFEMC ? "FEMC route:" : "Male protagonist route:"}</strong>{" "}
+        <strong>{isFEMC ? "FEMC route" : "Male MC route"}:</strong>{" "}
         {guide.unlock}
       </div>
 
-      <div className="p3-guide-rank-panel">
+      <article className="p3-guide-rank-panel">
         <div className="p3-guide-rank-panel-head">
           <h4>
             {selectedRank === 1
@@ -103,31 +101,37 @@ function RouteGuideColumn({ guide, routeKind, selectedRank }) {
         ) : hasRankAnswers ? (
           <div className="p3-guide-groups">
             {rankGroups.map((group, index) => (
-              <article
+              <section
                 className="p3-guide-question"
                 key={`${group.prompt}-${index}`}
               >
                 <div className="p3-guide-question-title">
-                  <span>Conversation cue {index + 1}</span>
+                  <span>Conversation choice {index + 1}</span>
                   <h5>{group.prompt}</h5>
                 </div>
                 <AnswerList answers={group.answers || []} />
-              </article>
+              </section>
             ))}
           </div>
         ) : guide.noBonusRanks?.includes(selectedRank) ? (
-          <p className="p3-guide-empty">
-            This stage has no affinity-changing answer choices listed. You can
-            choose any response without losing bonus points.
-          </p>
+          <div className="p3-guide-special-answer">
+            <strong>No affinity-critical choice</strong>
+            <p>
+              This stage has no affinity-changing answer choices listed. You can
+              choose any response without losing bonus points.
+            </p>
+          </div>
         ) : (
-          <p className="p3-guide-empty">
-            No affinity-earning response is listed for this rank in the local
-            guide. Use the linked walkthrough for any additional scene details;
-            this panel does not guess at missing answers.
-          </p>
+          <div className="p3-guide-special-answer">
+            <strong>No verified answer listed</strong>
+            <p>
+              No affinity-earning response is listed for this rank in the local
+              guide. Check the linked walkthrough for additional scene details;
+              this panel does not guess at missing answers.
+            </p>
+          </div>
         )}
-      </div>
+      </article>
 
       {guide.special?.length > 0 && (
         <div className="p3-guide-special">
@@ -167,7 +171,7 @@ function RouteGuideColumn({ guide, routeKind, selectedRank }) {
         target="_blank"
         rel="noreferrer"
       >
-        Open detailed {isFEMC ? "FEMC" : "Reload"} answer guide ↗
+        Open {isFEMC ? "FEMC" : "Reload"} answer guide ↗
       </a>
     </section>
   );
@@ -177,16 +181,13 @@ export default function P3SocialLinkGuide({ socialLink }) {
   const [selectedRank, setSelectedRank] = useState(1);
   const isFEMCExclusive = P3_FEMC_EXCLUSIVE_IDS.has(socialLink.id);
 
-  // Normalize any old duplicated p3p-* shared profile URL back to its one
-  // canonical p3-* roster record. This keeps old bookmarks working after the
-  // duplicate records are removed from the database.
+  // Old duplicate P3P profile IDs are normalized to their one canonical P3
+  // character record, so existing bookmarks still show both routes together.
   const legacySharedEntry = Object.entries(P3_SHARED_FEMC_GUIDE_MAP).find(
     ([, femcGuideId]) => femcGuideId === socialLink.id,
   );
   const canonicalCharacterId = legacySharedEntry?.[0] || socialLink.id;
 
-  // Shared characters use their one existing roster record and show both
-  // protagonist routes side by side. FEMC-exclusive characters show one panel.
   const reloadGuide = isFEMCExclusive
     ? null
     : P3_SOCIAL_LINK_GUIDES[canonicalCharacterId] || null;
@@ -205,11 +206,6 @@ export default function P3SocialLinkGuide({ socialLink }) {
   if (!reloadGuide && !femcGuide) return null;
 
   const isSharedCharacter = Boolean(reloadGuide && femcGuide);
-  const headingLabel = isSharedCharacter
-    ? "SHARED CHARACTER · TWO PROTAGONIST ROUTES"
-    : isFEMCExclusive
-      ? "FEMC EXCLUSIVE SOCIAL LINK"
-      : "PERSONA 3 RELOAD · MALE MC";
 
   return (
     <section
@@ -218,28 +214,23 @@ export default function P3SocialLinkGuide({ socialLink }) {
     >
       <div className="p3-guide-header">
         <div>
-          <p className="p3-guide-eyebrow">PERSONA 3 · SOCIAL LINK ANSWER GUIDE</p>
+          <span className="p3-guide-eyebrow">
+            PERSONA 3 · SOCIAL LINK ANSWER GUIDE
+          </span>
           <h2>{socialLink.name}</h2>
-          <p className="p3-guide-subtitle">
-            {socialLink.arcana} Arcana <span>·</span> {headingLabel}
-          </p>
         </div>
-        <span className="p3-guide-main-tag">
-          {isSharedCharacter ? "RELOAD + FEMC" : isFEMCExclusive ? "FEMC" : "RELOAD"}
-        </span>
       </div>
 
       {isSharedCharacter && (
         <div className="p3-guide-shared-note">
-          This character appears in both routes. The character is listed once;
-          use the two columns below to compare the Male MC / Reload answers
-          with the Female MC / Portable answers.
+          This character appears in both games. Select a rank once to compare
+          the Male MC and FEMC answers side by side.
         </div>
       )}
       {isFEMCExclusive && (
         <div className="p3-guide-shared-note is-exclusive">
           This Social Link is exclusive to the Female Protagonist in Persona 3
-          Portable. There is no matching Male MC / Reload route for this character.
+          Portable. There is no matching Male MC / Reload route.
         </div>
       )}
 
@@ -261,26 +252,30 @@ export default function P3SocialLinkGuide({ socialLink }) {
         </div>
       </div>
 
-      <div className="p3-guide-rank-heading">
-        <h3>Choose a rank</h3>
-        <span>The same rank is selected for both route columns.</span>
-      </div>
-      <div className="p3-guide-rank-tabs" role="tablist" aria-label="Social Link ranks">
-        {RANKS.map((rank) => (
-          <button
-            key={rank}
-            type="button"
-            role="tab"
-            aria-selected={selectedRank === rank}
-            className={selectedRank === rank ? "active" : ""}
-            onClick={() => setSelectedRank(rank)}
-          >
-            {rank}
-          </button>
-        ))}
+      <div className="p3-guide-rank-selector">
+        <div className="p3-guide-section-heading">
+          <h3>Choose a rank</h3>
+          <span>The selected rank applies to both route columns.</span>
+        </div>
+        <div className="p3-guide-rank-tabs" role="tablist" aria-label="Social Link ranks">
+          {RANKS.map((rank) => (
+            <button
+              key={rank}
+              type="button"
+              role="tab"
+              aria-selected={selectedRank === rank}
+              className={selectedRank === rank ? "active" : ""}
+              onClick={() => setSelectedRank(rank)}
+            >
+              {rank}
+            </button>
+          ))}
+        </div>
       </div>
 
-      <div className={`p3-guide-route-grid${isSharedCharacter ? " is-shared" : " is-single"}`}>
+      <div
+        className={`p3-guide-route-grid${isSharedCharacter ? " is-shared" : " is-single"}`}
+      >
         {reloadGuide && (
           <RouteGuideColumn
             guide={reloadGuide}
@@ -295,12 +290,6 @@ export default function P3SocialLinkGuide({ socialLink }) {
             selectedRank={selectedRank}
           />
         )}
-      </div>
-
-      <div className="p3-guide-footnote">
-        <strong>Note:</strong> Rank panels show the answers recorded for that
-        route. Phone calls and special progression requirements are kept inside
-        their matching route column so the two versions never get mixed up.
       </div>
     </section>
   );
