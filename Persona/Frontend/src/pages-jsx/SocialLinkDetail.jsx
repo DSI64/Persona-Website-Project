@@ -3,12 +3,12 @@ import { useParams, useNavigate } from "react-router-dom";
 import { apiFetch } from "../api/api";
 import { P5R_LOCAL_ROSTER } from "../data/p5rLocalRoster";
 import ConfidantDialogue from "./components/ConfidantDialogue";
+import P3SocialLinkGuide from "./components/P3SocialLinkGuide";
 import "../pages-css/SocialLinkDetail.css";
 
 export default function SocialLinkDetail() {
   const { id } = useParams();
   const navigate = useNavigate();
-
   const [socialLink, setSocialLink] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
@@ -23,7 +23,6 @@ export default function SocialLinkDetail() {
         const data = await apiFetch(`/api/social-links/${encodeURIComponent(id)}`);
         const localFallback = P5R_LOCAL_ROSTER.find((link) => link.id === id);
         const resolved = data || localFallback || null;
-
         if (!cancelled) {
           setSocialLink(resolved);
           if (!resolved) setError("Social link could not be found.");
@@ -32,11 +31,7 @@ export default function SocialLinkDetail() {
         const localFallback = P5R_LOCAL_ROSTER.find((link) => link.id === id);
         if (!cancelled) {
           setSocialLink(localFallback || null);
-          setError(
-            localFallback
-              ? ""
-              : err.message || "Social link could not be loaded.",
-          );
+          setError(localFallback ? "" : err.message || "Social link could not be loaded.");
         }
       } finally {
         if (!cancelled) setLoading(false);
@@ -68,6 +63,14 @@ export default function SocialLinkDetail() {
   }
 
   const isP5R = socialLink.game === "P5" || socialLink.game === "P5R";
+  const isP3 = socialLink.game === "P3" || socialLink.game === "P3P";
+  const gameLabel = isP5R
+    ? "Persona 5 Royal"
+    : socialLink.game === "P3P"
+      ? "Persona 3 Portable · Female MC"
+      : socialLink.game === "P3"
+        ? "Persona 3 Reload · Male MC"
+        : socialLink.game;
 
   return (
     <div className="detail-page" data-game={socialLink.game}>
@@ -76,7 +79,6 @@ export default function SocialLinkDetail() {
           ← Back to Roster
         </button>
       </div>
-
       <div className="detail-container">
         <div className="detail-left-column">
           <div className="detail-image-box">
@@ -87,17 +89,15 @@ export default function SocialLinkDetail() {
             )}
           </div>
         </div>
-
         <div className="detail-right-column">
           <div className="ranks-header-wrap">
             <span className="detail-arcana-tag">{socialLink.arcana} Arcana</span>
             <h1 className="detail-name">{socialLink.name}</h1>
             <p className="detail-subtitle">{socialLink.title}</p>
           </div>
-
           <div className="detail-bio-box">
             <ul className="detail-meta-list">
-              <li><strong>Game:</strong> {isP5R ? "Persona 5 Royal" : socialLink.game}</li>
+              <li><strong>Game:</strong> {gameLabel}</li>
               <li><strong>Availability:</strong> {socialLink.availability}</li>
               <li><strong>Requirements:</strong> {socialLink.requirements}</li>
             </ul>
@@ -109,8 +109,8 @@ export default function SocialLinkDetail() {
           </div>
         </div>
       </div>
-
       {isP5R && <ConfidantDialogue socialLink={socialLink} />}
+      {isP3 && <P3SocialLinkGuide socialLink={socialLink} />}
     </div>
   );
 }
