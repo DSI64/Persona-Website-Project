@@ -1,5 +1,5 @@
 .p3-guide-wrap {
-  width: min(1180px, calc(100% - 40px));
+  width: min(1380px, calc(100% - 40px));
   margin: 42px auto 64px;
   padding: clamp(20px, 3vw, 34px);
   color: #edf3f5;
@@ -10,21 +10,24 @@
 }
 
 .p3-guide-header,
+.p3-guide-route-header,
 .p3-guide-rank-heading,
 .p3-guide-rank-panel-head,
-.p3-guide-source-row {
+.p3-guide-section-heading {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
 }
 
-.p3-guide-eyebrow {
+.p3-guide-eyebrow,
+.p3-guide-route-kicker {
   margin: 0 0 7px;
   color: #83c9d9;
   font-size: 0.72rem;
   font-weight: 800;
   letter-spacing: 0.16em;
+  text-transform: uppercase;
 }
 
 .p3-guide-header h2 {
@@ -41,11 +44,12 @@
 
 .p3-guide-subtitle span { padding: 0 5px; color: #7296a3; }
 
+.p3-guide-main-tag,
 .p3-guide-version-tag,
-.p3-guide-route,
 .p3-guide-rank-tag {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   border-radius: 999px;
   padding: 6px 10px;
   font-size: 0.69rem;
@@ -54,28 +58,20 @@
   white-space: nowrap;
 }
 
-.p3-guide-version-tag.reload { background: #24485a; color: #a8e7f7; }
-.p3-guide-version-tag.femc { background: #61334f; color: #ffc2dd; }
-
-.p3-guide-roster-note,
-.p3-guide-option-warning,
-.p3-guide-note,
-.p3-guide-special,
-.p3-guide-rank-panel,
-.p3-guide-phone-card {
-  border: 1px solid rgba(174, 203, 213, 0.18);
-  border-radius: 12px;
-}
-
-.p3-guide-roster-note {
-  margin-top: 22px;
+.p3-guide-main-tag { background: #24485a; color: #a8e7f7; }
+.p3-guide-shared-note {
+  margin-top: 20px;
   padding: 13px 15px;
   color: #dce8ec;
   background: rgba(75, 122, 139, 0.15);
-  line-height: 1.5;
+  border: 1px solid rgba(131, 201, 217, 0.28);
+  border-radius: 11px;
+  line-height: 1.55;
 }
-
-.p3-guide-roster-note strong { color: #9de0ef; }
+.p3-guide-shared-note.is-exclusive {
+  background: rgba(196, 83, 137, 0.12);
+  border-color: rgba(255, 143, 190, 0.32);
+}
 
 .p3-guide-note-grid {
   display: grid;
@@ -83,32 +79,26 @@
   gap: 12px;
   margin-top: 12px;
 }
-
+.p3-guide-note,
+.p3-guide-rank-panel,
+.p3-guide-special,
+.p3-guide-phone-card {
+  border: 1px solid rgba(174, 203, 213, 0.18);
+  border-radius: 12px;
+}
 .p3-guide-note { padding: 14px 15px; background: rgba(255, 255, 255, 0.035); }
 .p3-guide-note strong { color: #fff; font-size: 0.9rem; }
 .p3-guide-note p { margin: 6px 0 0; color: #b8c9cf; font-size: 0.86rem; line-height: 1.55; }
 
-.p3-guide-option-warning {
-  margin-top: 12px;
-  padding: 13px 15px;
-  color: #e4d7b4;
-  background: rgba(150, 116, 52, 0.12);
-  font-size: 0.84rem;
-  line-height: 1.55;
-}
-
-.p3-guide-rank-heading { margin: 28px 0 12px; }
-.p3-guide-rank-heading h3,
-.p3-guide-special h3 { margin: 0; color: #fff; font-size: 1.12rem; }
+.p3-guide-rank-heading { margin: 26px 0 12px; }
+.p3-guide-rank-heading h3 { margin: 0; color: #fff; font-size: 1.12rem; }
 .p3-guide-rank-heading > span { color: #9db2ba; font-size: 0.78rem; text-align: right; }
-
 .p3-guide-rank-tabs {
   display: grid;
   grid-template-columns: repeat(10, minmax(0, 1fr));
   gap: 7px;
-  margin-bottom: 12px;
+  margin-bottom: 16px;
 }
-
 .p3-guide-rank-tabs button {
   min-height: 42px;
   border: 1px solid rgba(182, 211, 220, 0.25);
@@ -120,73 +110,113 @@
   cursor: pointer;
   transition: background 150ms ease, border-color 150ms ease, transform 150ms ease;
 }
-
 .p3-guide-rank-tabs button:hover { border-color: #80c8da; transform: translateY(-1px); }
 .p3-guide-rank-tabs button.active { color: #10232c; background: #9bddec; border-color: #9bddec; }
 
-.p3-guide-rank-panel { padding: 18px; background: rgba(255, 255, 255, 0.025); }
-.p3-guide-rank-panel-head { justify-content: flex-start; margin-bottom: 13px; }
+.p3-guide-route-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 18px;
+}
+.p3-guide-route-grid.is-single { grid-template-columns: minmax(0, 1fr); }
+.p3-guide-route-column {
+  min-width: 0;
+  padding: 17px;
+  background: rgba(10, 20, 27, 0.48);
+  border: 1px solid rgba(131, 201, 217, 0.3);
+  border-top: 4px solid #46a9cf;
+  border-radius: 14px;
+}
+.p3-guide-route-column.is-femc {
+  border-color: rgba(255, 143, 190, 0.3);
+  border-top-color: #f47eae;
+}
+.p3-guide-route-kicker { color: #80cce5; margin-bottom: 4px; }
+.p3-guide-route-column.is-femc .p3-guide-route-kicker { color: #ff9fc5; }
+.p3-guide-route-header h3 { margin: 0; color: #fff; font-size: 1.35rem; }
+.p3-guide-version-tag { color: #b5e9f7; background: rgba(70, 169, 207, 0.17); }
+.p3-guide-route-column.is-femc .p3-guide-version-tag { color: #ffc5dc; background: rgba(244, 126, 174, 0.15); }
+.p3-guide-roster-note {
+  margin: 14px 0;
+  padding: 12px 13px;
+  color: #dce8ec;
+  background: rgba(75, 122, 139, 0.13);
+  border-radius: 9px;
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+.p3-guide-route-column.is-femc .p3-guide-roster-note { background: rgba(196, 83, 137, 0.12); }
+.p3-guide-roster-note strong { color: #9de0ef; }
+.p3-guide-route-column.is-femc .p3-guide-roster-note strong { color: #ffb4d1; }
+
+.p3-guide-rank-panel { padding: 15px; background: rgba(255, 255, 255, 0.025); }
+.p3-guide-rank-panel-head { justify-content: flex-start; margin-bottom: 13px; flex-wrap: wrap; }
 .p3-guide-rank-panel-head h4 { margin: 0; color: #fff; font-size: 1rem; }
 .p3-guide-rank-tag { background: rgba(131, 201, 217, 0.15); color: #a8e7f7; }
 .p3-guide-empty { margin: 0; color: #b6c8cf; font-size: 0.9rem; line-height: 1.6; }
 .p3-guide-groups { display: grid; gap: 13px; }
-
 .p3-guide-question {
   overflow: hidden;
   border: 1px solid rgba(174, 203, 213, 0.15);
   border-radius: 10px;
-  background: rgba(4, 12, 17, 0.18);
+  background: rgba(255, 255, 255, 0.025);
 }
-
-.p3-guide-question-title { padding: 12px 14px 9px; border-bottom: 1px solid rgba(174, 203, 213, 0.12); }
-.p3-guide-question-title > span { display: block; margin-bottom: 4px; color: #84c9d9; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; }
-.p3-guide-question-title h5 { margin: 0; color: #f5f8f9; font-size: 0.94rem; }
-
-.p3-guide-answer-list { display: grid; gap: 7px; margin: 0; padding: 12px 14px 14px; list-style: none; }
-.p3-guide-answer { padding-left: 0; color: #b7c8cf; }
-.p3-guide-answer-main { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; }
-.p3-guide-answer-text { color: #e4edf0; line-height: 1.5; }
-.p3-guide-answer-meta { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; flex: 0 0 auto; }
+.p3-guide-question-title { padding: 11px 12px 8px; }
+.p3-guide-question-title span { color: #81c7d8; font-size: 0.69rem; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; }
+.p3-guide-question-title h5 { margin: 5px 0 0; color: #fff; font-size: 0.92rem; line-height: 1.4; }
+.p3-guide-route-column.is-femc .p3-guide-question-title span { color: #ff9fc5; }
+.p3-guide-answer-list { display: grid; gap: 7px; margin: 0; padding: 0 9px 10px; list-style: none; }
+.p3-guide-answer {
+  padding: 9px 10px;
+  border: 1px solid rgba(174, 203, 213, 0.12);
+  border-radius: 8px;
+  background: rgba(8, 16, 22, 0.34);
+}
+.p3-guide-answer.is-best { border-color: rgba(115, 205, 157, 0.45); background: rgba(52, 139, 100, 0.12); }
+.p3-guide-answer-main { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.p3-guide-answer-text { color: #e8eff1; font-size: 0.85rem; line-height: 1.45; }
+.p3-guide-answer-meta { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 5px; flex-shrink: 0; }
 .p3-guide-points,
 .p3-guide-best,
-.p3-guide-no-points {
-  display: inline-flex;
-  align-items: center;
-  border-radius: 999px;
-  padding: 4px 8px;
-  font-size: 0.69rem;
-  font-weight: 800;
-  white-space: nowrap;
+.p3-guide-route,
+.p3-guide-no-points { padding: 3px 7px; border-radius: 999px; font-size: 0.67rem; font-weight: 800; white-space: nowrap; }
+.p3-guide-points { color: #b9cbd1; background: rgba(151, 178, 188, 0.12); }
+.p3-guide-answer.is-best .p3-guide-points { color: #a9f0c8; background: rgba(69, 165, 112, 0.18); }
+.p3-guide-best { color: #a9f0c8; background: rgba(69, 165, 112, 0.2); }
+.p3-guide-route { color: #ffcf88; background: rgba(180, 132, 58, 0.16); }
+.p3-guide-no-points { color: #bdcbd0; background: rgba(151, 178, 188, 0.1); }
+
+.p3-guide-special { margin-top: 14px; padding: 14px; background: rgba(255, 255, 255, 0.025); }
+.p3-guide-special h4,
+.p3-guide-section-heading h4 { margin: 0; color: #fff; font-size: 0.95rem; }
+.p3-guide-special ul { margin: 9px 0 0; padding-left: 18px; color: #c0d0d5; font-size: 0.84rem; line-height: 1.55; }
+.p3-guide-phone-section { margin-top: 16px; }
+.p3-guide-section-heading { align-items: baseline; margin-bottom: 10px; }
+.p3-guide-section-heading span { color: #9db2ba; font-size: 0.72rem; text-align: right; }
+.p3-guide-phone-list { display: grid; gap: 10px; }
+.p3-guide-phone-card { padding: 12px; background: rgba(255, 255, 255, 0.025); }
+.p3-guide-phone-date { color: #8ed2e3; font-size: 0.72rem; font-weight: 850; letter-spacing: 0.08em; text-transform: uppercase; }
+.p3-guide-route-column.is-femc .p3-guide-phone-date { color: #ff9fc5; }
+.p3-guide-phone-card h5 { margin: 5px 0 10px; color: #fff; font-size: 0.88rem; }
+.p3-guide-phone-card .p3-guide-answer-list { padding: 0; }
+.p3-guide-source-link { display: inline-flex; margin-top: 14px; color: #91d9eb; font-size: 0.82rem; font-weight: 800; text-decoration: none; }
+.p3-guide-route-column.is-femc .p3-guide-source-link { color: #ffadd0; }
+.p3-guide-source-link:hover { text-decoration: underline; }
+.p3-guide-footnote { margin-top: 18px; color: #9db2ba; font-size: 0.78rem; line-height: 1.55; }
+.p3-guide-footnote strong { color: #d8e5e9; }
+
+@media (max-width: 980px) {
+  .p3-guide-route-grid { grid-template-columns: minmax(0, 1fr); }
 }
-.p3-guide-points { color: #c4d5da; background: #2c414a; }
-.p3-guide-best { color: #102d24; background: #9de3bd; }
-.p3-guide-no-points { color: #e9d8a7; background: rgba(150, 116, 52, 0.18); }
-.p3-guide-route { color: #e4c1f7; background: rgba(140, 89, 175, 0.2); }
-.p3-guide-answer.is-best .p3-guide-answer-text { color: #fff; font-weight: 750; }
-
-.p3-guide-special { margin-top: 20px; padding: 16px 18px; background: rgba(137, 96, 158, 0.11); }
-.p3-guide-special ul { margin: 10px 0 0; padding-left: 19px; color: #d8cde0; line-height: 1.6; }
-.p3-guide-special li + li { margin-top: 5px; }
-.p3-guide-phone-section { margin-top: 26px; }
-.p3-guide-phone-section .p3-guide-rank-heading { margin-top: 0; }
-.p3-guide-phone-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-.p3-guide-phone-card { padding: 14px; background: rgba(255, 255, 255, 0.03); }
-.p3-guide-phone-date { color: #89d0df; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
-.p3-guide-phone-card h4 { margin: 7px 0 0; color: #f5f8f9; font-size: 0.9rem; }
-.p3-guide-phone-card .p3-guide-answer-list { padding-left: 22px; padding-bottom: 0; }
-
-.p3-guide-source-row { margin-top: 22px; padding-top: 16px; border-top: 1px solid rgba(174, 203, 213, 0.17); color: #aebfc5; font-size: 0.8rem; line-height: 1.5; }
-.p3-guide-source-row a { color: #9bddec; font-weight: 800; text-decoration: none; white-space: nowrap; }
-.p3-guide-source-row a:hover { text-decoration: underline; }
-
-@media (max-width: 700px) {
-  .p3-guide-wrap { width: calc(100% - 22px); margin: 26px auto 40px; padding: 17px; }
-  .p3-guide-header { align-items: flex-start; }
-  .p3-guide-note-grid, .p3-guide-phone-list { grid-template-columns: 1fr; }
+@media (max-width: 640px) {
+  .p3-guide-wrap { width: min(100% - 20px, 1380px); padding: 16px; margin-top: 24px; }
+  .p3-guide-header, .p3-guide-route-header { align-items: flex-start; }
+  .p3-guide-note-grid { grid-template-columns: 1fr; }
   .p3-guide-rank-tabs { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-  .p3-guide-rank-heading { align-items: flex-start; flex-direction: column; gap: 5px; }
-  .p3-guide-rank-heading > span { text-align: left; }
+  .p3-guide-route-column { padding: 12px; }
   .p3-guide-answer-main { display: block; }
-  .p3-guide-answer-meta { justify-content: flex-start; margin-top: 6px; }
-  .p3-guide-source-row { align-items: flex-start; flex-direction: column; }
+  .p3-guide-answer-meta { justify-content: flex-start; margin-top: 7px; }
+  .p3-guide-section-heading { display: block; }
+  .p3-guide-section-heading span { display: block; margin-top: 4px; text-align: left; }
 }
