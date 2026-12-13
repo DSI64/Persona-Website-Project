@@ -386,125 +386,99 @@ const completeP4GRanks = (id, rankEntries) => {
 // Chie — rank numbers in this table are the destination rank shown in the UI.
 completeP4GRanks("P4G-chie", {
   1: { note: "The Chariot link begins automatically on April 18." },
-  2: { groups: [group("Still, now’s the time to train, right?", [answer("Right.", 3)]), group("...No?", [answer("I’m cool with it.", 3), answer("I guess so…", 2)])] },
-  3: { groups: [group("But me, I totally lose it! Kinda funny, huh?", [answer("It’s cute.", 3, null, "Courage Level 3"), answer("It’s very feminine.", 3), answer("It’s hilarious.", 2)])] },
-  4: { groups: [group("W-well...", [answer("Quit bragging on her.", 3, null, "Courage Level 3"), answer("None of your business.", 2)]), group("What should you do?", [answer("Hold Chie’s hand.", 3, null, "Courage Level 3"), answer("Crack a joke.", 3), answer("Badmouth Takeshi.", 2)])] },
-  5: { groups: [group("Mmm… The meat and rice just flow through my veins...", [answer("You look so happy.", 3), answer("Looks delicious.", 3), answer("Wolfing it down, huh?", 3)]), group("I hope she’s not straining herself. Makes you worry, huh?", [answer("I’ll look out for her.", 3), answer("I worry more for you.", 3), answer("Yukiko isn’t that weak.", 3)])] },
-  6: { groups: [group("What cowards, ganging up on the weak like that!", [answer("Exactly.", 3)]), group("We’ll grab ‘em and make them apologize! Right?", [answer("Of course.", 3)])] },
-  7: { groups: [group("Things aren’t looking good…", [answer("Either Option (option 1 requires Level 4 Courage)", null)]), group("I charged in by myself… Caused you trouble...", [answer("It’s not trouble.", 2)])] },
-  8: { groups: [group("I feel like I missed the point...", [answer("That’s the first step.", 3), answer("There’s still time.", 3), answer("It’s hard to face yourself.", 3)])] },
-  9: { routeNote: "This is the friendship/romance decision. The romantic route asks Chie to become your girlfriend; the friendship route keeps the bond as teammates.", groups: [group("Things aren’t looking good…", [answer("Any Option is Fine", null)]), group("...was that stupid of me?", [answer("You protected that kid.", 3), answer("It all turned out okay.", 3)]), group("What to do?", [answer("Will you be my girlfriend?", null, "Romance route"), answer("I’m counting on you.", null, "Friendship route")])] },
-  10: { routeNote: "The final scene differs by the choice made at Rank 9.", groups: [group("Romance: If Chie is your girlfriend — Oh w-well, how did the room you had back home look?", [answer("It was messier.", 3, "Romance route"), answer("It was about the same.", 3, "Romance route")]), group("Romance: If Chie is your girlfriend — I was thinking… maybe both of us together…", [answer("That sounds good.", 3, "Romance route")]), group("Romance: If Chie is your girlfriend — What should you do?", [answer("Either Option", null, "Romance route")]), group("Romance: If Chie is your girlfriend — Wh-what am I saying…?", [answer("Either Option", null, "Romance route")]), group("Friendship: if you’re not dating — We are always teammates… that’s it!", [answer("Certainly!", null, "Friendship route"), answer("We can be more than that.", null, "Friendship route")])] },
+  2: { groups: [group("Chie suggests training together", [answer("Agree to train", 3)]), group("Chie checks whether you are okay with the plan", [answer("Say you are fine with it", 3), answer("Give a hesitant agreement", 2)])] },
+  3: { groups: [group("Chie jokes about her temper", [answer("Say her temper is endearing", 3, null, "Courage Level 3"), answer("Describe it as girlish", 3), answer("Laugh at the situation", 2)])] },
+  4: { groups: [group("A classmate boasts about Yukiko", [answer("Challenge the bragging", 3, null, "Courage Level 3"), answer("Say the matter is private", 2)]), group("Chie considers her next move", [answer("Take her hand", 3, null, "Courage Level 3"), answer("Use humor to ease things", 3), answer("Insult the other student", 2)])] },
+  5: { groups: [group("Chie reacts to the food", [answer("Praise the meal", 3), answer("Say it looks tasty", 3), answer("Playfully tease her appetite", 3)]), group("Chie worries about Yukiko", [answer("Offer to watch out for Yukiko", 3), answer("Say Chie is the one you worry about", 3), answer("Reassure her that Yukiko can handle herself", 3)])] },
+  6: { groups: [group("Chie objects to people who target the weak", [answer("Support her view", 3)]), group("Chie wants the bullies to apologize", [answer("Agree to help make that happen", 3)])] },
+  7: { groups: [group("Chie asks about the trouble you went through", [answer("Either response is acceptable", null)]), group("Chie thanks you for helping", [answer("Tell her it was no trouble", 2)])] },
+  8: { groups: [group("Chie reflects on learning to protect others", [answer("Encourage her to keep growing", 3), answer("Tell her she has already made progress", 3), answer("Remind her that changing yourself is difficult", 3)])] },
+  9: { routeNote: "This is the friendship/romance decision. The romantic route asks Chie to become your girlfriend; the friendship route keeps the bond as teammates.", groups: [group("Chie asks what your relationship should be", [answer("Ask her to be your girlfriend", null, "Romance route"), answer("Reaffirm your bond as teammates", null, "Friendship route")])] },
+  10: { routeNote: "The final scene differs by the choice made at Rank 9.", groups: [group("Romance route — Chie talks about sharing a room", [answer("Say your old room was messier", 3, "Romance route"), answer("Say it was about the same", 3, "Romance route")]), group("Romance route — Chie imagines living together", [answer("Respond positively to the idea", 3, "Romance route")]), group("Friendship route", [answer("Reaffirm the teammate relationship", null, "Friendship route"), answer("Say your relationship could become something more", null, "Friendship route")] )] },
 });
 
 // Yosuke
 completeP4GRanks("P4G-yosuke", {
   1: { note: "The Magician link begins automatically through the story on April 16." },
-  2: { groups: [group("Sorry about that. You know me, I’m infamous around here.", [answer("It must be tough.", 3)])] },
-  3: { groups: [group("Wait a minute… Am I starting to sound like Teddie?", [answer("Hmm, you’re looking hairier.", 3), answer("Teddie’s cute.", 2)]), group("Looks like someone got my address. I get a lot of spam.", [answer("Any Answer", null)])] },
-  4: { groups: [group("Phew, I’m beat… I am not the complaints department...", [answer("You’re incredible.", 3), answer("Don’t strain yourself.", 2), answer("That must be hard.", 1)]), group("I have to do what I can…", [answer("That’s the spirit!", 3)])] },
-  5: { groups: [group("So…? You keep the goods under your futon?", [answer("Of course.", 3), answer("Huh?", 3)]), group("So, you ever invited a girl in here?", [answer("I will soon.", 3)])] },
-  6: { groups: [group("But hey, I’m glad you were there! Thanks.", [answer("No problem.", 3), answer("Tell me next time!", 3), answer("It was fun.", 3)]), group("So… there’s no need to bother with outsiders.", [answer("You’re right.", 3), answer("Man, you’re mature.", 3)])] },
-  7: { groups: [group("They started to badmouth Saki-senpai...", [answer("Any Answer", null)]), group("I just blurted out a buncha crap, huh?", [answer("Any Answer", null)])] },
-  8: { groups: [group("But then...", [answer("Any Answer", null)]), group("I'm sorry... Saki-senpai. I'm sorry.", [answer("Any Answer", null)]), group("I think I'm all cried out...", [answer("Any Answer", null)])] },
-  9: { groups: [group("Yosuke is smiling sadly…", [answer("Cheer up.", 2)]), group("Just being born, living your life… Before you know it, you’re already special to someone.", [answer("You’re right.", 3), answer("That’s not true.", 3), answer("I don’t get it.", 3)])] },
+  2: { groups: [group("Yosuke apologizes for the reputation he has in Inaba", [answer("Acknowledge how difficult that must be", 3)])] },
+  3: { groups: [group("Yosuke compares himself with Teddie", [answer("Tease him about his appearance", 3), answer("Say Teddie is adorable", 2)])] },
+  4: { groups: [group("Yosuke is worn down by his responsibilities", [answer("Tell him he is doing great work", 3), answer("Encourage him to avoid overdoing it", 2), answer("Recognize that the situation is difficult", 1)]), group("Yosuke says he has to keep going", [answer("Support his determination", 3)])] },
+  5: { groups: [group("Yosuke asks about the things in his room", [answer("Point out the hidden merchandise", 3), answer("Act as though you do not know", 3)]), group("Yosuke asks about inviting a girl over", [answer("Say you plan to invite someone", 3)])] },
+  6: { groups: [group("Yosuke thanks you for your help", [answer("Say it was no trouble", 3), answer("Tell him to ask next time", 3), answer("Say you enjoyed helping", 3)]), group("Yosuke says outsiders are unnecessary", [answer("Agree with him", 3), answer("Say he has matured", 3)])] },
+  7: { note: "The source does not identify an affinity-sensitive answer at this rank; the conversation responses are neutral." },
+  8: { note: "The source does not identify an affinity-sensitive answer at this rank; the conversation responses are neutral." },
+  9: { groups: [group("Yosuke looks discouraged", [answer("Encourage him", 2)]), group("Yosuke reflects on becoming important to other people", [answer("Agree with his reflection", 3), answer("Reassure him that he matters", 3), answer("Say you cannot fully understand", 3)])] },
   10: { note: "The final rank has no affinity-critical answer listed by the source." },
 });
 
 // Yukiko
 completeP4GRanks("P4G-yukiko", {
-  1: { note: "Yukiko's Priestess link begins through story progression; available from May 17." },
-  2: { groups: [group("Sensei recommended this book to me because it has details on a bunch of different job licenses...", [answer("Going to apply for one?", 3), answer("Sensei?", 2)]), group("I was thinking something along the lines of an interior decorator… what do you think?", [answer("Sound’s good.", 3), answer("What’s that?", 2)])] },
-  3: { groups: [group("Even eggs come in so many varieties...", [answer("Making dinner at the inn?", 3), answer("On an errand?", 2)]), group("So I’m going to get some practice while I can!", [answer("Good luck.", 3)]), group("W-will… you?", [answer("Count me in!", 3, null, "Courage Level 4"), answer("I don’t mind.", 2)])] },
-  4: { groups: [group("For some reason, an unusually pungent smell hangs in the air.", [answer("Let’s eat!", 3, null, "Courage Level 3"), answer("Hold on, my stomach…", 2), answer("Have you tried it?", 2)]), group("Yukiko looks sad...", [answer("There’s always next time.", 3)]), group("Umm… I’m sorry to drag you around...", [answer("I'm having fun.", 3), answer("It’s okay.", 2), answer("Just don’t feed me.", 2)])] },
-  5: { groups: [group("Then the furniture department. I want to look at the desk. Those and the lamps...", [answer("What’s all this for?", 3)]), group("Those people are from some TV station. They wanted to cover the Amagi Inn.", [answer("Any Answer", null)]), group("...I’d feel better about leaving.", [answer("Either Answer", null)])] },
-  6: { groups: [group("I wrote down everything I need, so this shouldn’t take that long.", [answer("Gotten any better yet?", 2)]), group("But it’s not turning out quite like it does in the book, even though I’m following the directions.", [answer("Keep practicing.", 3)]), group("Are they that worried about my cooking…?", [answer("They care for you.", 3)])] },
-  7: { groups: [group("Once I leave this town… I won’t be able to come here again, will I…?", [answer("Either Answer", null)]), group("They all have the wrong idea… I’m really sorry...", [answer("It’s okay.", 3), answer("They’re not mistaken.", 3)])] },
-  8: { groups: [group("I’m sorry, I have to go.", [answer("Any Answer", null)]), group("W-was I scary?", [answer("You were cool.", 3), answer("You should’ve said more.", 3)])] },
-  9: { routeNote: "The relationship decision is made here. Choose the romantic response to date Yukiko, or select the friendly response to stay friends.", groups: [group("Are you going to wish for something?", [answer("For everyone…", 3), answer("For you…", 3), answer("For me.", 2)]), group("I-is it okay… for me to ask…?", [answer("I really like you.", null, "Romance route"), answer("You’re my classmate", null, "Friendship route"), answer("You’re my friend.", null, "Friendship route")])] },
-  10: { note: "All choices at Rank 10 are neutral on both the Romance and Friendship routes." },
+  1: { note: "Yukiko's Priestess link begins through story progression; the guide lists availability from May 17." },
+  2: { groups: [group("Yukiko discusses books about job qualifications", [answer("Ask whether she plans to take the exam", 3), answer("Ask about her teacher", 2)]), group("Yukiko considers interior decorating", [answer("Encourage the idea", 3), answer("Ask what she means", 2)])] },
+  3: { groups: [group("Yukiko talks about buying ingredients", [answer("Ask whether she is cooking for the inn", 3), answer("Ask whether she is running an errand", 2)]), group("Yukiko wants to practice", [answer("Wish her luck", 3)]), group("Yukiko asks for assistance", [answer("Agree to help", 3, null, "Courage Level 4"), answer("Say you do not mind", 2)])] },
+  4: { groups: [group("The smell from Yukiko's cooking is overwhelming", [answer("Suggest eating it anyway", 3, null, "Courage Level 3"), answer("Wait until your stomach settles", 2), answer("Ask whether she has tasted it", 2)]), group("Yukiko is disappointed", [answer("Reassure her she can try again", 3)]), group("Yukiko apologizes for the outing", [answer("Say you are enjoying yourself", 3), answer("Say it is fine", 2), answer("Make a light joke about the food", 2)])] },
+  5: { groups: [group("Yukiko looks at furniture for a desk", [answer("Ask what she plans to use it for", 3)])] },
+  6: { groups: [group("Yukiko is working on her cooking", [answer("Ask if her skills have improved", 2)]), group("Yukiko struggles with the recipe", [answer("Encourage her to continue practicing", 3)]), group("Yukiko worries that people judge her", [answer("Remind her that people care about her", 3)])] },
+  7: { groups: [group("Yukiko worries about leaving the inn and Inaba", [answer("Reassure her that it is okay to leave", 3), answer("Tell her the others are not wrong to support her", 3)])] },
+  8: { groups: [group("Yukiko asks how she appeared during a confrontation", [answer("Tell her she was impressive", 3), answer("Say she should have spoken up sooner", 3)])] },
+  9: { routeNote: "The relationship decision is made here. Choose the romantic response to date Yukiko, or select the friendly response to stay friends.", groups: [group("Yukiko asks what you would wish for", [answer("Wish for everyone's happiness", 3), answer("Wish specifically for Yukiko", 3), answer("Wish for your own happiness", 2)]), group("Yukiko asks how you feel about her", [answer("Tell her you like her romantically", null, "Romance route"), answer("Choose the friendship response", null, "Friendship route")])] },
+  10: { note: "The final friendship and romance scenes do not have affinity-critical answers listed by the source." },
 });
 
-// Kanji
+// Kanji — rank 4 and 5 are separated so the 3→4 conversation is not skipped.
 completeP4GRanks("P4G-kanji", {
-  1: { note: "Kanji's Emperor link must be initiated on or after June 9 by speaking to a female student on Yasogami 2F, finding Kanji in Practice Building 1F, and saying “Yes I do”." },
-  2: { groups: [group("She’s always apologizing for me. She’s been sprouting more and more white hairs...", [answer("Apologize to her.", 3), answer("You just need to change.", 3), answer("That’s what kids do.", 2)])] },
-  3: { groups: [group("......", [answer("Any Answer", null)]), group("Sorry. Looks like it was no big deal...", [answer("Any Answer", null)]), group("He's always had trouble getting along with people. He didn't have any friends like you before.", [answer("Any Answer", null)])] },
-  4: { groups: [group("Ugh… when you met Ma at the hospital… she say anything about me?", [answer("Plenty.", 3), answer("Nothing in particular.", 2)]), group("Oh, uhh… I’m gonna go now.", [answer("I’ll go with you.", 3), answer("Violence isn’t the answer.", 3)]), group("Oh… Anyways, sorry ‘bout dragging you into this…", [answer("You’re giving him a new one?", 3)])] },
-  5: { groups: [group("Er...", [answer("Either Answer", null)]), group("Hah, he said I’m cool...", [answer("It was pretty amazing.", 3), answer("Don’t get cocky.", 2)])] },
-  6: { groups: [group("Strange situation I got myself into, ain't it?", [answer("Any Answer", null)])] },
-  7: { groups: [group("That okay with you, “big bro”?", [answer("I want to learn too.", 3), answer("Yeah, go ahead.", 3), answer("Don’t call me bro.", 3)]), group("There's something else I gotta confront too, ain't there?", [answer("Any Answer", null)])] },
-  8: { groups: [group("... Come with me.", [answer("You got a warrant?", 3), answer("Kanji didn’t do anything.", 3)]), group("Hmph, so you admit it. Not a shred of remorse, either.", [answer("Either Answer", null)]), group("What a load of… There’s no way you’re getting me to believe that!", [answer("Tell him, Kanji.", 3), answer("Believe it!", 3), answer("The truth is the truth.", 2)])] },
-  9: { groups: [group("It’s the first time I went on my own… Well, I had a lot to tell him.", [answer("How was it?", 3), answer("Why didn’t you go before?", 3), answer("Tell him?", 2)]), group("As long as there’s someone like that snot-nosed kid to accept me, I ain’t afraid of nothing!", [answer("Find more of them.", 3), answer("Good for you.", 3)])] },
-  10: { note: "No choices at this rank change how much of a social link boost you earn with Kanji." },
+  1: { note: "Kanji's Emperor link must be initiated after June 9 by following the school-student lead and speaking with Kanji." },
+  2: { groups: [group("Kanji worries about his mother's criticism", [answer("Tell him to apologize", 3), answer("Encourage him to change his behavior", 3), answer("Say this is normal for kids", 2)])] },
+  3: { note: "The source does not identify affinity-sensitive answers at this rank." },
+  4: { groups: [group("Kanji asks what his mother said about him", [answer("Say she had a lot to say", 3), answer("Say it was nothing important", 2)]), group("Kanji considers confronting the problem", [answer("Offer to go with him", 3), answer("Say violence will not solve it", 3)]), group("Kanji reacts to your support", [answer("Respond supportively", 3)])] },
+  5: { groups: [group("Kanji reacts to the event", [answer("Say it was impressive", 3), answer("Warn him not to get overconfident", 2)])], note: "The first exchange in this rank does not change affinity." },
+  6: { note: "The source does not identify an affinity-sensitive answer at this rank." },
+  7: { groups: [group("Kanji asks whether you mind being treated like an older brother", [answer("Say you want to learn from him too", 3), answer("Tell him to go ahead", 3), answer("Ask him not to call you that", 3)]), group("Kanji discusses what happened next", [answer("Any response", null)])] },
+  8: { groups: [group("Kanji is accused of wrongdoing", [answer("Ask whether there is a warrant", 3), answer("Stand up for Kanji", 3)]), group("Kanji struggles with his feelings", [answer("Encourage him to speak honestly", 3), answer("Tell him to trust his feelings", 3), answer("Say the truth remains the truth", 2)])] },
+  9: { groups: [group("Kanji asks how the visit went", [answer("Ask how it went", 3), answer("Ask why he did not visit sooner", 3), answer("Say you want to hear his explanation", 2)]), group("Kanji worries about finding accepting people", [answer("Encourage him to seek more accepting friends", 3), answer("Say it is good that he found them", 3)])] },
+  10: { note: "The final rank has no affinity-critical answer listed by the source." },
 });
 
 // Rise
 completeP4GRanks("P4G-rise", {
   1: { note: "Rise's Lovers link starts automatically on July 23." },
-  2: { groups: [group("But it’s a little embarrassing to show up alone, you know?", [answer("Just order takeout.", 3), answer("So you don’t eat out?", 3), answer("Why?", 2)])] },
-  3: { groups: [group("It’ll take time to get back, so let’s walk around quick!", [answer("You come here often?", 3), answer("Can’t you shop in Inaba…?", 3), answer("What are you looking for?", 3)])] },
-  4: { groups: [group("Rise is worried...", [answer("Grab her hand and run.", 3), answer("Call the police.", 3)]), group("Rise looks desperate…", [answer("Go along with her.", 3)]), group("I’m sorry… Lying about marrying you and all…", [answer("I don’t mind.", 3), answer("It… It was a lie?", 3)])] },
-  5: { groups: [group("Senpai, have you ever thought that you’re pushing yourself too far, or that you were just acting…?", [answer("All the time.", 3), answer("Sometimes.", 3), answer("Not really.", 2)]), group("You’re with me right now because I’m Risette, yeah?", [answer("No.", 3), answer("I don’t know.", 3)])] },
-  6: { groups: [group("A fan letter came, you see...", [answer("Any Answer", null)]), group("To think I trusted him… I feel betrayed!", [answer("Any Answer", null)]), group("I gave up on being Risette. I can’t meet her expectations…", [answer("She’ll understand.", 3, null, "Level 5 Understanding required"), answer("Having second thoughts?", 3)]), group("Doesn’t that sound fun? H-how about it? Haha… ha…", [answer("If you’re serious…", 3), answer("Sounds great.", 3)])] },
-  7: { groups: [group("She was cute, so I figured she would sell.", [answer("Any Answer", null)]), group("You like having such a cute underclassman, right? I’m an ex-idol, after all.", [answer("That part doesn’t matter.", 3), answer("I’m happy.", 2)]), group("Rise looks helpless…", [answer("Laugh it off.", 3, null, "Level 5 Courage required"), answer("Move closer to her.", 3), answer("Cheer her up.", 3)])] },
-  8: { routeNote: "This is the romance/friendship decision for Rise.", groups: [group("Senpai… I… I don’t know why I’m crying...", [answer("Any Answer", null)]), group("...You sense this is an important moment. There’s no turning back.", [answer("Hold her.", null, "Romance route"), answer("Stand there.", null, "Friendship route")])] },
-  9: { groups: [group("And yet… I felt so angry about it… why do you think that is?", [answer("Risette is Rise, too.", 3), answer("You regret leaving.", 3), answer("You’re selfish.", 3)])] },
-  10: { groups: [group("Romance: If Rise is your girlfriend — I’ll ask the man himself! So - where do you hide them?", [answer("Any Answer", null, "Romance route")]), group("Friendship: if you’re not dating", [answer("No Choices in this Branch", null, "Friendship route")])] },
+  2: { groups: [group("Rise feels awkward eating alone", [answer("Suggest getting takeout", 3), answer("Ask whether she avoids restaurants", 3), answer("Ask why she avoids them", 2)])] },
+  3: { groups: [group("Rise suggests looking around the shopping area", [answer("Ask whether she visits often", 3), answer("Ask why she cannot shop in Inaba", 3), answer("Ask what she is looking for", 3)])] },
+  4: { groups: [group("Rise is in a hurry", [answer("Take her hand and run", 3), answer("Suggest contacting the police", 3)]), group("Rise asks you to play along", [answer("Go along with the request", 3)]), group("Rise apologizes for pretending to be married", [answer("Say the lie did not bother you", 3), answer("Show surprise at the reveal", 3)])] },
+  5: { groups: [group("Rise asks whether you ever feel like you are acting", [answer("Say it happens all the time", 3), answer("Say it happens sometimes", 3), answer("Say it rarely happens", 2)]), group("Rise wonders if you are interested only in her idol image", [answer("Say that is not why", 3), answer("Say you are not sure", 3)])] },
+  6: { groups: [group("Rise worries about how other people will see her", [answer("Any answer", null)]), group("Rise questions whether she can meet expectations", [answer("Say people will understand her", 3, null, "Understanding Level 5"), answer("Ask whether she is having second thoughts", 3)]), group("Rise suggests spending time together", [answer("Ask whether she is serious", 3), answer("Say you would like that", 3)])] },
+  7: { groups: [group("Rise asks whether you care about her idol status", [answer("Say the idol aspect does not matter", 3), answer("Say you are happy for her", 2)]), group("Rise needs encouragement", [answer("Laugh it off", 3, null, "Courage Level 5"), answer("Move closer to her", 3), answer("Encourage her", 3)])] },
+  8: { routeNote: "This is the romance/friendship decision for Rise.", groups: [group("Rise waits for your response", [answer("Hold her close", null, "Romance route"), answer("Stay where you are", null, "Friendship route")])] },
+  9: { groups: [group("Rise reflects on her stage persona and her real self", [answer("Say the stage persona is also part of her", 3), answer("Say she regrets leaving her old life", 3), answer("Say she is being selfish", 3)])] },
+  10: { note: "Rank 10 differs between the girlfriend and friendship paths; the source does not list affinity-critical choices for the friendship branch." },
 });
 
 // Naoto
 completeP4GRanks("P4G-naoto", {
-  1: { note: "Available from October 21. Talk to Naoto for the mission, speak to the man in black near Aiya (first option requires Level 5 Knowledge), then return to Naoto at school (requires Level 5 Courage)." },
-  2: { groups: [group("I’d chalk it up as a prank.", [answer("I’m still worried about you.", 3)]), group("……..", [answer("Any Answer", null)]), group("I don’t know about those, but my belongings aren’t of any particular value, so…", [answer("Remember that card…?", 3), answer("You should be careful.", 3)])] },
-  3: { groups: [group("Naoto is holding a sealed letter...", [answer("A challenge for a duel?", 3), answer("That card business again…?", 3)]), group("How misleading… A sealed letter at a time like this...", [answer("Any Answer", null)])] },
-  4: { groups: [group("For some Naoto is holding a card.", [answer("That ‘Card’ again?", 3)]), group("I haven’t the time to waste on this...", [answer("Any Answer", null)]), group("But… to ignore it only makes me angry!", [answer("Let’s catch him together.", 3), answer("Good luck.", 3)])] },
-  5: { groups: [group("Sigh… What should I do…? [May not appear depending on story progress]", [answer("Burn it.", 3)]), group("Eating letters with a red face…? This is...?", [answer("A mailbox.", 3)]), group("Grampa had this? Why did he keep it…?", [answer("Good, you got it back.", 3)]), group("I, er… I think I’ll let this lay out… And, umm, if possible…", [answer("Let’s do it.", 3), answer("I guess I’ll help.", 2), answer("You’re on your own.", -1, "Social Link Rank Down")])] },
-  6: { routeNote: "The first romance flag is set by choosing “I’m glad you’re a girl.”", groups: [group("Why you, though…?", [answer("Because I looked reliable.", 3), answer("Because we looked close.", 3), answer("Because I looked useless.", 3)]), group("When the banks close, the fruit tree grows. By the large seven at the third is the spot I chose.", [answer("The numbers are important.", 3)]), group("……...", [answer("I’m glad you’re a girl.", null, "Romantic Relationship Flag 1"), answer("Your gender doesn’t matter.", 3, "Friendship only")])] },
-  7: { groups: [group("Perhaps the ‘minus’ part is important...", [answer("Subtract ‘40’ and ‘4’?", 3)]), group("I feel that… I’m undergoing a change.", [answer("Don’t be afraid.", 3)])] },
-  8: { routeNote: "The second romance flag requires protecting Naoto when threatened, and the confession requires picking both romance flags.", groups: [group("We may be able to catch him in the act.", [answer("I feel kinda sad.", 3), answer("You seem happy.", 3), answer("Don’t put yourself at risk.", 2)]), group("The man brandished a knife.", [answer("Protect Naoto", null, "Romantic Relationship Flag 2"), answer("Run with Naoto.", null, "Friendship Route"), answer("Fight back.", null, "Friendship Route")]), group("Why…!? [Relationship Route, only if you picked both romance flags]", [answer("Because I love you.", null, "Romantic Relationship"), answer("Because we’re friends.", null, "Friendship")])] },
-  9: { groups: [group("A place I’d be fond of…?", [answer("Somewhere high.", 3)]), group("Next, what I ‘can’t stand’ to do. There are several possibilities, but…", [answer("Throwing things away?", 3)])] },
-  10: { note: "On the Romance branch, pick “I like it higher.” for an additional costume from the Christmas date event (if dating before 12/22 with dungeons up to that point cleared). Friendship choices are neutral." },
+  1: { note: "Naoto becomes available after October 21. Knowledge Level 5 is needed to obtain the lead; Courage Level 5 is needed to initiate the link." },
+  2: { groups: [group("Naoto dismisses the possibility that the incident was a prank", [answer("Say you are still concerned about her", 3)]), group("Naoto asks about what happened to her belongings", [answer("Refer to the card from earlier", 3), answer("Warn her to be careful", 3)])] },
+  3: { groups: [group("Naoto discusses the challenge left for her", [answer("Identify it as a duel challenge", 3), answer("Connect it to the card incident", 3)]), group("Naoto continues the conversation", [answer("Any response", null)])] },
+  4: { groups: [group("Naoto examines another card", [answer("Recognize the card", 3)]), group("Naoto decides how to respond", [answer("Offer to catch the culprit together", 3), answer("Wish her luck", 3)])] },
+  5: { groups: [group("Naoto asks what to do with the letter", [answer("Suggest destroying the letter", 3)]), group("Naoto identifies the mailbox clue", [answer("Point out the mailbox", 3)]), group("Naoto retrieves an item", [answer("Say you are glad it was recovered", 3)]), group("Naoto asks for your assistance", [answer("Agree to help", 3), answer("Offer a hesitant agreement", 2), answer("Refuse", null, "Rank-down risk")])] },
+  6: { routeNote: "The first romance flag is set by recognizing Naoto as a girl. Choosing that response does not award the same friendship-route affinity as the alternative.", groups: [group("Naoto asks why you approached her", [answer("Say she seemed dependable", 3), answer("Say she seemed familiar", 3), answer("Say she seemed helpless", 3)]), group("Naoto asks what the number clue means", [answer("Say the numbers are significant", 3)]), group("Romance flag 1", [answer("Acknowledge that she is a girl", null, "Romance flag 1"), answer("Say her gender does not matter", 3, "Friendship route")])] },
+  7: { groups: [group("Naoto asks you to interpret a subtraction clue", [answer("Explain that the numbers should be subtracted", 3)]), group("Naoto worries about the change she is experiencing", [answer("Reassure her that change is not frightening", 3)])] },
+  8: { routeNote: "The next relationship decision contributes the second romance flag. Protecting Naoto sets the flag; escaping together or fighting back keeps the friendship route. The romantic confession requires both flags.", groups: [group("Naoto asks how you feel about the situation", [answer("Say you feel sad", 3), answer("Say you feel happy", 3), answer("Warn her about the risk", 2)]), group("Naoto is in danger", [answer("Protect her", null, "Romance flag 2"), answer("Run away together", null, "Friendship route"), answer("Fight back", null, "Friendship route")]), group("Naoto asks what your feelings mean", [answer("Confess your love", null, "Romance route — requires both flags"), answer("Say you are friends", null, "Friendship route")])] },
+  9: { groups: [group("Naoto asks where you would like to go", [answer("Suggest a high place", 3)]), group("Naoto asks what you dislike doing", [answer("Suggest throwing unwanted things away", 3)])] },
+  10: { note: "The final rank follows the friendship or romance route. The source notes a possible Christmas-event costume difference on the romance path; there are no additional affinity-critical choices listed here." },
 });
 
-// Ai
+// Ai: preserve the two user-supplied verbatim rank entries (6 and 9); clarify adjacent ranks.
 completeP4GRanks("P4G-ai", {
-  1: { note: "Reach Rank 4 with Strength (Fellow Athletes), meet Ai, then accept skipping class in school 1F (requires Level 3 Courage)." },
-  2: { groups: [group("Hmm, doesn’t look like they’ve gotten anything new in. I already have all of this...", [answer("We’ll have to come back.", 3)]), group("Buy me an iced latte.", [answer("Buy it yourself.", 3), answer("Let’s split one.", 2)]), group("They should get rid of all the salespeople and put in vending machines. Press a button, and outcome your clothes.", [answer("Either Answer", null)])] },
-  3: { groups: [group("What should we do instead?", [answer("Let’s just chill.", 3), answer("Come shopping with me.", 2)]), group("Looking at it from your perspective, I’d say you got pretty lucky.", [answer("Either Answer", null)]), group("Ai rejected him without a second thought…", [answer("Can’t you be nice?", 0, "S-Link Advances"), answer("You coulda talked to him…", 0, "S-Link Advances"), answer("That was downright cruel…", -1, "Reverses S-Link 1 Rank")])] },
-  4: { groups: [group("The conversation is getting more and more vulgar…", [answer("Stop them.", 3), answer("Ignore them.", 2)]), group("……. [Are looks everything?]", [answer("Hey, let’s go.", 3), answer("Did you hear them?", 3)])] },
-  5: { groups: [group("Th-thank you for that, last time...", [answer("What are you talking about?", 2), answer("You’re welcome.", 2)]), group("Do you think maybe I’m his type? O-or do you think he hates… people like me?", [answer("Have a little confidence.", 3), answer(".......", 2)]), group("All I need you to do is… ask him what’s his type. That’s it.", [answer("No problem.", 0, "S-Link Advances"), answer("Not gonna happen!", -1, "Reverses S-Link 1 Rank")])] },
-  6: {
-    note: "Splits between the Temporary Lovers / Doomed Relationship Path and the Normal Path.",
-    routeNote: "For the Normal Path, choose “……” when Ai jokes about going out with you, then choose “Are you sure about that?” if the follow-up question appears.",
-    groups: [
-      group("But if I can’t be loved, then what’s the point?!", [answer("Any Answer", null)]),
-      group("It’s not like I have any other redeeming qualities…", [answer("Any Answer", null)]),
-      group("Haha, just kidding...", [
-        answer("I’ll be your boyfriend.", null, "Temporary Lovers / Doomed Relationship Path"),
-        answer("……", null, "Normal Path"),
-      ]),
-      group("Hey… why don’t you and I just go out? [Only if you picked '......' in the previous question]", [
-        answer("Sounds good.", null, "Temporary Lovers / Doomed Relationship Path"),
-        answer("Are you sure about that?", null, "Normal Path"),
-      ]),
-    ],
-  },
-  7: { groups: [group("Normal Route — I’m sorry. I don’t mean to keep making you hang out with me...", [answer("I don’t mind.", 3, "Normal Route")]), group("Normal Route — I wonder why…?", [answer("Because we’re friends.", 3, "Normal Route"), answer("You have a crush on me.", 3, "Normal Route"), answer("Because I’m special to you.", 2, "Normal Route")]), group("Temporary Lovers Route — Hey, why don’t you pick out some clothes for me? What do you think I’d look good in?", [answer("Sexy clothes.", 3, "Temporary Lovers Route"), answer("Cute clothes.", 3, "Temporary Lovers Route")]), group("Temporary Lovers Route — Isn’t that right?", [answer("Yep.", 3, "Temporary Lovers Route")]), group("Temporary Lovers Route — ...do you think I’m pretty?", [answer("Of course you are.", 3, "Temporary Lovers Route")])] },
-  8: { groups: [group("Normal Route — He was just.. A normal, good guy. I guess what I felt was a kind of fleeting thing.", [answer("Happens all the time.", 3, "Normal Route")]), group("Temporary Lovers Route — Do you love me?", [answer("Of course.", 3, "Temporary Lovers Route")]), group("Temporary Lovers Route — You need me, right?", [answer("Naturally…", 3, "Temporary Lovers Route")])] },
-  9: {
-    note: "On the Temporary Lovers Route, choosing “We need time apart.” breaks the Social Link permanently.",
-    routeNote: "Choose “Sure.” or “I knew the whole time.” on the Temporary Lovers Route to stay friends without breaking the link.",
-    groups: [
-      group("Normal Route — Things don’t look good… you feel Ai is in danger.", [answer("Help her.", null, "Normal Route")]),
-      group("Normal Route — Uh… sorry, was that unnecessary?", [answer("Are you alright?", 3, "Normal Route"), answer("That was reckless of you.", 3, "Normal Route")]),
-      group("Temporary Lovers Route — I think we need to… break up.", [answer("Any Answer", null, "Temporary Lovers Route")]),
-      group("Temporary Lovers Route — I’m so worthless...", [answer("That’s not true.", 3, "Temporary Lovers Route"), answer("You decide your own worth.", 3, "Temporary Lovers Route"), answer("Then let’s find your value.", 2, "Temporary Lovers Route")]),
-      group("Temporary Lovers Route — I’m sure you’ll eventually hate me… and then you’ll leave me.", [answer("Any Answer", null, "Temporary Lovers Route")]),
-      group("Temporary Lovers Route — Is there any way… that we could just be friends?", [answer("Sure.", 3, "Temporary Lovers Route"), answer("I knew the whole time.", 3, "Temporary Lovers Route"), answer("We need time apart.", null, "S-Link breaks and cannot be advanced further")]),
-    ],
-  },
-  10: { groups: [group("Normal Route — What will you do?", [answer("Accept it.", null, "Lovers’ Romantic Relationship Trigger"), answer("Reject her.", null, "Friendship only")]), group("Temporary Lovers Route — Still… I’m not good at being alone. I know it’s a lot to ask, but… will you stay by my side?", [answer("Any Answer", null, "Friendship")])] },
+  1: { note: "Ai's link unlocks after either Strength club route reaches Rank 4. Courage Level 3 is needed to accept her invitation to skip class." },
+  2: { groups: [group("Ai wants an iced latte", [answer("Tell her to buy it herself", 3), answer("Suggest sharing one", 2)]), group("Ai complains about shopping", [answer("Suggest coming back another time", 3)])] },
+  3: { groups: [group("Ai asks what the two of you should do", [answer("Suggest spending time together", 3), answer("Suggest going shopping", 2)]), group("Ai turns down another student", [answer("Ask her to be less harsh", null, "Link advances"), answer("Say she could have softened the rejection", null, "Link advances"), answer("Criticize her strongly", null, "Reverses link by one rank")])] },
+  4: { groups: [group("Other students make crude remarks", [answer("Tell them to stop", 3), answer("Ignore them", 2)]), group("Ai feels uncomfortable", [answer("Suggest leaving together", 3), answer("Ask whether she heard them", 3)])] },
+  5: { groups: [group("Ai questions her own attractiveness", [answer("Encourage her confidence", 3), answer("Stay quiet", 2)]), group("Ai asks you to speak to someone for her", [answer("Agree to help", null, "Link advances"), answer("Refuse", null, "Reverses link by one rank")])] },
+  6: { note: "Preserves the user's supplied Rank 5 → 6 route-splitting choices, including the conditional invitation prompt.", routeNote: "The normal route requires the silent response to Ai's joke, followed by the cautious response to her invitation. The alternative responses lead to the Temporary Lovers / Doomed Relationship Path." , groups: P4G_SOCIAL_LINK_GUIDES["P4G-ai"].ranks[6].groups },
+  7: { groups: [group("Normal route — Ai apologizes for taking your time", [answer("Reassure her that it is fine", 3, "Normal route")]), group("Normal route — Ai asks why you treat her kindly", [answer("Say you are friends", 3, "Normal route"), answer("Say she likes you", 3, "Normal route"), answer("Say she is special to you", 2, "Normal route")]), group("Temporary-lovers route", [answer("Praise the outfit she chooses", 3, "Temporary Lovers route"), answer("Reassure her about her appearance", 3, "Temporary Lovers route")])] },
+  8: { groups: [group("Normal route", [answer("Say that short-lived feelings are understandable", 3, "Normal route")]), group("Temporary-lovers route", [answer("Tell her you love her", 3, "Temporary Lovers route"), answer("Say she needs you", 3, "Temporary Lovers route")])] },
+  9: { note: "Preserves the user's supplied Rank 8 → 9 dialogue and branch consequences. Choosing the separation response breaks the link permanently.", routeNote: "The final question concerns remaining friends. One option permanently ends the Social Link; do not choose it unless you intend to stop the link here.", groups: P4G_SOCIAL_LINK_GUIDES["P4G-ai"].ranks[9].groups },
+  10: { note: "The normal route can reach the stable relationship ending. The Temporary Lovers / Doomed Relationship route does not share the same final outcome." },
 });
 
 // Strength: Kou (Basketball)
@@ -537,40 +511,30 @@ completeP4GRanks("P4G-daisuke", {
 
 // Sun: Yumi (Drama Club)
 completeP4GRanks("P4G-yumi", {
-  1: { note: "Available from April 25 by joining the Drama Club." },
-  2: { groups: [group("The line began…", [answer("What crazes me is not…", 0)]), group("Then it went...", [answer("Any Answer", null)]), group("...but I do want us to take it seriously, so give it a shot, okay?", [answer("I’ll give it my all!", 3)])] },
-  3: { groups: [group("Huh…? Oh, er… what should I do? We’re still…", [answer("Either Answer", null)]), group("Wh-when did you get here?! Were you listening to me?", [answer("Either Answer", null)]), group("Yumi is trembling with anger…", [answer("Either Answer", null)])] },
-  4: { groups: [group("...was I wrong when I said that?", [answer("No.", 3), answer("It was how you said it.", 2)]), group("...anywhere but at home.", [answer("Is something wrong.", 3), answer("I’ll help.", 2)]), group("Just forget about this, okay?", [answer("I can’t forget?", 3), answer("Okay.", 3)])] },
-  5: { groups: [group("Why are you…?", [answer("Just passing by.", 3), answer("I was worried about you.", 2), answer("I got hurt.", 2)])] },
-  6: { groups: [group("...I just came from dad’s - that man’s room...", [answer("How is your mother?", 2)]), group("...why do I have to go through all of this? Why me?!", [answer("Any Answer", null)])] },
-  7: { groups: [group("...He’s so stupid.", [answer("He’s a kind father.", 3)])] },
-  8: { groups: [group("There’s… just some things I just don’t understand.", [answer("Gently encourage her.", 3), answer("Cry together.", 3)])] },
-  9: { groups: [group("Yumi is not doing good.", [answer("Any Answer", null)]), group("Yumi seems to be enduring the tragedy.", [answer("Any Answer", null)]), group("I am good at something… but what kind of thing?", [answer("Think about it slowly.", 3), answer("You’re always cheerful.", 3), answer("The things that can be done.", 3)])] },
-  10: { routeNote: "The final scene differs by friendship or romance route.", groups: [group("I’ll turn around, so if you’re going to reject me, just leave the room. That way, I won’t have to see you go…", [answer("Hug her.", null, "Lovers Romantic Relationship"), answer("Leave.", null, "Friendship")])] },
+  1: { note: "Choose the Drama Club to follow Yumi's Sun route. The opening meeting has no affinity-sensitive response listed." },
+  2: { groups: [group("Yumi asks about the rehearsal", [answer("Any response", null)]), group("Yumi asks you to take the club seriously", [answer("Promise to put in your best effort", 3)])] },
+  3: { note: "The source lists no affinity-critical choices for this rank." },
+  4: { groups: [group("Yumi asks whether her reaction was wrong", [answer("Say she was not wrong", 3), answer("Say her delivery was the issue", 2)]), group("Yumi seems troubled", [answer("Ask what is wrong", 3), answer("Offer assistance", 2)]), group("Yumi asks you to forget what happened", [answer("Say you cannot forget", 3), answer("Agree to let it go", 3)])] },
+  5: { groups: [group("Yumi asks why you came to see her", [answer("Say you were passing by", 3), answer("Say you were worried", 2), answer("Say you felt hurt", 2)])] },
+  6: { groups: [group("Yumi asks about her mother", [answer("Ask how her mother is doing", 2)]), group("Yumi continues talking about the situation", [answer("Any response", null)])] },
+  7: { groups: [group("Yumi talks about her father", [answer("Say her father was kind", 3)])] },
+  8: { groups: [group("Yumi struggles with her emotions", [answer("Gently encourage her", 3), answer("Cry along with her", 3)])] },
+  9: { groups: [group("Yumi discusses the future", [answer("Any response", null)]), group("Yumi asks about her possible strengths", [answer("Encourage her to use her strengths", 3), answer("Tell her to move at her own pace", 3), answer("Praise her cheerful nature", 3), answer("Focus on what she can do", 3)])] },
+  10: { routeNote: "The final scene differs by friendship or romance route.", groups: [group("Romance route", [answer("Hug Yumi", null, "Romance route")]), group("Friendship route", [answer("Leave her to have some space", null, "Friendship route")])] },
 });
 
 // Sun: Ayane (Music Club)
 completeP4GRanks("P4G-ayane", {
-  1: { groups: [group("Do you have any questions?", [answer("Any Answer (3rd choice requires Courage)", null)]), group("Cleanup looks like a big task for just one person…", [answer("Help out.", null, "Understanding stat raised"), answer("Watch.", null)])] },
-2: {
-  groups: [
-    group("I wish I had as much talent as you.", [
-      answer("You do have talent.", 3),
-      answer("Effort is what matters.", 2, null, "Understanding stat required"),
-    ]),
-    group("Cleanup looks like a big task for just one person…", [
-      answer("Help out.", 3, null, "Understanding stat raised"),
-      answer("Watch.", 2, null, "Diligence stat raised"),
-    ]),
-  ],
-},  3: { groups: [group("I think I’ll stick around and practice. I was out so long, I didn’t even touch my trombone.", [answer("Forget about it today.", 3), answer("You want me to help?", 2)]), group("...not that I’ll be in it, but still...", [answer("Either Choice", null)]), group("Because there are lots of other things I can do for the club. Scheduling, accounting, cleaning up...", [answer("That’s a great attitude.", 2)])] },
-  4: { groups: [group("Shoot… I still can’t play the part I was messing up last time.", [answer("Why don’t you give up?", null, null, "Courage Level 3 required")]), group("It’d be nice to be able to play outside, but I’d embarrass myself if I went alone...", [answer("Want me to help out?", 3, null, "Understanding required, Expression raised"), answer("Alright, follow me.", 3, null, "Courage required, Expression raised")])] },
-  5: { groups: [group("As the others leave, Ayane stays engrossed in her practice...", [answer("Either Answer", null)]), group("I can’t… I can’t do it...", [answer("It’s okay to mess up.", 3, null, "Understanding Level 3 required"), answer("Don’t worry, you can do it.", null, "Expression stat raised")])] },
-  6: { note: "This rank raises automatically with no further input required." },
-  7: { groups: [group("The other members are remaining silent...", [answer("Stick up for Ayane.", null, "Expression raised")]), group("Ayane is weeping…", [answer("Hold her.", 3), answer("Comfort her.", null, "Expression raised")])] },
-  8: { routeNote: "This is the friendship/romance branch.", groups: [group("What should you do…?", [answer("Reveal your feelings for her.", null, "Lovers Romantic Relationship"), answer("Change the subject.", null, "Friendship")])] },
-  9: { groups: [group("Romance Path — Ayane looks at the ground nervously.", [answer("Wanna come to my house?", 3, "Romance Path", "Courage stat required"), answer("Wanna go out and have fun?", 3, "Romance Path"), answer("Wanna go grab some food?", 3, "Romance Path")]), group("Friendship Path", [answer("Automatic Progression", null, "Friendship Path")])] },
-  10: { note: "Automatic progression on both the Romance and Friendship paths." },
+  1: { note: "Choose the Music Club to follow Ayane's Sun route. The opening scene includes a Courage-gated response; you may offer to help with cleanup (Understanding) or stay and watch rehearsal." },
+  2: { groups: [group("Ayane worries about her musical ability", [answer("Reassure her about her talent", 3), answer("Say effort matters more than talent", 2, null, "Understanding")]), group("Ayane asks what you will do", [answer("Help with the cleanup", 3, null, "Raises Understanding"), answer("Stay and watch rehearsal", 2, null, "Raises Diligence")])] },
+  3: { groups: [group("Ayane works through a busy schedule", [answer("Suggest taking a day off", 3), answer("Offer to help her", 2)]), group("Ayane discusses her attitude", [answer("Praise her positive attitude", 2)])] },
+  4: { groups: [group("Ayane considers giving up", [answer("Tell her not to give up", null, null, "Courage Level 3"), answer("Suggest getting help", 3, null, "Understanding requirement"), answer("Invite her to go outside", 3, null, "Courage requirement")])] },
+  5: { groups: [group("Ayane talks about practicing", [answer("Any response", null)]), group("Ayane worries about making mistakes", [answer("Tell her mistakes are okay", 3, null, "Understanding Level 3"), answer("Encourage her to keep going", null, "Raises Expression")])] },
+  6: { note: "This rank progresses through an automatic event; the source does not list an affinity-sensitive conversation choice." },
+  7: { groups: [group("Someone criticizes Ayane", [answer("Stand up for her", null, "Raises Expression")]), group("Ayane becomes emotional", [answer("Hold her", 3), answer("Comfort her", null, "Raises Expression")])] },
+  8: { routeNote: "This is the friendship/romance branch.", groups: [group("Ayane waits for your response", [answer("Tell her how you feel", null, "Romance route"), answer("Change the subject", null, "Friendship route")])] },
+  9: { groups: [group("Romance route — Ayane asks what to do together", [answer("Invite her to your home", 3, "Romance route", "Courage"), answer("Suggest going out for fun", 3, "Romance route"), answer("Suggest getting something to eat", 3, "Romance route")]), group("Friendship route", [answer("The link advances through the route event", null, "Friendship route")])] },
+  10: { note: "The final rank advances through an event on both the friendship and romance routes; no additional selectable affinity answer is listed." },
 });
 
 // Naoki Konishi
@@ -687,9 +651,9 @@ completeP4GRanks("P4G-shu", {
 
 // Marie
 completeP4GRanks("P4G-marie", {
-  1: { note: "Available from April 18 by visiting the Velvet Room. Reach Rank 10 to unlock the Golden bonus dungeon." },
-  2: { note: "No affinity-bonus answers are listed for this rank." },
-  3: { groups: [group("Hey, what do you do in the city?", [answer("Play around.", 3), answer("People watch.", 3), answer("There's nothing to do.", 3)])] },
+  1: { note: "Marie is introduced by visiting the Velvet Room from April 18. Maxing this link is required for the Golden bonus-dungeon route." },
+  2: { note: "The source does not list affinity-bonus answers for this rank." },
+  3: { groups: [group("Marie asks what you do while exploring the city", [answer("Spend time having fun", 3), answer("Watch people", 3), answer("Say there is little to do", 3)]), group("Marie reacts to the outing", [answer("Any response", null)]), group("Marie asks whether you should hurry", [answer("Agree to hurry", 3), answer("Ask why you should not go", 3)])] },
   4: { groups: [group("Marie asks whether the outing was enjoyable", [answer("Say it was fun", 3), answer("Say it was part of your duty", 3)])] },
   5: { note: "Requires Rise to have joined the Investigation Team by July 24. The source does not list affinity-bonus answers for this rank." },
   6: { groups: [group("Marie talks about the comb", [answer("Describe the comb in the first positive way", 3), answer("Describe the comb in the other positive way", 3)])] },
@@ -767,4 +731,3 @@ completeP4GRanks("P4G-igor", {
 
 
 export const P4G_GUIDE_OVERVIEW_SOURCE = URLS.overview;
-```[cite: 1]
