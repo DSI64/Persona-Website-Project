@@ -1,0 +1,72 @@
+/* Persona 4 Golden Social Link guide — squared Persona 5 answer-guide styling */
+.p4g-social-guide {
+  --p4g-gold: #e0b43c;
+  --p4g-gold-dark: #94721d;
+  width: 100%;
+  margin: 3.5rem auto 0;
+  padding: 2rem;
+  color: #fff;
+  background: #111;
+  border: 2px solid #3c3c3c;
+  box-shadow: 8px 8px 0 var(--p4g-gold-dark);
+  box-sizing: border-box;
+}
+.p4g-guide-heading,
+.p4g-rank-panel-head,
+.p4g-section-title { display: flex; justify-content: space-between; gap: 1rem; }
+.p4g-guide-heading { align-items: flex-start; }
+.p4g-guide-kicker { display: inline-block; color: var(--p4g-gold); font-size: .72rem; font-weight: 900; letter-spacing: .16em; text-transform: uppercase; }
+.p4g-guide-heading h2,
+.p4g-rank-panel h3,
+.p4g-section-title h3 { margin: .25rem 0 .5rem; font-family: "Bebas Neue", sans-serif; letter-spacing: .04em; text-transform: uppercase; }
+.p4g-guide-heading h2 { font-size: 2.15rem; }
+.p4g-guide-summary { margin: 0; color: #ccc; line-height: 1.5; }
+.p4g-source-link { flex: 0 0 auto; color: #f0cc6d; font-weight: 850; text-decoration: none; }
+.p4g-source-link:hover,
+.p4g-special-panel a:hover { text-decoration: underline; }
+.p4g-guide-notice,
+.p4g-special-panel { margin-top: 1.2rem; padding: 1rem 1.1rem; background: #202020; border-left: 3px solid var(--p4g-gold); }
+.p4g-guide-notice p,
+.p4g-special-panel p { margin: .35rem 0 0; color: #c4c4c4; line-height: 1.55; font-size: .9rem; }
+.p4g-guide-details { display: grid; gap: .4rem; margin-top: 1rem; padding: 1rem 1.1rem; background: #181818; border: 1px solid #414141; }
+.p4g-guide-details p { margin: 0; color: #ccc; font-size: .9rem; line-height: 1.5; }
+.p4g-guide-details strong { color: #fff; }
+.p4g-rank-selector { margin-top: 1.5rem; }
+.p4g-section-title { align-items: baseline; margin-bottom: .6rem; }
+.p4g-section-title h3 { font-size: 1.3rem; }
+.p4g-section-title span { color: #999; font-size: .78rem; }
+.p4g-rank-grid { display: grid; grid-template-columns: repeat(10, minmax(34px, 1fr)); gap: .4rem; }
+.p4g-rank-button { min-height: 42px; color: #ddd; background: #202020; border: 1px solid #555; cursor: pointer; font-weight: 800; transition: background .15s ease, border-color .15s ease; }
+.p4g-rank-button:hover,
+.p4g-rank-button.is-active { background: var(--p4g-gold-dark); border-color: var(--p4g-gold); color: #fff; }
+.p4g-rank-panel { margin-top: 1.5rem; padding: 1.4rem; background: #191919; border: 1px solid #414141; }
+.p4g-rank-panel-head { align-items: flex-start; }
+.p4g-rank-panel h3 { font-size: 1.65rem; }
+.p4g-rank-type { flex: 0 0 auto; padding: .35rem .55rem; border: 1px solid #76612e; color: #f0d68f; font-size: .65rem; font-weight: 900; letter-spacing: .1em; }
+.p4g-rank-note { margin: .5rem 0 1.1rem; color: #ccc; line-height: 1.55; }
+.p4g-route-note { margin: .5rem 0; padding: .7rem .85rem; color: #f0d68f; background: #282319; border-left: 3px solid var(--p4g-gold); line-height: 1.5; }
+.p4g-choice-groups { display: grid; gap: .7rem; margin-top: .65rem; }
+.p4g-choice-group { padding: .75rem; background: #171717; border: 1px solid #3e3e3e; }
+.p4g-choice-group-heading { margin-bottom: .55rem; color: #e4e4e4; font-size: .82rem; font-weight: 850; letter-spacing: .04em; }
+.p4g-choice-list { display: grid; gap: .4rem; margin: 0; padding: 0; list-style: none; }
+.p4g-choice-option { padding: .65rem .75rem; background: #222; border: 1px solid #454545; }
+.p4g-choice-option.is-best { background: #19251e; border-color: #3d8052; }
+.p4g-choice-main { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .55rem; }
+.p4g-choice-text { color: #f0f0f0; line-height: 1.45; }
+.p4g-choice-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
+.p4g-affinity { padding: .2rem .4rem; color: #b7e8c3; background: #193321; border: 1px solid #3d8052; font-size: .75rem; font-weight: 800; white-space: nowrap; }
+.p4g-route,
+.p4g-requirement { padding: .2rem .4rem; color: #e6d6a3; border: 1px solid #76612e; font-size: .72rem; white-space: nowrap; }
+.p4g-best-tag { color: #a8e2b7; font-size: .67rem; font-weight: 950; letter-spacing: .1em; }
+.p4g-special-panel a { display: inline-block; margin-top: .7rem; color: #f0cc6d; font-size: .86rem; font-weight: 800; text-decoration: none; }
+.p4g-guide-footnote { margin: 1rem 0 0; color: #888; font-size: .76rem; line-height: 1.5; }
+@media (max-width: 700px) {
+  .p4g-social-guide { padding: 1rem; margin-top: 2.2rem; }
+  .p4g-guide-heading { flex-direction: column; }
+  .p4g-guide-heading h2 { font-size: 1.8rem; }
+  .p4g-section-title { flex-direction: column; gap: .15rem; }
+  .p4g-rank-grid { grid-template-columns: repeat(5, minmax(38px, 1fr)); }
+  .p4g-rank-panel { padding: .9rem; }
+  .p4g-rank-panel-head { flex-direction: column; }
+  .p4g-choice-main { align-items: flex-start; flex-direction: column; }
+}
