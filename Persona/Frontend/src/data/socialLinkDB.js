@@ -566,6 +566,29 @@ export const socialLinkDB = [
     availability: "Mon - Sun (Velvet Room)",
     requirements: "Knowledge Level 3 + Fusion Mastery",
   },
+  {
+    id: "P4G-fool",
+    name: "Investigation Team",
+    game: "P4G",
+    arcana: "Fool",
+    title: "The Investigation Team",
+    image: "Investigation Team",
+    bio: "The bonds formed by the Investigation Team as they work together to uncover the truth behind Inaba's mysterious incidents. This Social Link reflects the team's growth and unity as the story progresses.",
+    availability: "Main story progression",
+    requirements: "Automatic progression through story events",
+  },
+  {
+    id: "P4G-igor",
+    name: "Igor",
+    game: "P4G",
+    arcana: "Judgement",
+    title: "Master of the Velvet Room",
+    image: "Igor",
+    bio: "The enigmatic master of the Velvet Room, whose Judgement Social Link advances alongside the late-game revelations and the protagonist's pursuit of the truth.",
+    availability: "Main story progression / Velvet Room events",
+    requirements: "Automatic progression through the late-game story route",
+  },
+
 
   // ==========================================
   // PERSONA 5 ROYAL
