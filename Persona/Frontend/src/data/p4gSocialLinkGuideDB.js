@@ -164,10 +164,49 @@ export const P4G_SOCIAL_LINK_GUIDES = {
       3: { groups: [group("Ai asks what to do instead", [answer("Suggest relaxing together", 3), answer("Suggest shopping", 2)]), group("Ai rejects a boy", [answer("Ask her to be kinder", null, "Link advances"), answer("Say she could have spoken to him", null, "Link advances"), answer("Criticize her harshly", null, "Reverses link by one rank")])] },
       4: { groups: [group("People make vulgar comments", [answer("Tell them to stop", 3), answer("Ignore them", 2)]), group("Ai is uncomfortable", [answer("Suggest leaving together", 3), answer("Ask whether she heard them", 3)])] },
       5: { groups: [group("Ai wonders whether she is attractive to someone", [answer("Encourage her confidence", 3), answer("Stay quiet", 2)]), group("Ai asks you to talk to someone for her", [answer("Agree to help", null, "Link advances"), answer("Refuse", null, "Reverses link by one rank")])] },
-      6: { note: "Critical branch: the temporary-lovers path can lead to a broken link at Rank 8. The normal path permits a later romance decision at Rank 10.", routeNote: "Choose the normal route for the stable romance option later." },
+      6: {
+        note: "This is the key route-splitting rank. The choices below determine whether Ai follows the Temporary Lovers / Doomed Relationship Path or the Normal Path.",
+        routeNote: "For the Normal Path, choose “……” when Ai jokes that she could go out with you. The following invitation question only appears after that response. Choosing “I’ll be your boyfriend” puts you on the Temporary Lovers / Doomed Relationship Path.",
+        groups: [
+          group("“But if I can’t be loved, then what’s the point?!”", [
+            answer("Any answer", null),
+          ]),
+          group("“It’s not like I have any other redeeming qualities…”", [
+            answer("Any answer", null),
+          ]),
+          group("“Haha, just kidding...”", [
+            answer("“I’ll be your boyfriend.”", null, "Temporary Lovers / Doomed Relationship Path"),
+            answer("“……”", null, "Normal Path"),
+          ]),
+          group("“Hey… why don’t you and I just go out?” (Only appears if you chose “……” in the previous question.)", [
+            answer("“Sounds good.”", null, "Temporary Lovers / Doomed Relationship Path"),
+            answer("“Are you sure about that?”", null, "Normal Path"),
+          ]),
+        ],
+      },
       7: { groups: [group("Normal route — Ai apologizes for making you spend time with her", [answer("Say you do not mind", 3, "Normal route")]), group("Normal route — Ai asks why you are kind", [answer("Say you are friends", 3, "Normal route"), answer("Say she has a crush on you", 3, "Normal route"), answer("Say you are special to her", 2, "Normal route")]), group("Temporary lovers route", [answer("Compliment the clothes she chooses", 3, "Temporary lovers route"), answer("Reassure her she is pretty", 3, "Temporary lovers route")])] },
       8: { groups: [group("Normal route", [answer("Say fleeting feelings happen", 3, "Normal route")]), group("Temporary lovers route", [answer("Tell her you love her", 3, "Temporary lovers route"), answer("Say she naturally needs you", 3, "Temporary lovers route")])] },
-      9: { note: "The normal and temporary-lovers routes differ. On the temporary-lovers path, this stage can break the Social Link; follow the linked walkthrough carefully." },
+      9: {
+        note: "This is a major relationship decision. Choosing “We need time apart.” breaks Ai's Social Link permanently, and it cannot be advanced any further.",
+        groups: [
+          group("“I think we need to… break up.”", [
+            answer("Any answer", null),
+          ]),
+          group("“I’m so worthless...”", [
+            answer("“That’s not true.”", 3),
+            answer("“You decide your own worth.”", 3),
+            answer("“Then let’s find your value.”", 2),
+          ]),
+          group("“I’m sure you’ll eventually hate me… and then you’ll leave me.”", [
+            answer("Any answer", null),
+          ]),
+          group("“Is there any way… that we could just be friends?”", [
+            answer("“Sure.”", 3),
+            answer("“I knew the whole time.”", 3),
+            answer("“We need time apart.”", null, "Social Link breaks and cannot be advanced further"),
+          ]),
+        ],
+      },
       10: { note: "On the normal route, Rank 10 offers the stable romance choice. The temporary-lovers route does not progress to the same ending." },
     },
     generalNote: "Ai's route has rank-down and broken-link risks. Read the route note before selecting answers, and bring a Moon Persona for affinity bonuses.",
