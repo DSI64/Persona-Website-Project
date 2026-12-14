@@ -5,14 +5,29 @@
 .compendium-detail[data-game="P2"],
 .lightbox-content[data-game="P2"] { --game-accent: #ff4757; --badge-text: #ffffff; }
 
+.compendium-detail[data-game="P2IS"],
+.lightbox-content[data-game="P2IS"] { --game-accent: #ff4757; --badge-text: #ffffff; }
+
+.compendium-detail[data-game="P2EP"],
+.lightbox-content[data-game="P2EP"] { --game-accent: #ff4757; --badge-text: #ffffff; }
+
 .compendium-detail[data-game="P3"],
 .lightbox-content[data-game="P3"] { --game-accent: #00a2ff; --badge-text: #ffffff; }
+
+.compendium-detail[data-game="P3P"],
+.lightbox-content[data-game="P3P"] { --game-accent: #00a2ff; --badge-text: #ffffff; }
 
 .compendium-detail[data-game="P4"],
 .lightbox-content[data-game="P4"] { --game-accent: #ffd700; --badge-text: #111111; }
 
+.compendium-detail[data-game="P4G"],
+.lightbox-content[data-game="P4G"] { --game-accent: #ffd700; --badge-text: #111111; }
+
 .compendium-detail[data-game="P5"],
 .lightbox-content[data-game="P5"] { --game-accent: #ff003c; --badge-text: #ffffff; }
+
+.compendium-detail[data-game="P5R"],
+.lightbox-content[data-game="P5R"] { --game-accent: #ff003c; --badge-text: #ffffff; }
 
 .compendium-detail[data-game="Spinoffs"],
 .lightbox-content[data-game="Spinoffs"] { --game-accent: #3bf1d2; --badge-text: #ffffff; }
@@ -85,9 +100,14 @@
 
 .persona-list-item[data-game="P1"].active, .persona-list-item[data-game="P1"]:hover { border-color: #a259ff; }
 .persona-list-item[data-game="P2"].active, .persona-list-item[data-game="P2"]:hover { border-color: #ff4757; }
+.persona-list-item[data-game="P2IS"].active, .persona-list-item[data-game="P2IS"]:hover { border-color: #ff4757; }
+.persona-list-item[data-game="P2EP"].active, .persona-list-item[data-game="P2EP"]:hover { border-color: #ff4757; }
 .persona-list-item[data-game="P3"].active, .persona-list-item[data-game="P3"]:hover { border-color: #00a2ff; }
+.persona-list-item[data-game="P3P"].active, .persona-list-item[data-game="P3P"]:hover { border-color: #00a2ff; }
 .persona-list-item[data-game="P4"].active, .persona-list-item[data-game="P4"]:hover { border-color: #ffd700; }
+.persona-list-item[data-game="P4G"].active, .persona-list-item[data-game="P4G"]:hover { border-color: #ffd700; }
 .persona-list-item[data-game="P5"].active, .persona-list-item[data-game="P5"]:hover { border-color: #ff003c; }
+.persona-list-item[data-game="P5R"].active, .persona-list-item[data-game="P5R"]:hover { border-color: #ff003c; }
 .persona-list-item[data-game="Spinoffs"].active, .persona-list-item[data-game="Spinoffs"]:hover { border-color: #3bf1d2; }
 
 .persona-list-arcana {
