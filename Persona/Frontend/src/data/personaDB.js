@@ -5332,16 +5332,16 @@ export const personaDB = [
   // PERSONA 5: THE PHANTOM X (first Persona appearance)
   {
     id: "janosik",
-    name: "Jánošík (P5X)",
+    name: "Jánošík",
     arcana: "P5X Role: Assassin",
     originGame: "Spinoffs",
-    description: "",
+    description: "A hero out of Slovakian legend. He loved to steal from the rich and give to the poor, but would never kill innocent people. He was eventually tortured to death for his partner's betrayal. After his death, he was regarded as a symbol of overthrowing the powerful and novels and poems handed down from later generations also described and embellished his legendary life.",
     images: ["Jánošík - P5X Render"],
     affinities: {"elec": "Weak", "wind": "Weak", "bless": "Resist"}
   },
   {
     id: "robroy",
-    name: "Robroy (P5X)",
+    name: "Robroy",
     arcana: "P5X Role: Medic",
     originGame: "Spinoffs",
     description: "",
@@ -5350,46 +5350,46 @@ export const personaDB = [
   },
   {
     id: "awilda",
-    name: "Awilda (P5X)",
+    name: "Awilda",
     arcana: "P5X Role: Sweeper",
     originGame: "Spinoffs",
-    description: "",
+    description: "A female pirate from ancient Scandinavian legend She was a Geatish princess who fled from an unwanted arranged marriage and took to the seas. She lead a crew of young female pirates across the Baltic Sea, until she eventually married the Danish prince who defeated her.",
     images: ["Awilda - P5X Art"],
     affinities: {"elec": "Resist", "ice": "Weak"}
   },
   {
     id: "mandrin",
-    name: "Mandrin (P5X)",
+    name: "Mandrin",
     arcana: "P5X Role: Guardian",
     originGame: "Spinoffs",
-    description: "",
+    description: "An 18th century smuggler who rebelled against the royal government of France After the execution of his brother and friends, he sold smuggled goods in the city free of taxes, winning the support of the common people. After his arrest, the king planned to offer him a pardon, but was executed before he could do so.",
     images: ["Mandrin - P5X Art"],
     affinities: {"ice": "Resist", "bless": "Weak"}
   },
   {
     id: "chiyome",
-    name: "Chiyome (P5X)",
+    name: "Chiyome",
     arcana: "P5X Role: Elucidator",
     originGame: "Spinoffs",
-    description: "",
+    description: "The wife of Mochizuki Moritoki, and a legendary female ninja. During the Sengoku period, she was chosen by Takeda Shingen to serve as the head shrine maiden of Kai and Shinano provinces, and also headed a group of shrine maidens that wandered the country. It is said that these women were actually kunoichi, working as spies to gather information.",
     images: ["Chiyome - P5X Art"],
     affinities: {"phys": "Resist"}
   },
   {
     id: "ghino",
-    name: "Ghino (P5X)",
+    name: "Ghino",
     arcana: "P5X Role: Strategist",
     originGame: "Spinoffs",
-    description: "",
+    description: "A chivalrous thief from 13th century Italy. He stole from wealthy travelers, and would offer aid to the sick and injured. His deeds garnered him the support of the people, who considered him a gentleman.",
     images: ["Ghino - P5X Art"],
     affinities: {"bless": "Resist", "nuclear": "Weak"}
   },
   {
     id: "gentileschi",
-    name: "Gentileschi (P5X)",
+    name: "Gentileschi",
     arcana: "P5X Role: Saboteur",
     originGame: "Spinoffs",
-    description: "",
+    description: "A 17th-century female painter who was influenced by the style of Caravaggio. She was disgraced in an unfair trial, but she used her art to stand up against oppresssion and injustice. She was also the first woman to be a member of the Academia di Arte del Disegro, and produced a number of masterworks based on biblical themes.",
     images: ["Gentileschi - P5X Art"],
     affinities: {"curse": "Resist", "bless": "Weak"}
   },
@@ -5398,7 +5398,7 @@ export const personaDB = [
     name: "Leucothea",
     arcana: "P5X Role: Assassin",
     originGame: "Spinoffs",
-    description: "",
+    description: "A sea nymph who appears in Greek mythology, she is the goddess who protects sailors at sea. Originally a princess of Thebes, she was created divinity by Zeus after her death. Because she saved Odysseus when he was shipwrecked, she became known as the guardian of sailors. Her name means white goddess",
     images: [],
     affinities: {}
   },
@@ -5407,7 +5407,7 @@ export const personaDB = [
     name: "Terpsichore",
     arcana: "P5X Role: Assassin",
     originGame: "Spinoffs",
-    description: "",
+    description: "One of the Muses who appears in Greek mythology. She is the nymph who presides over the art of dance, and is often depicted holding a lyre. Her name means delight in dancing.",
     images: [],
     affinities: {}
   },
@@ -5416,7 +5416,7 @@ export const personaDB = [
     name: "Gorgyra",
     arcana: "P5X Role: Assassin",
     originGame: "Spinoffs",
-    description: "",
+    description: "A nymph from the underworld in Greek mythology. She is an attendant of the underworld goddess Hecate and Persephone. The torch she carries is said to drive people to madness.",
     images: [],
     affinities: {}
   },
@@ -5425,7 +5425,7 @@ export const personaDB = [
     name: "Apseudes",
     arcana: "P5X Role: Assassin",
     originGame: "Spinoffs",
-    description: "",
+    description: "One of the Neriedes, a sea goddess from Greek mythology. She is one of the daughters of Nereus and the Oceanid Doris, and from her father she inherited the reputation of being a truth-telling god. Her name can mean truth or shining one.",
     images: [],
     affinities: {}
   },
@@ -5434,7 +5434,7 @@ export const personaDB = [
     name: "Harpyia",
     arcana: "P5X Role: Assassin",
     originGame: "Spinoffs",
-    description: "",
+    description: "A legendary creature that appears in Greek mythology. She is the younger sister of the rainbow goddess Iris, but unlike her she is often depicted with wings and talons like a bird. In one story she attacked the prophet Phineus, but was driven off by Jason and the Argonauts. Her name means woman who steals.",
     images: [],
     affinities: {}
   },
@@ -5443,7 +5443,7 @@ export const personaDB = [
     name: "Terpsichore Frostgale",
     arcana: "P5X Role: Assassin",
     originGame: "Spinoffs",
-    description: "",
+    description: "One of the Muses who appears in Greek mythology. She is the nymph who presides over the art of dance, and is often depicted holding a lyre. Her name means delight in dancing.",
     images: [],
     affinities: {}
   },
@@ -5452,7 +5452,7 @@ export const personaDB = [
     name: "Thelxiepeia",
     arcana: "P5X Role: Assassin",
     originGame: "Spinoffs",
-    description: "",
+    description: "One of the sirens that appears in Greek mythology. She has a beautiful voice, which she uses to bewitch sailors and lead them to shipwreck. Unless they plug their ears and bind themselves to the mast, it is exceedingly difficult for them to resist the draw of her song. Her name means enchanting voice.",
     images: [],
     affinities: {}
   },
@@ -5461,7 +5461,7 @@ export const personaDB = [
     name: "Apseudes Stellar",
     arcana: "P5X Role: Assassin",
     originGame: "Spinoffs",
-    description: "",
+    description: "One of the Neriedes, a sea goddess from Greek mythology. She is one of the daughters of Nereus and the Oceanid Doris, and from her father she inherited the reputation of being a truth-telling god. Her name can mean truth or shining one.",
     images: [],
     affinities: {}
   },
@@ -5479,7 +5479,7 @@ export const personaDB = [
     name: "Awilda Sol",
     arcana: "P5X Role: Assassin",
     originGame: "Spinoffs",
-    description: "",
+    description: "A female pirate from ancient Scandinavian legend She was a Geatish princess who fled from an unwanted arranged marriage and took to the seas. She lead a crew of young female pirates across the Baltic Sea, until she eventually married the Danish prince who defeated her.",
     images: [],
     affinities: {}
   },
@@ -5488,7 +5488,7 @@ export const personaDB = [
     name: "Awilda Tropical",
     arcana: "P5X Role: Sweeper",
     originGame: "Spinoffs",
-    description: "",
+    description: "A female pirate from ancient Scandinavian legend She was a Geatish princess who fled from an unwanted arranged marriage and took to the seas. She lead a crew of young female pirates across the Baltic Sea, until she eventually married the Danish prince who defeated her.",
     images: [],
     affinities: {}
   },
@@ -5497,7 +5497,7 @@ export const personaDB = [
     name: "Meng Po Firecracker",
     arcana: "P5X Role: Sweeper",
     originGame: "Spinoffs",
-    description: "",
+    description: "A goddess of the underworld in Chinese mythology. She boils medicinal her s found in the underworld to create a soup known as the Waters of Oblivion, and anyone who drinks it will lose their memories. Any souls on their way to reincarnation must drink the soup in order to be reborn, but those who do not will retain memories of their past life.",
     images: [],
     affinities: {}
   },
@@ -5506,7 +5506,7 @@ export const personaDB = [
     name: "Nemertes Summer",
     arcana: "P5X Role: Sweeper",
     originGame: "Spinoffs",
-    description: "",
+    description: "A sea goddess from Greek mythology, and one of the Nereides. She is one of the daugthers of the sea deities Nereus and Doris, and is well known for her honesty. Her name means “unerring” and truthful.",
     images: [],
     affinities: {}
   },
@@ -5515,7 +5515,7 @@ export const personaDB = [
     name: "Ghino Notte",
     arcana: "P5X Role: Sweeper",
     originGame: "Spinoffs",
-    description: "",
+    description: "A chivalrous thief from 13th century Italy. He stole from wealthy travelers, and would offer aid to the sick and injured. His deeds garnered him the support of the people, who considered him a gentleman.",
     images: [],
     affinities: {}
   },
@@ -5524,7 +5524,7 @@ export const personaDB = [
     name: "Sahimochi-no-Kami",
     arcana: "P5X Role: Sweeper",
     originGame: "Spinoffs",
-    description: "",
+    description: "A deity that appears in the Kojiki and Nihon Shoki. It is said that he was chosen by the sea god Watatsumi and ferried Hoori-no-Mikoto from Watatsumi's palace to the earthly realm in a single day. Hoori presented him with a small knife on a cord around his neck, which is why his name means sword-bearer.",
     images: [],
     affinities: {}
   },
@@ -5533,7 +5533,7 @@ export const personaDB = [
     name: "Thalia",
     arcana: "P5X Role: Medic",
     originGame: "Spinoffs",
-    description: "",
+    description: "One of the Muses who appears in Greek mythology. She is the nymph who presides over comedy and idyllic poetry. She is the daughter of Zeus and Mnemosyne, the goddess of memory. She is often depicted holding a comedy mask. Her name means flourishing.",
     images: [],
     affinities: {}
   },
@@ -5542,7 +5542,7 @@ export const personaDB = [
     name: "Prosymna Seaside",
     arcana: "P5X Role: Medic",
     originGame: "Spinoffs",
-    description: "",
+    description: "A water spirit appearing in Greek mythology, and one of the Naiades. She and her sisters Acraea and Euboea served as nurses to Zeus’ wife Hera, and raised her together. Her name means celebrate in song.",
     images: [],
     affinities: {}
   },
@@ -5551,7 +5551,7 @@ export const personaDB = [
     name: "Styx",
     arcana: "P5X Role: Guardian",
     originGame: "Spinoffs",
-    description: "",
+    description: "A water spirit from Greek mythology, and one of the Oceanides. She is the deific representation of the river in the underworld separating the realm of the living from the dead. The gods of Olympus are said to drink from the waters of the River Styx when they swear oaths.",
     images: [],
     affinities: {}
   },
@@ -5560,16 +5560,16 @@ export const personaDB = [
     name: "Amalthea",
     arcana: "P5X Role: Guardian",
     originGame: "Spinoffs",
-    description: "",
+    description: "A water spirit who appears in Greek Mythology, a nymph who appears as a female goat. It is also said she actually was a goat. She served as the foster mother of the infant Zeus, nursing him with goat’s milk.",
     images: [],
     affinities: {}
   },
   {
     id: "mandrin-frontier",
-    name: "Mandrin Frontier",
+    name: "Mandrin Gunslinger",
     arcana: "P5X Role: Guardian",
     originGame: "Spinoffs",
-    description: "",
+    description: "An 18th century smuggler who rebelled against the royal government of France After the execution of his brother and friends, he sold smuggled goods in the city free of taxes, winning the support of the common people. After his arrest, the king planned to offer him a pardon, but was executed before he could do so.",
     images: [],
     affinities: {}
   },
@@ -5578,7 +5578,7 @@ export const personaDB = [
     name: "Prosymna",
     arcana: "P5X Role: Strategist",
     originGame: "Spinoffs",
-    description: "",
+    description: "A water spirit appearing in Greek mythology, and one of the Naiades. She and her sisters Acraea and Euboea served as nurses to Zeus’ wife Hera, and raised her together. Her name means celebrate in song.",
     images: [],
     affinities: {}
   },
@@ -5587,7 +5587,7 @@ export const personaDB = [
     name: "Erytheia",
     arcana: "P5X Role: Strategist",
     originGame: "Spinoffs",
-    description: "",
+    description: "A nymph from Greek mythology said to reside in an orchard, and one of the Hesperides. The island of Hesperides was at the far western edge of the world, and she guarded the golden apple tree that grew there. Her name means the red woman.",
     images: [],
     affinities: {}
   },
@@ -5596,7 +5596,7 @@ export const personaDB = [
     name: "Daeira",
     arcana: "P5X Role: Strategist",
     originGame: "Spinoffs",
-    description: "",
+    description: "A water spirit from Greek mythology, and one of the Oceanides. She is one of the goddess who governs the sea, springs and underground waters. She gave birth to a son, Eleusis, with Hermes.",
     images: [],
     affinities: {}
   },
@@ -5605,7 +5605,7 @@ export const personaDB = [
     name: "Calliope",
     arcana: "P5X Role: Strategist",
     originGame: "Spinoffs",
-    description: "",
+    description: "One of the Muses who appears in Greek mythology. She is the nymph who governs epic poetry. She is a wise goddess and skilled orator, and carries a writing board and stylus. She has many other duties as well, including mediating disputes between other goddesses. Her name means beautiful voice.",
     images: [],
     affinities: {}
   },
@@ -5614,7 +5614,7 @@ export const personaDB = [
     name: "Chiyome Tempest",
     arcana: "P5X Role: Strategist",
     originGame: "Spinoffs",
-    description: "",
+    description: "The wife of Mochizuki Moritoki, and a legendary female ninja. During the Sengoku period, she was chosen by Takeda Shingen to serve as the head shrine maiden of Kai and Shinano provinces, and also headed a group of shrine maidens that wandered the country. It is said that these women were actually kunoichi, working as spies to gather information.",
     images: [],
     affinities: {}
   },
@@ -5623,7 +5623,7 @@ export const personaDB = [
     name: "Pitys",
     arcana: "P5X Role: Strategist",
     originGame: "Spinoffs",
-    description: "",
+    description: "A mountain goddess from Greek Mythology. While fleeing from Pan’s aggressive advances, she fell from a cliff and was turned into a pine tree. Her name means pine.",
     images: [],
     affinities: {}
   },
@@ -5632,7 +5632,7 @@ export const personaDB = [
     name: "Thalia Summer",
     arcana: "P5X Role: Strategist",
     originGame: "Spinoffs",
-    description: "",
+    description: "One of the Muses who appears in Greek mythology. She is the nymph who presides over comedy and idyllic poetry. She is the daughter of Zeus and Mnemosyne, the goddess of memory. She is often depicted holding a comedy mask. Her name means flourishing.",
     images: [],
     affinities: {}
   },
@@ -5641,7 +5641,7 @@ export const personaDB = [
     name: "Syke",
     arcana: "P5X Role: Saboteur",
     originGame: "Spinoffs",
-    description: "",
+    description: "A tree spirit from Greek mythology, and one of the Hamadryades. She has 8 sisters. Her name means fig tree.",
     images: [],
     affinities: {}
   },
@@ -5650,7 +5650,7 @@ export const personaDB = [
     name: "Ampelos",
     arcana: "P5X Role: Saboteur",
     originGame: "Spinoffs",
-    description: "",
+    description: "A tree spirit from Greek mythology, and one of the Hamadryades. She has 8 sisters. Her name means grape vine.",
     images: [],
     affinities: {}
   },
@@ -5659,7 +5659,7 @@ export const personaDB = [
     name: "Meng Po",
     arcana: "P5X Role: Saboteur",
     originGame: "Spinoffs",
-    description: "",
+    description: "A goddess of the underworld in Chinese mythology. She boils medicinal her s found in the underworld to create a soup known as the Waters of Oblivion, and anyone who drinks it will lose their memories. Any souls on their way to reincarnation must drink the soup in order to be reborn, but those who do not will retain memories of their past life.",
     images: [],
     affinities: {}
   },
@@ -5668,7 +5668,7 @@ export const personaDB = [
     name: "Aura",
     arcana: "P5X Role: Saboteur",
     originGame: "Spinoffs",
-    description: "",
+    description: "A wind goddess from Greek Mythology. She is sometimes mistaken for a group of breeze nymphs that share a similar name. Her name means fresh air.",
     images: [],
     affinities: {}
   },
@@ -5677,7 +5677,7 @@ export const personaDB = [
     name: "Minthe",
     arcana: "P5X Role: Saboteur",
     originGame: "Spinoffs",
-    description: "",
+    description: "A nymph of the underworld from Greek Mythology who was deeply beloved by the god Hades. Because of this, Queen Persephone murdered her out of jealousy, after her death she became a mint plant growing from the earth. Her name means sweet fragrance.",
     images: [],
     affinities: {}
   },
@@ -5686,7 +5686,7 @@ export const personaDB = [
     name: "Kiskil-lilla",
     arcana: "P5X Role: Saboteur",
     originGame: "Spinoffs",
-    description: "",
+    description: "A demon of the night in Sumerian mythology, associated with storms and dreams. She serves as the protector of the goddess Inanna, ensuring her safe passage during her nightly journeys through the underworld. She is often depicted as a beautiful women with bird-like claws, accompanied by two cats.",
     images: [],
     affinities: {}
   },
@@ -5695,7 +5695,7 @@ export const personaDB = [
     name: "Nian Shou",
     arcana: "P5X Role: Saboteur",
     originGame: "Spinoffs",
-    description: "",
+    description: "A beast from Chinese mythology that appears on Lunar New Year's Eve. It is said to attack villages, eating crops, livestock, and even children. It fears loud noises and the color red, resulting in the tradition of people letting off firecrackers and decorating their houses with red cloth and lanterns to ward them off.",
     images: [],
     affinities: {}
   },
@@ -5704,7 +5704,7 @@ export const personaDB = [
     name: "Cleodora",
     arcana: "P5X Role: Elucidator",
     originGame: "Spinoffs",
-    description: "",
+    description: "One of the Thriae, a nymph who predicted the future by throwing pebbles. Her father was the river god Cephissus, and her two sisters were Melaina and Daphnis. They lived on Mount Parnassus, where the child she bore with Poseidon built a great city.",
     images: [],
     affinities: {}
   },
@@ -5713,7 +5713,7 @@ export const personaDB = [
     name: "Nemertes",
     arcana: "P5X Role: Elucidator",
     originGame: "Spinoffs",
-    description: "",
+    description: "A sea goddess from Greek mythology, and one of the Nereides. She is one of the daugthers of the sea deities Nereus and Doris, and is well known for her honesty. Her name means “unerring” and truthful.",
     images: [],
     affinities: {}
   },
@@ -5722,7 +5722,7 @@ export const personaDB = [
     name: "Urania",
     arcana: "P5X Role: Elucidator",
     originGame: "Spinoffs",
-    description: "",
+    description: "One of the Muses in Greek mythology, she is a nymph with dominion over astrology and astronomy. She carries a staff, compass, and armillary sphere. She is adept at predicting the future, and many people seek out her prophetic wisdom. Her name means woman of the heavens.",
     images: [],
     affinities: {}
   },
@@ -5731,7 +5731,7 @@ export const personaDB = [
     name: "Euterpe",
     arcana: "P5X Role: Elucidator",
     originGame: "Spinoffs",
-    description: "",
+    description: "One of the Muses who appears in Greek Mythology. She is the nymph who presides over poetry. She is the daughter of Zeus and Mnemosyne, the goddess of memory. She is often depicted as a goddess holding a flute. Her name means delight.",
     images: [],
     affinities: {}
   },
