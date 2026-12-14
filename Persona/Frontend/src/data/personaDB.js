@@ -5735,5 +5735,4 @@ export const personaDB = [
     images: [],
     affinities: {}
   },
-
 ];
