@@ -175,10 +175,10 @@ export const personaDB = [
     id: "cerberus",
     name: "Cerberus",
     arcana: "Strength",
-    originGame: "P1",
+    originGame: "P3",
     description: "The giant hound that guards the great abyss, Tartarus. He answers to Hades, the lord of the underworld, and keeps watch for both intruders and escapees. He was born from Typhon and Echidna, and is the older brother of Orthrus.",
     images: ["Cerberus - P3 Art"],
-    affinities: {"fire":"Null","light":"Weak","dark":"Null"}
+    affinities: {"ice":"Weak","fire":"Resist","nuclear":"Resist"}
   },
   {
     id: "nemesis",
@@ -655,7 +655,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A magical horse from Irish mythology, associated with Manannán mac Lir and able to travel across land and sea.",
     images: [],
-    affinities: {}
+    affinities: {"tech":"Null","rush":"Null","whip":"Weak","gun":"Weak"}
   },
   {
     id: "byakko",
@@ -2153,7 +2153,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "A regional name for Ebisu, the Japanese god of fishing, honest commerce, and good fortune.",
     images: [],
-    affinities: {}
+    affinities: {"magic":"Resist","ph":"Weak"}
   },
   {
     id: "peri",
@@ -3001,7 +3001,7 @@ export const personaDB = [
     originGame: "P3",
     description: "The Greek personification of doom, the inescapable fate that leads mortals toward their appointed end.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Repel","dark":"Repel"}
   },
   {
     id: "naga",
@@ -3091,7 +3091,7 @@ export const personaDB = [
     originGame: "P3",
     description: "The Greek god of sleep, twin brother of Thanatos and son of Nyx, who brings rest to gods and mortals.",
     images: [],
-    affinities: {}
+    affinities: {"light":"Repel","dark":"Drain"}
   },
   {
     id: "fortuna",
@@ -3372,7 +3372,7 @@ export const personaDB = [
     originGame: "P3P",
     description: "The female protagonist’s version of Orpheus, the Greek musician who journeys to the underworld to reclaim Eurydice.",
     images: [],
-    affinities: {}
+    affinities: {"elec":"Weak","bless":"Resist","curse":"Weak"}
   },
 
   // --- PERSONA 4 ---
@@ -3941,7 +3941,7 @@ export const personaDB = [
     originGame: "P4",
     description: "The Chinese phoenix, an auspicious bird that symbolizes virtue, harmony, and the arrival of a just ruler.",
     images: [],
-    affinities: {}
+    affinities: {"ice":"Resist","elec":"Weak","wind":"Resist"}
   },
   {
     id: "gdon",
@@ -4807,7 +4807,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "Dis Pater is a Roman underworld deity associated with wealth beneath the earth and the realm of the dead.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Repel"}
   },
   {
     id: "alp",
@@ -4816,7 +4816,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "An alp is a Germanic nightmare spirit said to sit on sleepers’ chests and cause frightening dreams.",
     images: [],
-    affinities: {}
+    affinities: {"ice":"Weak","light":"Resist"}
   },
   {
     id: "moh-shuvuu",
@@ -4843,7 +4843,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A Japanese land-pulling deity in the Izumo tradition, famed for drawing new territory into the islands.",
     images: [],
-    affinities: {}
+    affinities: {"strike":"Resist","wind":"Weak"}
   },
   {
     id: "azumi",
@@ -4861,7 +4861,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A shape-shifting female monster in Greek myth, associated with Hecate and known for haunting travelers at night.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Weak","elec":"Resist","wind":"Resist"}
   },
   {
     id: "tsuchigumo",
@@ -4888,7 +4888,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A small hidden people from Ainu folklore, said to live beneath butterbur leaves and avoid direct contact with humans.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Weak","ice":"Resist","wind":"Resist"}
   },
   {
     id: "ikusa",
@@ -4897,7 +4897,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A battle-spirit name evoking the Japanese concept of war and armed conflict, presented as a martial Persona in the Q series.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Weak","ice":"Resist","dark":"Null"}
   },
   {
     id: "astaroth",
@@ -4933,7 +4933,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A monstrous serpent from Japanese folklore, a name associated with the many-headed dragon defeated by Susanoo.",
     images: [],
-    affinities: {}
+    affinities: {"ice":"Resist","nuclear":"Weak","curse":"Resist"}
   },
   {
     id: "turdak",
@@ -4951,7 +4951,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A rider inspired by the red horseman of Revelation, traditionally associated with war and the removal of peace.",
     images: [],
-    affinities: {}
+    affinities: {"bless":"Weak","curse":"Resist"}
   },
   {
     id: "black-rider",
@@ -4960,7 +4960,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A rider inspired by the black horseman of Revelation, whose scales symbolize famine and scarcity.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Weak","ice":"Drain","bless":"Resist","curse":"Resist"}
   },
   {
     id: "ophanim",
@@ -5014,7 +5014,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "Prince Nezha, the youthful Chinese warrior deity whose magical weapons and fiery wheels aid him in battling demons.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Resist","elec":"Weak"}
   },
   {
     id: "qing-long",
@@ -5023,7 +5023,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "The Azure Dragon, a guardian beast of the east in Chinese cosmology and a symbol of spring and renewal.",
     images: [],
-    affinities: {}
+    affinities: {"ice":"Resist","nuclear":"Weak"}
   },
   {
     id: "huang-long",
@@ -5032,7 +5032,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "The Yellow Dragon, a sacred beast of Chinese cosmology associated with the centre and imperial authority.",
     images: [],
-    affinities: {}
+    affinities: {"elec":"Resist","psy":"Weak","nuclear":"Resist","curse":"Resist"}
   },
   {
     id: "baihu",
@@ -5041,7 +5041,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "The White Tiger, guardian of the west in Chinese cosmology and a symbol of autumn and martial strength.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Weak","ice":"Resist","nuclear":"Weak","curse":"Resist"}
   },
 
   // PERSONA Q2 (first Persona appearance)
@@ -5106,7 +5106,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "The Queen Mother of the West, a major Chinese goddess associated with immortality and a paradise in the Kunlun Mountains.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Weak","gun":"Weak","strike":"Weak","havoc":"Weak","fire":"Resist","water":"Resist","wind":"Resist","earth":"Resist","ice":"Resist","elec":"Resist","nuclear":"Resist","light":"Resist","dark":"Resist","gravity":"Resist","psy":"Resist","phys":"Weak"}
   },
   {
     id: "huang-di",
@@ -5142,7 +5142,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A member of the cherubim, a high order of angelic beings associated with sacred guardianship and divine presence.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Repel","ice":"Repel","wind":"Repel","earth":"Repel","elec":"Repel","nuclear":"Repel","blast":"Repel","gravity":"Repel","death":"Weak","curse":"Weak","expel":"Repel","bless":"Null"}
   },
   {
     id: "kresnik",
@@ -5400,7 +5400,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A sea nymph who appears in Greek mythology, she is the goddess who protects sailors at sea. Originally a princess of Thebes, she was created divinity by Zeus after her death. Because she saved Odysseus when he was shipwrecked, she became known as the guardian of sailors. Her name means white goddess",
     images: [],
-    affinities: {}
+    affinities: {"wind":"Resist","psy":"Weak"}
   },
   {
     id: "terpsichore",
@@ -5409,7 +5409,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "One of the Muses who appears in Greek mythology. She is the nymph who presides over the art of dance, and is often depicted holding a lyre. Her name means delight in dancing.",
     images: [],
-    affinities: {}
+    affinities: {"ice":"Resist","psy":"Weak"}
   },
   {
     id: "gorgyra",
@@ -5418,7 +5418,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A nymph from the underworld in Greek mythology. She is an attendant of the underworld goddess Hecate and Persephone. The torch she carries is said to drive people to madness.",
     images: [],
-    affinities: {}
+    affinities: {"elec":"Weak","curse":"Resist"}
   },
   {
     id: "apseudes",
@@ -5427,7 +5427,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "One of the Neriedes, a sea goddess from Greek mythology. She is one of the daughters of Nereus and the Oceanid Doris, and from her father she inherited the reputation of being a truth-telling god. Her name can mean truth or shining one.",
     images: [],
-    affinities: {}
+    affinities: {"ice":"Weak","elec":"Resist"}
   },
   {
     id: "harpyia",
@@ -5436,7 +5436,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A legendary creature that appears in Greek mythology. She is the younger sister of the rainbow goddess Iris, but unlike her she is often depicted with wings and talons like a bird. In one story she attacked the prophet Phineus, but was driven off by Jason and the Argonauts. Her name means woman who steals.",
     images: [],
-    affinities: {}
+    affinities: {"phys":"Resist","gun":"Weak"}
   },
   {
     id: "terpsichore-frostgale",
@@ -5445,7 +5445,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "One of the Muses who appears in Greek mythology. She is the nymph who presides over the art of dance, and is often depicted holding a lyre. Her name means delight in dancing.",
     images: [],
-    affinities: {}
+    affinities: {"ice":"Resist","wind":"Resist","psy":"Weak","bless":"Weak"}
   },
   {
     id: "thelxiepeia",
@@ -5454,7 +5454,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "One of the sirens that appears in Greek mythology. She has a beautiful voice, which she uses to bewitch sailors and lead them to shipwreck. Unless they plug their ears and bind themselves to the mast, it is exceedingly difficult for them to resist the draw of her song. Her name means enchanting voice.",
     images: [],
-    affinities: {}
+    affinities: {"elec":"Weak","curse":"Resist"}
   },
   {
     id: "apseudes-stellar",
@@ -5463,7 +5463,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "One of the Neriedes, a sea goddess from Greek mythology. She is one of the daughters of Nereus and the Oceanid Doris, and from her father she inherited the reputation of being a truth-telling god. Her name can mean truth or shining one.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Weak","bless":"Resist"}
   },
   {
     id: "asterope",
@@ -5472,7 +5472,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "",
     images: [],
-    affinities: {}
+    affinities: {"psy":"Resist","nuclear":"Weak"}
   },
   {
     id: "awilda-sol",
@@ -5481,7 +5481,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A female pirate from ancient Scandinavian legend She was a Geatish princess who fled from an unwanted arranged marriage and took to the seas. She lead a crew of young female pirates across the Baltic Sea, until she eventually married the Danish prince who defeated her.",
     images: [],
-    affinities: {}
+    affinities: {"nuclear":"Weak","bless":"Resist"}
   },
   {
     id: "awilda-tropical",
@@ -5490,7 +5490,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A female pirate from ancient Scandinavian legend She was a Geatish princess who fled from an unwanted arranged marriage and took to the seas. She lead a crew of young female pirates across the Baltic Sea, until she eventually married the Danish prince who defeated her.",
     images: [],
-    affinities: {}
+    affinities: {"elec":"Resist","wind":"Weak"}
   },
   {
     id: "meng-po-firecracker",
@@ -5499,7 +5499,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A goddess of the underworld in Chinese mythology. She boils medicinal her s found in the underworld to create a soup known as the Waters of Oblivion, and anyone who drinks it will lose their memories. Any souls on their way to reincarnation must drink the soup in order to be reborn, but those who do not will retain memories of their past life.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Resist","wind":"Weak"}
   },
   {
     id: "nemertes-summer",
@@ -5508,7 +5508,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A sea goddess from Greek mythology, and one of the Nereides. She is one of the daugthers of the sea deities Nereus and Doris, and is well known for her honesty. Her name means “unerring” and truthful.",
     images: [],
-    affinities: {}
+    affinities: {"ice":"Resist","bless":"Weak"}
   },
   {
     id: "ghino-notte",
@@ -5517,7 +5517,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A chivalrous thief from 13th century Italy. He stole from wealthy travelers, and would offer aid to the sick and injured. His deeds garnered him the support of the people, who considered him a gentleman.",
     images: [],
-    affinities: {}
+    affinities: {"nuclear":"Weak","bless":"Resist"}
   },
   {
     id: "sahimochi-no-kami",
@@ -5526,7 +5526,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A deity that appears in the Kojiki and Nihon Shoki. It is said that he was chosen by the sea god Watatsumi and ferried Hoori-no-Mikoto from Watatsumi's palace to the earthly realm in a single day. Hoori presented him with a small knife on a cord around his neck, which is why his name means sword-bearer.",
     images: [],
-    affinities: {}
+    affinities: {"ice":"Resist","nuclear":"Weak"}
   },
   {
     id: "thalia",
@@ -5535,7 +5535,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "One of the Muses who appears in Greek mythology. She is the nymph who presides over comedy and idyllic poetry. She is the daughter of Zeus and Mnemosyne, the goddess of memory. She is often depicted holding a comedy mask. Her name means flourishing.",
     images: [],
-    affinities: {}
+    affinities: {"nuclear":"Weak","bless":"Resist"}
   },
   {
     id: "prosymna-seaside",
@@ -5544,7 +5544,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A water spirit appearing in Greek mythology, and one of the Naiades. She and her sisters Acraea and Euboea served as nurses to Zeus’ wife Hera, and raised her together. Her name means celebrate in song.",
     images: [],
-    affinities: {}
+    affinities: {"psy":"Resist","curse":"Weak"}
   },
   {
     id: "styx",
@@ -5553,7 +5553,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A water spirit from Greek mythology, and one of the Oceanides. She is the deific representation of the river in the underworld separating the realm of the living from the dead. The gods of Olympus are said to drink from the waters of the River Styx when they swear oaths.",
     images: [],
-    affinities: {}
+    affinities: {"nuclear":"Weak","bless":"Resist"}
   },
   {
     id: "amalthea",
@@ -5562,7 +5562,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A water spirit who appears in Greek Mythology, a nymph who appears as a female goat. It is also said she actually was a goat. She served as the foster mother of the infant Zeus, nursing him with goat’s milk.",
     images: [],
-    affinities: {}
+    affinities: {"ice":"Resist","bless":"Weak"}
   },
   {
     id: "mandrin-frontier",
@@ -5571,7 +5571,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "An 18th century smuggler who rebelled against the royal government of France After the execution of his brother and friends, he sold smuggled goods in the city free of taxes, winning the support of the common people. After his arrest, the king planned to offer him a pardon, but was executed before he could do so.",
     images: [],
-    affinities: {}
+    affinities: {"gun":"Resist","bless":"Weak"}
   },
   {
     id: "prosymna",
@@ -5580,7 +5580,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A water spirit appearing in Greek mythology, and one of the Naiades. She and her sisters Acraea and Euboea served as nurses to Zeus’ wife Hera, and raised her together. Her name means celebrate in song.",
     images: [],
-    affinities: {}
+    affinities: {"psy":"Resist","curse":"Weak"}
   },
   {
     id: "erytheia",
@@ -5589,7 +5589,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A nymph from Greek mythology said to reside in an orchard, and one of the Hesperides. The island of Hesperides was at the far western edge of the world, and she guarded the golden apple tree that grew there. Her name means the red woman.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Weak","bless":"Resist"}
   },
   {
     id: "daeira",
@@ -5598,7 +5598,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A water spirit from Greek mythology, and one of the Oceanides. She is one of the goddess who governs the sea, springs and underground waters. She gave birth to a son, Eleusis, with Hermes.",
     images: [],
-    affinities: {}
+    affinities: {"psy":"Resist","curse":"Weak"}
   },
   {
     id: "calliope",
@@ -5607,7 +5607,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "One of the Muses who appears in Greek mythology. She is the nymph who governs epic poetry. She is a wise goddess and skilled orator, and carries a writing board and stylus. She has many other duties as well, including mediating disputes between other goddesses. Her name means beautiful voice.",
     images: [],
-    affinities: {}
+    affinities: {"ice":"Weak","elec":"Resist"}
   },
   {
     id: "chiyome-tempest",
@@ -5616,7 +5616,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "The wife of Mochizuki Moritoki, and a legendary female ninja. During the Sengoku period, she was chosen by Takeda Shingen to serve as the head shrine maiden of Kai and Shinano provinces, and also headed a group of shrine maidens that wandered the country. It is said that these women were actually kunoichi, working as spies to gather information.",
     images: [],
-    affinities: {}
+    affinities: {"wind":"Resist","psy":"Weak"}
   },
   {
     id: "pitys",
@@ -5625,7 +5625,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A mountain goddess from Greek Mythology. While fleeing from Pan’s aggressive advances, she fell from a cliff and was turned into a pine tree. Her name means pine.",
     images: [],
-    affinities: {}
+    affinities: {"phys":"Resist","gun":"Weak"}
   },
   {
     id: "thalia-summer",
@@ -5634,7 +5634,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "One of the Muses who appears in Greek mythology. She is the nymph who presides over comedy and idyllic poetry. She is the daughter of Zeus and Mnemosyne, the goddess of memory. She is often depicted holding a comedy mask. Her name means flourishing.",
     images: [],
-    affinities: {}
+    affinities: {"nuclear":"Weak","bless":"Resist"}
   },
   {
     id: "syke",
@@ -5643,7 +5643,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A tree spirit from Greek mythology, and one of the Hamadryades. She has 8 sisters. Her name means fig tree.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Resist","wind":"Weak"}
   },
   {
     id: "ampelos",
@@ -5652,7 +5652,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A tree spirit from Greek mythology, and one of the Hamadryades. She has 8 sisters. Her name means grape vine.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Weak","nuclear":"Resist"}
   },
   {
     id: "meng-po",
@@ -5661,7 +5661,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A goddess of the underworld in Chinese mythology. She boils medicinal her s found in the underworld to create a soup known as the Waters of Oblivion, and anyone who drinks it will lose their memories. Any souls on their way to reincarnation must drink the soup in order to be reborn, but those who do not will retain memories of their past life.",
     images: [],
-    affinities: {}
+    affinities: {"elec":"Weak","curse":"Resist"}
   },
   {
     id: "aura",
@@ -5670,7 +5670,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A wind goddess from Greek Mythology. She is sometimes mistaken for a group of breeze nymphs that share a similar name. Her name means fresh air.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Resist","wind":"Weak"}
   },
   {
     id: "minthe",
@@ -5679,7 +5679,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A nymph of the underworld from Greek Mythology who was deeply beloved by the god Hades. Because of this, Queen Persephone murdered her out of jealousy, after her death she became a mint plant growing from the earth. Her name means sweet fragrance.",
     images: [],
-    affinities: {}
+    affinities: {"ice":"Resist","bless":"Weak"}
   },
   {
     id: "kiskil-lilla",
@@ -5688,7 +5688,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A demon of the night in Sumerian mythology, associated with storms and dreams. She serves as the protector of the goddess Inanna, ensuring her safe passage during her nightly journeys through the underworld. She is often depicted as a beautiful women with bird-like claws, accompanied by two cats.",
     images: [],
-    affinities: {}
+    affinities: {"elec":"Weak","wind":"Resist"}
   },
   {
     id: "nian-shou",
@@ -5697,7 +5697,7 @@ export const personaDB = [
     originGame: "Spinoffs",
     description: "A beast from Chinese mythology that appears on Lunar New Year's Eve. It is said to attack villages, eating crops, livestock, and even children. It fears loud noises and the color red, resulting in the tradition of people letting off firecrackers and decorating their houses with red cloth and lanterns to ward them off.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Weak","ice":"Resist","elec":"Resist","curse":"Resist"}
   },
   {
     id: "cleodora",
