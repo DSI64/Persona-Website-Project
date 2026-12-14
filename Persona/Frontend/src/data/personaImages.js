@@ -1,7 +1,7 @@
 // ============================================================
-// AUTO-GENERATED FILE
-// Persona compendium artwork map (corrected against current public assets)
+// Persona compendium artwork map
 // Keys correspond to personaDB.js record IDs.
+// All paths are relative to the Vite public directory.
 // ============================================================
 
 export const PERSONA_IMAGES = {
@@ -74,6 +74,7 @@ export const PERSONA_IMAGES = {
   "azazel": "/images/Persona Artwork/P2EP/Azazel_EP.webp",
   "azrael": "/images/Persona Artwork/P1/Azrael_P1.webp",
   "azumi": "/images/Persona Artwork/PQ/Azumi_29.webp",
+  "baal": "/images/Persona Artwork/P1/Baal.webp",
   "baal-zebul": "/images/Persona Artwork/P3/Beelzebub_29.webp",
   "bacchus": "/images/Persona Artwork/P2IS/Bacchus_IS.webp",
   "bai-suzhen": "/images/Persona Artwork/PQ2/Bai Suzhen.webp",
@@ -99,6 +100,7 @@ export const PERSONA_IMAGES = {
   "brahma": "/images/Persona Artwork/P1/Brahma_P1.webp",
   "bres": "/images/Persona Artwork/P1/bres.webp",
   "brigid": "/images/Persona Artwork/P1/P1_Brigid.webp",
+  "budai": "/images/Persona Artwork/P2IS/Budai.webp",
   "bugbear": "/images/Persona Artwork/P5/bugbear.webp",
   "bugs": "/images/Persona Artwork/P5/Bugs.webp",
   "byakhee": "/images/Persona Artwork/P5/01346_Byakhee.webp",
@@ -128,6 +130,7 @@ export const PERSONA_IMAGES = {
   "crystal-skull": "/images/Persona Artwork/P5/Crystal Skull.jpg",
   "cu-chulainn": "/images/Persona Artwork/P1/cu-chulainn.webp",
   "cu-sith": "/images/Persona Artwork/P4/P4_Cu_Sith.webp",
+  "culebre": "/images/Persona Artwork/P2IS/Culebre.webp",
   "cybele": "/images/Persona Artwork/P3/Cybele_29.webp",
   "daeira": "/images/Persona Artwork/P5X/Daeira.webp",
   "dagda": "/images/Persona Artwork/P2IS/Dagda_IS.webp",
@@ -154,6 +157,7 @@ export const PERSONA_IMAGES = {
   "euterpe": "/images/Persona Artwork/P5X/P5X_Euterpe.webp",
   "fafnir": "/images/Persona Artwork/P5/Fafnir.webp",
   "fariedone": "/images/Persona Artwork/P2EP/Fariedone_EP.webp",
+  "fearal": "/images/Persona Artwork/P2EP/Fearal - Fjalar.webp",
   "feng-huang": "/images/Persona Artwork/P4/P5X_Feng_Huang.webp",
   "fenrir": "/images/Persona Artwork/P2IS/FenrirSMT.webp",
   "fjalar": "/images/Persona Artwork/P2IS/Fjalar_IS.webp",
@@ -306,6 +310,7 @@ export const PERSONA_IMAGES = {
   "kresnik": "/images/Persona Artwork/PQ2/Kresnik_29.webp",
   "kudlak": "/images/Persona Artwork/PQ2/01190_Kudlak.webp",
   "kumbhanda": "/images/Persona Artwork/P3/P5X_Kumbhanda_uncensored.webp",
+  "kundali-vidyaraja": "/images/Persona Artwork/P2IS/Kundali Vidyaraja.webp",
   "kurama-tengu": "/images/Persona Artwork/P3/P5X_Kurama_Tengu.webp",
   "kushinada": "/images/Persona Artwork/P5/P5X_Kushinada.webp",
   "kushinada-hime": "/images/Persona Artwork/P4/P5X_Kushinada-Hime.webp",
@@ -322,6 +327,7 @@ export const PERSONA_IMAGES = {
   "loki": "/images/Persona Artwork/P1/loki.webp",
   "loki-p5": "/images/Persona Artwork/P5/loki-p5.png",
   "longinus": "/images/Persona Artwork/PQ2/01015_Longinus.webp",
+  "longma": "/images/Persona Artwork/P2IS/Longma.webp",
   "lorelei": "/images/Persona Artwork/PQ2/DS_Lorelei.webp",
   "lucia": "/images/Persona Artwork/P3/lucia.webp",
   "lucifer": "/images/Persona Artwork/P1/lucifer.png",
@@ -346,6 +352,7 @@ export const PERSONA_IMAGES = {
   "marduk": "/images/Persona Artwork/P1/Marduk_P1.webp",
   "maria": "/images/Persona Artwork/P5/Maria_29.webp",
   "mars": "/images/Persona Artwork/P2IS/Mars_IS.webp",
+  "marshal-tianpeng": "/images/Persona Artwork/P2IS/Marshal Tianpeng.webp",
   "masakado": "/images/Persona Artwork/P3/masakado.webp",
   "maso": "/images/Persona Artwork/P1/maso.png",
   "matador": "/images/Persona Artwork/P3/P5X_Matador_uncensored.webp",
@@ -396,6 +403,7 @@ export const PERSONA_IMAGES = {
   "nemhain": "/images/Persona Artwork/P1/Nemhain_P.webp",
   "nezha": "/images/Persona Artwork/PQ/Nezha Tazai.png",
   "nezha-taizi": "/images/Persona Artwork/PQ/Nezha Tazai.png",
+  "nian-shou": "/images/Persona Artwork/P5X/P5X_Nian_Artwork.webp",
   "nidhoggr": "/images/Persona Artwork/P3/Nidhogg.webp",
   "nigi-mitama": "/images/Persona Artwork/P3/nigi-mitama.webp",
   "nike": "/images/Persona Artwork/P1/nike.webp",
@@ -447,6 +455,7 @@ export const PERSONA_IMAGES = {
   "phoenix": "/images/Persona Artwork/P2IS/DS_Phoenix.webp",
   "pisaca": "/images/Persona Artwork/P5/SMT_III_Pisaca.webp",
   "pithos": "/images/Persona Artwork/Spinoffs/Pithos.webp",
+  "pitys": "/images/Persona Artwork/P5X/P5X_Pitys.webp",
   "pixie": "/images/Persona Artwork/P1/pixie.webp",
   "poltergeist": "/images/Persona Artwork/P2IS/Poltergeistart.PNG.webp",
   "polydeuces": "/images/Persona Artwork/P3/polydeuces.webp",
@@ -478,6 +487,7 @@ export const PERSONA_IMAGES = {
   "robroy": "/images/Persona Artwork/Spinoffs/robroy.webp",
   "rokuten-maoh": "/images/Persona Artwork/P4/rokuten-maoh.png",
   "ryume": "/images/Persona Artwork/P2EP/Ryume.webp",
+  "sahimochi-no-kami": "/images/Persona Artwork/P5X/P5X_Sahimochi_Boss_artwork.webp",
   "saki-mitama": "/images/Persona Artwork/P3/saki-mitama.webp",
   "sakya": "/images/Persona Artwork/P2IS/Sakya_IS.webp",
   "samael": "/images/Persona Artwork/P4/00546_Samael.webp",
@@ -517,6 +527,7 @@ export const PERSONA_IMAGES = {
   "slime": "/images/Persona Artwork/P1/slime.webp",
   "sraosha": "/images/Persona Artwork/P4/Sraosha_29.webp",
   "stone-of-scone": "/images/Persona Artwork/P5/Stone of Scorn.jpg",
+  "stuparideth": "/images/Persona Artwork/P2EP/Stuparideth.webp",
   "stymphalides": "/images/Persona Artwork/P2IS/DevSum_Stymphalides.webp",
   "styx": "/images/Persona Artwork/P5X/Styx.webp",
   "succubus": "/images/Persona Artwork/P1/P1_Succubus_uncensored.webp",
