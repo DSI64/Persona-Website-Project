@@ -1,6 +1,6 @@
 // ============================================================
 // AUTO-GENERATED FILE
-// Persona compendium artwork map (existing paths retained; new archive assets added)
+// Persona compendium artwork map (corrected against current public assets)
 // Keys correspond to personaDB.js record IDs.
 // ============================================================
 
@@ -28,6 +28,7 @@ export const PERSONA_IMAGES = {
   "ameretat": "/images/Persona Artwork/P2IS/Ameretat_IS.webp",
   "ammut": "/images/Persona Artwork/PQ2/Ammut_29.webp",
   "ampelos": "/images/Persona Artwork/P5X/P5X_Ampelos.webp",
+  "amurtart": "/images/Persona Artwork/P2EP/P2EP-Tarot-20-Amurdad.webp",
   "ananta": "/images/Persona Artwork/P3/Ananta_29.webp",
   "anat": "/images/Persona Artwork/P5/anat.png",
   "andras": "/images/Persona Artwork/P4/Andras_29.webp",
@@ -217,12 +218,13 @@ export const PERSONA_IMAGES = {
   "heqet": "/images/Persona Artwork/PQ2/SMT_II_Heqet.webp",
   "hereward": "/images/Persona Artwork/P5/hereward.png",
   "hermes": "/images/Persona Artwork/P3/hermes.webp",
-  "hermes-p2": "/images/Persona Artwork/P3/hermes.webp",
+  "hermes-p2": "/images/Persona Artwork/P2/hermes-p2.webp",
   "hermod": "/images/Persona Artwork/P1/Hermod_P1.webp",
   "high-pixie": "/images/Persona Artwork/P3/P5X_High_Pixie.webp",
   "himiko": "/images/Persona Artwork/P4/himiko.webp",
   "hitokotonushi": "/images/Persona Artwork/P4/SH_Hitokotonushi.webp",
   "hoenir": "/images/Persona Artwork/P2IS/Hoenir_IS.webp",
+  "hokuto-seikun": "/images/Persona Artwork/P1/P1_Beidou_Xingjun.webp",
   "hope-diamond": "/images/Persona Artwork/P5/Hope Diamond.jpg",
   "horus": "/images/Persona Artwork/P3/P5X_Horus.webp",
   "hotei": "/images/Persona Artwork/P2EP/Hotei.webp",
@@ -289,6 +291,7 @@ export const PERSONA_IMAGES = {
   "kingu": "/images/Persona Artwork/P4/P4_Kingu.webp",
   "kinich-ahau": "/images/Persona Artwork/P2IS/Kinich_ahau_is.webp",
   "kinich-kakmo": "/images/Persona Artwork/P2IS/Kinich_Kakmo_IS.webp",
+  "kinnara": "/images/Persona Artwork/P2IS/KimnaraP2.webp",
   "kintoki-douji": "/images/Persona Artwork/P4/kintoki-douji.png",
   "kiskil-lilla": "/images/Persona Artwork/P5X/P5X_Kiskil-lilla_Artwork.webp",
   "kodama": "/images/Persona Artwork/P5/P5X_Kodama.webp",
@@ -501,6 +504,7 @@ export const PERSONA_IMAGES = {
   "shiisaa": "/images/Persona Artwork/P3/shiisaa.webp",
   "shiki-ouji": "/images/Persona Artwork/P3/P5X_Shiki-Ouji.webp",
   "shiva": "/images/Persona Artwork/P1/Shiva_Compressed.webp",
+  "shokuin": "/images/Persona Artwork/P1/P1_Zhuyin.webp",
   "shou-shen": "/images/Persona Artwork/P2IS/Shou_Shen_P2ISP.webp",
   "shouki": "/images/Persona Artwork/P1/Shouki_P1.webp",
   "siegfried": "/images/Persona Artwork/P3/siegfried.webp",
