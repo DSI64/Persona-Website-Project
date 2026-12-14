@@ -5344,7 +5344,7 @@ export const personaDB = [
     name: "Robroy",
     arcana: "P5X Role: Medic",
     originGame: "Spinoffs",
-    description: "",
+    description: "A Scottish folk hero. He was a wealthy cattleman who lost his fortune to a nobleman then fought to reclaim it. He was accused of treason and imprisoned, but his story was so well-loved that he was pardoned.",
     images: ["Robroy - P5X Art"],
     affinities: {"fire": "Resist", "wind": "Weak"}
   },
