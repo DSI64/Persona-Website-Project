@@ -32,12 +32,42 @@ function PersonaImage({ persona }) {
 }
 
 // ============================================================
+// GAME FILTER GROUPS
+// ============================================================
+
+// Combine enhanced editions and related versions under
+// their original game's Compendium filter.
+//
+// The original originGame value is not changed, so the
+// Debut label continues to display the correct game.
+function getGameFilterGroup(originGame) {
+  switch (originGame) {
+    case "P2IS":
+    case "P2EP":
+      return "P2";
+
+    case "P3P":
+      return "P3";
+
+    case "P4G":
+      return "P4";
+
+    case "P5R":
+      return "P5";
+
+    default:
+      return originGame;
+  }
+}
+
+// ============================================================
 // MAIN COMPENDIUM
 // ============================================================
 
-export default function Compendium() {  
+export default function Compendium() {
   // URL search parameters
   const [searchParams] = useSearchParams();
+
   // States
   const [personas, setPersonas] = useState([]);
   const [searchTerm, setSearchTerm] = useState("");
@@ -86,7 +116,7 @@ export default function Compendium() {
     };
   }, []);
 
-  // Handles Persona search 
+  // Handles Persona search
   useEffect(() => {
     if (personas.length === 0) {
       setSelectedPersona(null);
@@ -142,7 +172,8 @@ export default function Compendium() {
       const matchesSearch = !lowerSearch || name.includes(lowerSearch);
 
       const matchesGame =
-        selectedGame === "All" || persona.originGame === selectedGame;
+        selectedGame === "All" ||
+        getGameFilterGroup(persona.originGame) === selectedGame;
 
       return matchesSearch && matchesGame;
     });
@@ -154,7 +185,7 @@ export default function Compendium() {
 
     personas.forEach((persona) => {
       if (persona.originGame) {
-        games.add(persona.originGame);
+        games.add(getGameFilterGroup(persona.originGame));
       }
     });
 
@@ -217,9 +248,9 @@ export default function Compendium() {
   return (
     <div className="compendium-page">
       <h1 className="compendium-title">Velvet Room Compendium</h1>
+
       <div className="compendium-layout">
         <div className="compendium-sidebar">
-
           <div className="filter-controls">
             <input
               id="persona-search"
@@ -286,16 +317,19 @@ export default function Compendium() {
                   <span className="persona-arcana-badge">
                     {selectedPersona.arcana} Arcana
                   </span>
+
                   <span className="persona-game-badge">
                     Debut: {selectedPersona.originGame}
                   </span>
                 </div>
+
                 <h2>{selectedPersona.name}</h2>
               </div>
             </div>
 
             <div className="compendium-block">
               <h3>Elemental Affinities</h3>
+
               {activeAffinities.length > 0 ? (
                 <div className="affinity-table">
                   {activeAffinities.map(([element, type]) => (
@@ -306,6 +340,7 @@ export default function Compendium() {
                       <span className="affinity-label">
                         {formatElementLabel(element)}
                       </span>
+
                       <span className="affinity-value">{type}</span>
                     </div>
                   ))}
@@ -319,6 +354,7 @@ export default function Compendium() {
 
             <div className="compendium-block">
               <h3>Persona Bio</h3>
+
               <p className="persona-bio-text">
                 {selectedPersona.description ||
                   "No compendium description available."}
