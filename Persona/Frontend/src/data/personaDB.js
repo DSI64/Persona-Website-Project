@@ -7,7 +7,7 @@ export const personaDB = [
     originGame: "P1",
     description: "Salvation cannot be achieved by withdrawing from your desire...Life is death, and desire is salvation...",
     images: ["Aizen Myouou - Persona 1 Artwork"],
-    affinities: {"earth": "Null", "bless": "Null", "curse": "Null"}
+    affinities: {"earth":"Null","light":"Null","dark":"Null","psy":"Resist"}
   },
   {
     id: "yamaoka",
@@ -16,7 +16,7 @@ export const personaDB = [
     originGame: "P1",
     description: "Ah, young master! I'm so glad to be able to serve you again! I, Alfred, will defeat anyone who would stand in your way!",
     images: ["Yamaoka - Persona 1 Portrait"],
-    affinities: {"wind": "Null", "elec": "Null", "bless": "Null", "psy": "Null"}
+    affinities: {"strike":"Weak","rush":"Weak","fire":"Repel","ice":"Repel","wind":"Repel","earth":"Repel","elec":"Repel","nuclear":"Repel","blast":"Repel","gravity":"Repel","expel":"Repel","death":"Weak","curse":"Weak","almighty":"Resist"}
   },
   {
     id: "vesta",
@@ -34,7 +34,7 @@ export const personaDB = [
     originGame: "P1",
     description: "I am Durga. My duty is to rend asunder the evil that threatens the world...Know that your destiny is nothing less than this.",
     images: ["Durga - Persona 1 Art"],
-    affinities: {"fire": "Drain", "water": "Weak", "ice": "Weak", "nuclear": "Resist", "bless": "Resist"}
+    affinities: {"fire":"Drain","water":"Weak","ice":"Weak","nuclear":"Null","light":"Null","dark":"Resist"}
   },
   {
     id: "ogun",
@@ -43,7 +43,7 @@ export const personaDB = [
     originGame: "P1",
     description: "An Orisha who presides over iron, hunting, politics, and war.",
     images: ["Ogun - Persona 1 Art"],
-    affinities: {"gun": "Weak", "fire": "Weak", "ice": "Weak", "wind": "Weak", "earth": "Weak", "elec": "Resist", "nuclear": "Resist", "gravity": "Repel", "psy": "Resist"}
+    affinities: {"ranged":"Weak","fire":"Weak","ice":"Weak","wind":"Weak","earth":"Weak","elec":"Resist","nuclear":"Resist","gravity":"Repel","almighty":"Resist"}
   },
   {
     id: "susano-o-p1",
@@ -52,7 +52,7 @@ export const personaDB = [
     originGame: "P1",
     description: "I am Susano-O... Lord of the underworld...You with a raging soul like mine, from now on, I shall be your Ameno Murakumo no Tsurugi.",
     images: ["Susano-o P1 - Artwork"],
-    affinities: {"gun": "Weak", "fire": "Weak", "ice": "Weak", "wind": "Weak", "earth": "Weak", "elec": "Resist", "nuclear": "Resist", "blast": "Repel", "psy": "Resist"}
+    affinities: {"pierce":"Repel","elec":"Weak","wind":"Null","light":"Weak"}
   },
   {
     id: "seimen-kongou",
@@ -61,7 +61,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A being originated from the syncretism of the Taoist Koshin and the Dosojin Sarutahiko. Originally a demon who spread disease, he and his 9,000 servants would consume the souls, flesh, and blood of humans. He later decided to redeem himself and began to heal people from sickness and epidemics. ",
     images: ["Seimen Kongou - Persona 1 Original"],
-    affinities: {"gun": "Weak", "fire": "Resist", "ice": "Resist", "wind": "Repel", "elec": "Weak", "nuclear": "Weak", "blast": "Weak", "gravity": "Weak", "psy": "Resist"}
+    affinities: {"ranged":"Weak","fire":"Resist","ice":"Resist","wind":"Repel","elec":"Weak","nuclear":"Weak","blast":"Weak","gravity":"Weak","almighty":"Resist"}
   },
   {
     id: "amen-ra",
@@ -70,7 +70,7 @@ export const personaDB = [
     originGame: "P1",
     description: "Originally, Amon and Ra were two separate gods, but once the capital was moved to Thebes during the Middle Kingdom, the two gods were merged into one. They became Amon-Ra, sun god and supreme deity of Egypt.",
     images: ["Amen Ra - Persona 1 Artwork"],
-    affinities: {"gun": "Weak", "fire": "Resist", "ice": "Resist", "wind": "Resist", "earth": "Resist", "elec": "Weak", "nuclear": "Drain", "blast": "Weak", "gravity": "Weak", "psy": "Resist"}
+    affinities: {"ranged":"Weak","fire":"Resist","ice":"Resist","wind":"Resist","earth":"Resist","elec":"Weak","nuclear":"Drain","blast":"Weak","gravity":"Weak","almighty":"Resist"}
   },
   {
     id: "vishnu-p1",
@@ -79,7 +79,7 @@ export const personaDB = [
     originGame: "P1",
     description: "I am Vishnu... The one who spreads mercy throughout the world...My soul mate, let us move forth together as one..",
     images: ["Vishnu - Persona 1 Classic Art"],
-    affinities: {"phys": "Null", "gun": "Weak", "fire": "Weak", "ice": "Resist", "wind": "Null", "elec": "Weak", "nuclear": "Weak", "blast": "Resist", "gravity": "Weak", "bless": "Resist", "curse": "Resist", "psy": "Resist"}
+    affinities: {"ice":"Null","elec":"Null","light":"Drain","dark":"Weak"}
   },
   {
     id: "maso",
@@ -88,7 +88,7 @@ export const personaDB = [
     originGame: "P1",
     description: "The Chinese sea goddess Mazu, protector of sailors and fishermen.",
     images: ["Maso - Persona 1 Art"],
-    affinities: {"gun": "Weak", "fire": "Weak", "ice": "Drain", "wind": "Resist", "earth": "Resist", "elec": "Resist", "nuclear": "Resist", "blast": "Resist", "gravity": "Resist", "bless": "Null", "curse": "Weak", "psy": "Resist"}
+    affinities: {"fire":"Weak","ice":"Drain","wind":"Resist","earth":"Resist","elec":"Resist","nuclear":"Resist","blast":"Resist","gravity":"Resist","expel":"Drain","death":"Weak","curse":"Weak","almighty":"Null"}
   },
   {
     id: "verdandi",
@@ -97,7 +97,7 @@ export const personaDB = [
     originGame: "P1",
     description: "I am Verdandi... Middle sister of the goddesses of destiny before whom even gods tremble...The inevitable present, I shall muster for you...",
     images: ["Verdandi - Persona 1 Art"],
-    affinities: {"phys": "Weak", "fire": "Resist", "ice": "Resist", "wind": "Resist", "earth": "Resist", "elec": "Resist", "nuclear": "Resist", "blast": "Resist", "gravity": "Resist", "bless": "Drain", "curse": "Weak", "psy": "Repel"}
+    affinities: {"light":"Weak","dark":"Null","psy":"Resist"}
   },
   {
     id: "nike",
@@ -106,7 +106,7 @@ export const personaDB = [
     originGame: "P1",
     description: "The Greek goddess who personifies victory.",
     images: ["Nike - Persona 1 Art"],
-    affinities: {"fire": "Null", "water": "Weak", "ice": "Weak", "elec": "Resist", "nuclear": "Resist", "bless": "Null", "curse": "Weak", "psy": "Null"}
+    affinities: {"fire":"Null","water":"Weak","ice":"Weak","elec":"Resist","nuclear":"Resist","light":"Null","dark":"Weak","psy":"Null"}
   },
   {
     id: "michael-p1",
@@ -115,7 +115,7 @@ export const personaDB = [
     originGame: "P1",
     description: "One of the four major archangels, he is at the top of the angelic hierarchy. He carries a long spear that can cut through anything, and his name means 'one who is like God.'",
     images: ["Michael - Persona 1 Art"],
-    affinities: {"gun": "Resist", "bless": "Repel", "curse": "Null"}
+    affinities: {"slash":"Resist","pierce":"Resist","wind":"Weak","light":"Repel","dark":"Resist"}
   },
   {
     id: "gabriel",
@@ -124,7 +124,7 @@ export const personaDB = [
     originGame: "P1",
     description: "One of the four major archangels. She is also the only female angel at this rank. Her name comes from the Sumerian word for 'governor.' She is the angel who told Mary of her pregnancy.",
     images: ["Gabriel - Classic Artwork"],
-    affinities: {"phys": "Resist", "fire": "Resist", "water": "Resist", "wind": "Resist", "earth": "Resist", "ice": "Null", "elec": "Resist", "nuclear": "Weak", "bless": "Null", "curse": "Weak", "psy": "Null"}
+    affinities: {"ice":"Drain","wind":"Weak","light":"Null","dark":"Weak"}
   },
   {
     id: "houri",
@@ -133,7 +133,7 @@ export const personaDB = [
     originGame: "P1",
     description: "Companions of the pure in Islamic paradise.",
     images: ["Houri - Persona 1 Art"],
-    affinities: {"gun": "Weak", "fire": "Repel", "wind": "Resist", "earth": "Resist", "elec": "Weak", "nuclear": "Weak", "blast": "Weak", "gravity": "Weak", "psy": "Resist"}
+    affinities: {"ranged":"Weak","fire":"Repel","wind":"Resist","earth":"Resist","elec":"Weak","nuclear":"Weak","blast":"Weak","gravity":"Weak","almighty":"Resist"}
   },
   {
     id: "frey",
@@ -151,7 +151,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A king of the Tuatha Dé Danann in Irish mythology.",
     images: ["Bres - Persona 1 Art"],
-    affinities: {"phys": "Resist", "gun": "Resist", "fire": "Resist", "ice": "Resist", "wind": "Resist", "earth": "Resist", "elec": "Resist", "nuclear": "Resist", "blast": "Resist", "gravity": "Resist", "bless": "Weak", "curse": "Drain", "psy": "Null"}
+    affinities: {"sword":"Resist","strike":"Resist","gun":"Resist","ranged":"Resist","rush":"Resist","fire":"Resist","ice":"Resist","wind":"Resist","earth":"Resist","elec":"Resist","nuclear":"Resist","blast":"Resist","gravity":"Resist","expel":"Weak","death":"Drain","curse":"Repel","almighty":"Resist"}
   },
   {
     id: "mot",
@@ -160,7 +160,7 @@ export const personaDB = [
     originGame: "P1",
     description: "The Canaanite god of death. Every year he attempts to kill Baal, the god of fertility, only to see him raised from the dead with the help of Baal's sister, Anat.",
     images: ["Mot - Classic Megami Tensei Art"],
-    affinities: {"gun": "Resist", "wind": "Weak", "curse": "Repel", "elec": "Drain"}
+    affinities: {"elec":"Null","wind":"Weak","dark":"Repel"}
   },
   {
     id: "nyarlathotep",
@@ -169,7 +169,7 @@ export const personaDB = [
     originGame: "P1",
     description: "The crawling chaos and primary antagonist entity behind human malice.",
     images: ["Nyarlathotep - Portrait"],
-    affinities: {"curse": "Null", "psy": "Null"}
+    affinities: {"sword":"Resist","strike":"Resist","gun":"Null","ranged":"Null","expel":"Weak","death":"Drain","curse":"Resist","almighty":"Resist"}
   },
   {
     id: "cerberus",
@@ -178,7 +178,7 @@ export const personaDB = [
     originGame: "P1",
     description: "The giant hound that guards the great abyss, Tartarus. He answers to Hades, the lord of the underworld, and keeps watch for both intruders and escapees. He was born from Typhon and Echidna, and is the older brother of Orthrus.",
     images: ["Cerberus - P3 Art"],
-    affinities: {"fire": "Null", "bless": "Weak", "curse": "Null"}
+    affinities: {"fire":"Null","light":"Weak","dark":"Null"}
   },
   {
     id: "nemesis",
@@ -187,7 +187,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A Greek goddess who was the personification of the gods' wrath, or 'divine retribution.' While known to administer vengeance, she was also perceived as fair and balanced, punishing only those that deserved it.",
     images: ["Nemesis - P3 Art"],
-    affinities: {"bless": "Resist", "curse": "Weak"}
+    affinities: {"light":"Resist","dark":"Weak"}
   },
   {
     id: "jack-o-lantern",
@@ -196,7 +196,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A drunkard who tricked the Devil out of taking him to Hell. When refused entry to Heaven, he was forced to wander the earth with only an ember as a light.",
     images: ["Jack-o'-Lantern - Persona Art"],
-    affinities: {"fire": "Drain", "ice": "Weak", "wind": "Weak"}
+    affinities: {"fire":"Null","ice":"Weak"}
   },
   {
     id: "agathion",
@@ -214,7 +214,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A winter fairy of European descent. He leaves ice patterns on windows and nips people's noses. Though normally an innocent creature, he will freeze his victims to death if provoked.",
     images: ["Jack Frost - Persona Art"],
-    affinities: {"ice": "Null", "fire": "Weak"}
+    affinities: {"fire":"Weak","ice":"Null"}
   },
   {
     id: "pixie",
@@ -223,7 +223,7 @@ export const personaDB = [
     originGame: "P1",
     description: "Friendly fairies of the forest that tend to hide from humans. They like to play tricks on the lazy people. It is said they are the souls of dead, unbaptized children.",
     images: ["Pixie - Persona Art"],
-    affinities: {"gun": "Weak", "elec": "Resist", "ice": "Weak", "bless": "Resist", "curse": "Weak"}
+    affinities: {"ice":"Weak","elec":"Resist"}
   },
   {
     id: "berith",
@@ -232,7 +232,7 @@ export const personaDB = [
     originGame: "P1",
     description: "One of the 72 demons of the Goetia. Known as the Duke of Hell, he rides a gigantic horse and burns those without manners.",
     images: ["Berith - Persona Art"],
-    affinities: {"gun": "Null", "fire": "Resist", "ice": "Weak"}
+    affinities: {"fire":"Resist","elec":"Weak","wind":"Resist"}
   },
   {
     id: "thor",
@@ -241,7 +241,7 @@ export const personaDB = [
     originGame: "P1",
     description: "The Norse thunder god and son of Odin, Thor owns the power enhancing belt, Megingjard, and wields Mjolnir, a hammer that causes lightning to strike and returns to its owner if thrown.",
     images: ["Thor - Persona Art"],
-    affinities: {"phys": "Resist", "elec": "Drain", "psy": "Weak", "curse": "Resist", "bless": "Resist"}
+    affinities: {"strike":"Null","elec":"Null","wind":"Weak"}
   },
   {
     id: "nue",
@@ -250,7 +250,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A creature of Japanese lore with a monkey's head, tiger's legs, and snake's tail. The Tale of Heike says it hid behind a dark cloud each night to attack the Emperor.",
     images: ["Nue - Persona Art"],
-    affinities: {"curse": "Null", "ice": "Resist", "fire": "Weak"}
+    affinities: {"fire":"Weak","ice":"Resist","curse":"Null"}
   },
   {
     id: "lucifer",
@@ -259,7 +259,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A fallen Judeo-Christian angel, he lead a rebellion with an army of angels against God and lost. He waits in Hell for his chance to challenge God once more and strike him down.",
     images: ["Lucifer - Persona Art"],
-    affinities: {"phys": "Null", "gun": "Null", "fire": "Resist", "ice": "Resist", "elec": "Resist", "wind": "Resist", "curse": "Drain", "bless": "Weak"}
+    affinities: {"fire":"Drain","elec":"Drain","dark":"Repel"}
   },
   {
     id: "bishamonten",
@@ -268,7 +268,7 @@ export const personaDB = [
     originGame: "P1",
     description: "Also known as Tamonten and Vaishravana in Buddhist lore, he is the strongest of the Heavenly Kings. He protects the North and is the god of war.",
     images: ["Bishamonten - Persona Art"],
-    affinities: {"fire": "Drain", "ice": "Weak", "curse": "Resist", "bless": "Resist"}
+    affinities: {"strike":"Null","fire":"Null","ice":"Weak","light":"Resist"}
   },
   {
     id: "loki",
@@ -277,7 +277,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A major Norse deity, known as a trickster who clashes with the other gods. Though his parents are giants and enemies of the gods, he joined the pantheon as Odin's blood brother. Due to his countless evil deeds, such as the murder of Beldr, he was eventually punished with imprisonment in a cave. He is fated to be released on the day of Ragnarok, when the world will end and he will battle the gods.",
     images: ["Loki - Persona Art"],
-    affinities: {"ice": "Drain", "fire": "Weak", "curse": "Null"}
+    affinities: {"fire":"Weak","ice":"Null","wind":"Drain","dark":"Resist"}
   },
   {
     id: "cu-chulainn",
@@ -286,7 +286,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A hero in Celtic folklore. He was called Setanta until he earned the name, 'Culann's Hound.' There are many tales of his adventures. He received his spear, Gae Bolg, from his mentor, Scathach.",
     images: ["Cu Chulainn - Persona Art"],
-    affinities: {"phys": "Resist", "gun": "Resist", "wind": "Null", "elec": "Weak", "bless": "Drain"}
+    affinities: {"pierce":"Resist","ice":"Weak","elec":"Resist","wind":"Repel"}
   },
   {
     id: "beelzebub",
@@ -295,7 +295,7 @@ export const personaDB = [
     originGame: "P1",
     description: "Demonic Lord of the Flies whose insect minions carry souls for him to control. He is mentioned in the Bible as a leader of evil spirits and is seen as a powerful demon.",
     images: ["Beelzebub - Persona Art"],
-    affinities: {"fire": "Drain", "curse": "Repel", "bless": "Weak"}
+    affinities: {"strike":"Null","fire":"Weak","elec":"Null","wind":"Null","light":"Weak","dark":"Repel"}
   },
   {
     id: "alice",
@@ -304,7 +304,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A mysterious blond girl. She is quite powerful, despite her looks. Some say she is the ghost of a girl who died a sad death. Others say she is a spirit born from someone's imagination.A mysterious blond girl. She is quite powerful, despite her looks. Some say she is the ghost of a girl who died a sad death. Others say she is a spirit born from someone's imagination.",
     images: ["Alice - Persona Art"],
-    affinities: {"psy": "Resist", "nuclear": "Resist", "curse": "Repel", "bless": "Weak"}
+    affinities: {"light":"Weak","dark":"Repel"}
   },
   {
     id: "tenjiku-tokubei",
@@ -313,7 +313,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A semi-legendary Japanese adventurer whose supposed travels to India inspired popular tales and kabuki theatre.",
     images: [],
-    affinities: {"blast":"Resist","death":"Resist","earth":"Resist","elec":"Resist","expel":"Resist","fire":"Resist","grav":"Resist","havoc":"Resist","ice":"Resist","nuke":"Resist","ranged":"Resist","rush":"Resist","sword":"Resist","wind":"Resist"}
+    affinities: {"havoc":"Null","light":"Null","dark":"Null","psy":"Null"}
   },
   {
     id: "narukami",
@@ -322,7 +322,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A powerful Buddhist priest from kabuki drama who controls rainfall through a supernatural spell.",
     images: [],
-    affinities: {"blast":"Resist","death":"Resist","earth":"Resist","elec":"Resist","expel":"Resist","fire":"Resist","grav":"Resist","havoc":"Resist","ice":"Resist","nuke":"Resist","ranged":"Resist","rush":"Resist","sword":"Resist","wind":"Resist"}
+    affinities: {"sword":"Resist","strike":"Resist","gun":"Resist","ranged":"Resist","rush":"Resist","fire":"Resist","ice":"Resist","wind":"Resist","earth":"Resist","elec":"Resist","nuclear":"Resist","blast":"Resist","gravity":"Resist","expel":"Resist","death":"Resist","curse":"Resist","almighty":"Resist"}
   },
   {
     id: "kamakura-gongorou",
@@ -331,7 +331,7 @@ export const personaDB = [
     originGame: "P1",
     description: "Kamakura Gongorō Kagemasa is a famed young samurai remembered for his courage and later celebrated in kabuki stories.",
     images: [],
-    affinities: {"blast":"Resist","death":"Resist","earth":"Resist","elec":"Resist","expel":"Resist","fire":"Resist","grav":"Resist","havoc":"Resist","ice":"Resist","nuke":"Resist","ranged":"Resist","rush":"Resist","sword":"Resist","wind":"Resist"}
+    affinities: {"sword":"Resist","strike":"Resist","gun":"Resist","ranged":"Resist","rush":"Resist","fire":"Resist","ice":"Resist","wind":"Resist","earth":"Resist","elec":"Resist","nuclear":"Resist","blast":"Resist","gravity":"Resist","expel":"Resist","death":"Resist","curse":"Resist","almighty":"Resist"}
   },
   {
     id: "urvashi",
@@ -340,7 +340,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A celebrated apsara of Hindu tradition whose beauty and celestial dances appear in several Sanskrit legends.",
     images: [],
-    affinities: {"grav":"Weak"}
+    affinities: {"ranged":"Weak","ice":"Repel","wind":"Resist","earth":"Resist","elec":"Weak","nuclear":"Weak","blast":"Weak","gravity":"Weak","almighty":"Resist"}
   },
   {
     id: "hermod",
@@ -349,7 +349,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A Norse god and messenger who rides to Helheim to seek the return of the slain god Baldr.",
     images: [],
-    affinities: {"earth":"Null","fire":"Null","grav":"Weak","havoc":"Null","ice":"Null","ranged":"Null","rush":"Null","sword":"Null","wind":"Null"}
+    affinities: {"sword":"Weak","strike":"Weak","ranged":"Weak","fire":"Resist","ice":"Resist","wind":"Resist","earth":"Resist","elec":"Resist","nuclear":"Resist","blast":"Resist","gravity":"Resist","curse":"Drain","almighty":"Resist"}
   },
   {
     id: "varuna",
@@ -358,7 +358,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A Vedic deity associated with the cosmic waters, the sky, moral order, and the bonds that uphold the universe.",
     images: [],
-    affinities: {"grav":"Weak"}
+    affinities: {"water":"Null","light":"Null","dark":"Null","psy":"Resist"}
   },
   {
     id: "hanuman",
@@ -367,7 +367,7 @@ export const personaDB = [
     originGame: "P1",
     description: "The devoted monkey hero of the Ramayana, renowned for his strength, wisdom, loyalty, and service to Rama.",
     images: [],
-    affinities: {"grav":"Weak"}
+    affinities: {"slash":"Resist","fire":"Resist","wind":"Weak"}
   },
   {
     id: "ildanach",
@@ -376,7 +376,7 @@ export const personaDB = [
     originGame: "P1",
     description: "An epithet of the Irish god Lugh, meaning master of many skills and reflecting his many crafts and talents.",
     images: [],
-    affinities: {"grav":"Weak"}
+    affinities: {"light":"Repel","dark":"Weak","psy":"Resist"}
   },
   {
     id: "cait-sith",
@@ -385,7 +385,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A supernatural cat from Scottish folklore, often described as a large black feline with a white mark on its chest.",
     images: [],
-    affinities: {}
+    affinities: {"elec":"Resist","wind":"Weak"}
   },
   {
     id: "ame-no-uzume",
@@ -394,7 +394,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A Shinto goddess of dawn, mirth, and performance who famously draws Amaterasu out of the heavenly cave.",
     images: [],
-    affinities: {"death":"Weak","earth":"Null","ranged":"Null","wind":"Null"}
+    affinities: {"fire":"Drain","psy":"Weak"}
   },
   {
     id: "sati",
@@ -403,7 +403,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A Hindu goddess and first consort of Shiva whose self-sacrifice leads to her later rebirth as Parvati.",
     images: [],
-    affinities: {"elec":"Weak"}
+    affinities: {"fire":"Null","ice":"Weak"}
   },
   {
     id: "hathor",
@@ -412,7 +412,7 @@ export const personaDB = [
     originGame: "P1",
     description: "An ancient Egyptian goddess of love, music, dance, motherhood, and joy, often depicted with cow imagery.",
     images: [],
-    affinities: {"death":"Weak","earth":"Null","ranged":"Null","wind":"Null"}
+    affinities: {"light":"Null","dark":"Null","psy":"Resist"}
   },
   {
     id: "urd",
@@ -421,7 +421,7 @@ export const personaDB = [
     originGame: "P1",
     description: "One of the three Norse Norns, she represents the past and helps determine the fates of gods and mortals.",
     images: [],
-    affinities: {"death":"Weak","earth":"Null","ranged":"Null","wind":"Null"}
+    affinities: {"light":"Null","dark":"Weak","psy":"Resist"}
   },
   {
     id: "tensen-nyannyan",
@@ -430,7 +430,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A Japanese rendering of the Chinese goddess Bixia Yuanjun, popularly revered for childbirth and protection.",
     images: [],
-    affinities: {"death":"Weak","earth":"Null","ranged":"Null","wind":"Null"}
+    affinities: {"light":"Resist","dark":"Resist","psy":"Repel"}
   },
   {
     id: "usas",
@@ -439,7 +439,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A form of Uṣas, the Vedic goddess of dawn who brings light and awakens the world each morning.",
     images: [],
-    affinities: {"elec":"Weak"}
+    affinities: {"gun":"Weak","fire":"Drain","ice":"Weak","wind":"Resist","earth":"Resist","elec":"Resist","nuclear":"Resist","blast":"Resist","gravity":"Resist","expel":"Drain","death":"Weak","curse":"Weak","almighty":"Resist"}
   },
   {
     id: "lakshmi",
@@ -448,7 +448,7 @@ export const personaDB = [
     originGame: "P1",
     description: "The Hindu goddess of fortune, prosperity, beauty, and abundance, and the consort of Vishnu.",
     images: [],
-    affinities: {"death":"Weak","earth":"Null","ranged":"Null","wind":"Null"}
+    affinities: {"fire":"Weak","ice":"Null","light":"Null"}
   },
   {
     id: "skuld",
@@ -457,7 +457,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A Norse Norn associated with what is to come and with the destiny awaiting gods and humankind.",
     images: [],
-    affinities: {}
+    affinities: {"light":"Null","dark":"Null","psy":"Resist"}
   },
   {
     id: "mokosh",
@@ -466,7 +466,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A Slavic goddess connected with fertility, women, spinning, domestic life, and the moisture of the earth.",
     images: [],
-    affinities: {"grav":"Weak"}
+    affinities: {"ranged":"Weak","fire":"Weak","ice":"Weak","wind":"Weak","earth":"Drain","elec":"Resist","nuclear":"Resist","blast":"Resist","gravity":"Resist","almighty":"Resist"}
   },
   {
     id: "arianrhod",
@@ -475,7 +475,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A Welsh mythological figure associated with the stars, the moon, and the magical fortress Caer Arianrhod.",
     images: [],
-    affinities: {"grav":"Weak"}
+    affinities: {"slash":"Resist","gun":"Resist","strike":"Resist","havoc":"Resist","fire":"Weak","water":"Weak","wind":"Weak","earth":"Weak","ice":"Weak","elec":"Weak","nuclear":"Weak","gravity":"Weak","phys":"Resist"}
   },
   {
     id: "brigid",
@@ -484,7 +484,7 @@ export const personaDB = [
     originGame: "P1",
     description: "An Irish goddess of poetry, healing, fertility, and smithcraft whose traditions later blended with those of Saint Brigid.",
     images: [],
-    affinities: {"grav":"Weak"}
+    affinities: {"ranged":"Weak","fire":"Weak","ice":"Weak","wind":"Weak","earth":"Weak","elec":"Repel","blast":"Resist","gravity":"Resist","almighty":"Resist"}
   },
   {
     id: "seioubo",
@@ -493,7 +493,7 @@ export const personaDB = [
     originGame: "P1",
     description: "The Queen Mother of the West in Chinese mythology, a powerful goddess associated with immortality and the peaches of longevity.",
     images: [],
-    affinities: {"grav":"Weak"}
+    affinities: {"slash":"Weak","gun":"Weak","strike":"Weak","havoc":"Weak","fire":"Resist","water":"Resist","wind":"Resist","earth":"Resist","ice":"Resist","elec":"Resist","nuclear":"Resist","light":"Resist","dark":"Resist","gravity":"Resist","psy":"Resist","phys":"Weak"}
   },
   {
     id: "ishtar",
@@ -502,7 +502,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A Mesopotamian goddess of love, fertility, and war who was linked with the planet Venus.",
     images: [],
-    affinities: {}
+    affinities: {"elec":"Null","wind":"Weak"}
   },
   {
     id: "kali",
@@ -511,7 +511,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A fierce Hindu goddess associated with time, destruction, transformation, and the defeat of demonic forces.",
     images: [],
-    affinities: {"grav":"Weak"}
+    affinities: {"slash":"Repel","fire":"Resist","wind":"Weak"}
   },
   {
     id: "airgetlam",
@@ -520,7 +520,7 @@ export const personaDB = [
     originGame: "P1",
     description: "The Silver-Handed, an epithet of the Irish king Nuada, who receives a replacement arm made of silver.",
     images: [],
-    affinities: {}
+    affinities: {"wind":"Weak","earth":"Resist","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "brahma",
@@ -529,7 +529,7 @@ export const personaDB = [
     originGame: "P1",
     description: "The Hindu creator god, traditionally included with Vishnu and Shiva in the divine Trimurti.",
     images: [],
-    affinities: {"blast":"Drain","death":"Drain","earth":"Drain","elec":"Drain","expel":"Drain","fire":"Drain","grav":"Drain","havoc":"Drain","ice":"Drain","nuke":"Drain","ranged":"Drain","rush":"Drain","sword":"Drain","wind":"Drain"}
+    affinities: {"slash":"Weak","gun":"Weak","strike":"Weak","havoc":"Weak","fire":"Repel","water":"Repel","wind":"Repel","earth":"Repel","ice":"Repel","elec":"Repel","nuclear":"Repel","light":"Repel","dark":"Repel","gravity":"Repel","psy":"Repel","phys":"Weak"}
   },
   {
     id: "marduk",
@@ -538,7 +538,7 @@ export const personaDB = [
     originGame: "P1",
     description: "The chief god of Babylon who defeats the primordial sea-dragon Tiamat and establishes order in the cosmos.",
     images: [],
-    affinities: {"grav":"Weak"}
+    affinities: {"fire":"Null","water":"Weak","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "odin",
@@ -547,7 +547,7 @@ export const personaDB = [
     originGame: "P1",
     description: "The chief god of Norse mythology, associated with wisdom, poetry, war, magic, and the slain warriors of Valhalla.",
     images: [],
-    affinities: {"earth":"Null","fire":"Null","grav":"Weak","havoc":"Null","ice":"Null","ranged":"Null","rush":"Null","sword":"Null","wind":"Null"}
+    affinities: {"elec":"Drain","wind":"Weak"}
   },
   {
     id: "baal",
@@ -556,7 +556,7 @@ export const personaDB = [
     originGame: "P1",
     description: "An ancient Levantine storm and fertility god whose name means lord and whose myths feature battles against chaos.",
     images: [],
-    affinities: {"grav":"Weak"}
+    affinities: {"fire":"Resist","wind":"Drain","bless":"Resist"}
   },
   {
     id: "yama",
@@ -565,7 +565,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A Hindu and Buddhist lord of death who judges the departed and presides over the afterlife.",
     images: [],
-    affinities: {}
+    affinities: {"earth":"Null","light":"Null","dark":"Null","psy":"Resist"}
   },
   {
     id: "shouki",
@@ -574,7 +574,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A Chinese protective figure, usually identified with Zhong Kui, famed for hunting and expelling harmful spirits.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Resist","ice":"Resist","wind":"Resist","earth":"Resist","elec":"Resist","nuclear":"Resist","blast":"Resist","gravity":"Resist","expel":"Drain","death":"Weak","curse":"Weak","almighty":"Resist"}
   },
   {
     id: "ogma",
@@ -583,7 +583,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A god of the Irish Tuatha Dé Danann associated with eloquence, strength, and the legendary Ogham script.",
     images: [],
-    affinities: {"nuke":"Weak"}
+    affinities: {"fire":"Weak","ice":"Drain","wind":"Resist","earth":"Resist","elec":"Resist","nuclear":"Resist","blast":"Resist","gravity":"Resist","expel":"Drain","death":"Weak","curse":"Weak","almighty":"Null"}
   },
   {
     id: "fuhedi-mergane",
@@ -592,7 +592,7 @@ export const personaDB = [
     originGame: "P1",
     description: "Khükheldei Mergen is a heroic archer from Buryat folklore, celebrated for skill, courage, and legendary exploits.",
     images: [],
-    affinities: {"nuke":"Weak"}
+    affinities: {"fire":"Resist","ice":"Resist","wind":"Drain","earth":"Resist","elec":"Drain","nuclear":"Weak","blast":"Resist","gravity":"Resist","expel":"Drain","death":"Weak","curse":"Weak","almighty":"Null"}
   },
   {
     id: "indra",
@@ -601,7 +601,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A major Vedic storm and warrior god who wields the thunderbolt and defeats the serpent Vritra.",
     images: [],
-    affinities: {"nuke":"Weak"}
+    affinities: {"wind":"Null","earth":"Weak","elec":"Repel","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "gozu-tennou",
@@ -619,7 +619,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A Taoist stellar deity associated with the Northern Dipper and the administration of human fate and longevity.",
     images: [],
-    affinities: {"grav":"Weak"}
+    affinities: {"fire":"Weak","elec":"Repel","light":"Resist","dark":"Resist"}
   },
   {
     id: "shiva",
@@ -628,7 +628,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A principal Hindu deity associated with destruction, renewal, asceticism, and the cosmic dance of creation.",
     images: [],
-    affinities: {"grav":"Weak"}
+    affinities: {"pierce":"Null","ice":"Weak","elec":"Drain","light":"Null"}
   },
   {
     id: "otohime",
@@ -637,7 +637,7 @@ export const personaDB = [
     originGame: "P1",
     description: "The princess of the Dragon Palace beneath the sea in the Japanese folktale of Urashima Tarō.",
     images: [],
-    affinities: {"blast":"Resist","death":"Resist","earth":"Resist","elec":"Resist","fire":"Resist","grav":"Resist","havoc":"Resist","ice":"Resist","nuke":"Resist","ranged":"Resist","rush":"Resist","sword":"Resist","wind":"Resist","expel":"Null"}
+    affinities: {"fire":"Weak","water":"Drain","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "fuutai",
@@ -646,7 +646,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A Chinese mountain and weather deity depicted with a human face and tiger tail, able to summon clouds and rain.",
     images: [],
-    affinities: {"blast":"Null","death":"Null","elec":"Null","expel":"Null","fire":"Null","grav":"Null"}
+    affinities: {"gun":"Weak","ranged":"Weak","rush":"Null","expel":"Drain","death":"Weak","curse":"Weak","almighty":"Resist"}
   },
   {
     id: "aonbarr",
@@ -664,7 +664,7 @@ export const personaDB = [
     originGame: "P1",
     description: "The White Tiger, one of the Four Symbols of Chinese cosmology and guardian of the western direction.",
     images: [],
-    affinities: {"blast":"Null","death":"Null","elec":"Null","expel":"Null","fire":"Null","grav":"Null"}
+    affinities: {"fire":"Weak","ice":"Null","elec":"Repel"}
   },
   {
     id: "nemhain",
@@ -673,7 +673,7 @@ export const personaDB = [
     originGame: "P1",
     description: "An Irish war spirit associated with the panic and frenzy that seize warriors during battle.",
     images: [],
-    affinities: {"grav":"Weak"}
+    affinities: {"ranged":"Weak","fire":"Weak","ice":"Weak","wind":"Drain","earth":"Weak","elec":"Resist","nuclear":"Resist","blast":"Resist","gravity":"Resist","almighty":"Resist"}
   },
   {
     id: "triglav",
@@ -682,7 +682,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A three-headed Slavic deity whose aspects are often linked with the heavens, the earth, and the underworld.",
     images: [],
-    affinities: {"grav":"Weak"}
+    affinities: {"phys":"Resist","elec":"Weak","light":"Resist","dark":"Resist"}
   },
   {
     id: "macha",
@@ -691,7 +691,7 @@ export const personaDB = [
     originGame: "P1",
     description: "An Irish goddess associated with sovereignty, warfare, horses, and the land around Emain Macha.",
     images: [],
-    affinities: {"grav":"Weak"}
+    affinities: {"ranged":"Weak","fire":"Weak","ice":"Weak","wind":"Drain","earth":"Weak","elec":"Resist","nuclear":"Resist","blast":"Resist","gravity":"Resist","almighty":"Resist"}
   },
   {
     id: "verethragna",
@@ -700,7 +700,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A Zoroastrian god of victory who takes many forms and embodies the power to overcome obstacles.",
     images: [],
-    affinities: {"grav":"Weak"}
+    affinities: {"ranged":"Weak","fire":"Weak","ice":"Weak","wind":"Weak","earth":"Weak","elec":"Resist","nuclear":"Resist","gravity":"Repel","almighty":"Resist"}
   },
   {
     id: "morrigan",
@@ -709,7 +709,7 @@ export const personaDB = [
     originGame: "P1",
     description: "An Irish goddess of battle, sovereignty, prophecy, and fate, often appearing as a crow on the battlefield.",
     images: [],
-    affinities: {"grav":"Weak"}
+    affinities: {"ranged":"Weak","fire":"Weak","ice":"Weak","wind":"Drain","earth":"Weak","elec":"Resist","nuclear":"Resist","blast":"Resist","gravity":"Resist","almighty":"Resist"}
   },
   {
     id: "tyr",
@@ -718,7 +718,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A Norse god of law and heroic courage who loses a hand while helping bind the wolf Fenrir.",
     images: [],
-    affinities: {"grav":"Weak"}
+    affinities: {"ranged":"Weak","fire":"Weak","ice":"Weak","wind":"Weak","earth":"Weak","elec":"Resist","nuclear":"Resist","blast":"Repel","almighty":"Resist"}
   },
   {
     id: "pallas-athena",
@@ -727,7 +727,7 @@ export const personaDB = [
     originGame: "P1",
     description: "The Greek goddess of wisdom, strategy, crafts, and disciplined warfare, revered as the protector of Athens.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Repel","havoc":"Repel","light":"Null","dark":"Null","psy":"Null"}
   },
   {
     id: "barbatos",
@@ -736,7 +736,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A demon of the Ars Goetia said to understand the voices of animals and reveal hidden treasures.",
     images: [],
-    affinities: {"death":"Null","earth":"Null","elec":"Weak","rush":"Null"}
+    affinities: {"wind":"Weak","earth":"Repel","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "hel",
@@ -745,7 +745,7 @@ export const personaDB = [
     originGame: "P1",
     description: "The Norse ruler of the realm of the dead, daughter of Loki and guardian of those who die outside battle.",
     images: [],
-    affinities: {"death":"Null","expel":"Null","ranged":"Null"}
+    affinities: {"light":"Null","dark":"Null","psy":"Resist"}
   },
   {
     id: "ankou",
@@ -754,7 +754,7 @@ export const personaDB = [
     originGame: "P1",
     description: "The personification of death in Breton folklore, commonly portrayed as a skeletal figure who gathers the departed.",
     images: [],
-    affinities: {"death":"Null","expel":"Null","ranged":"Null"}
+    affinities: {"light":"Repel","dark":"Repel","psy":"Resist"}
   },
   {
     id: "anubis",
@@ -763,7 +763,7 @@ export const personaDB = [
     originGame: "P1",
     description: "An ancient Egyptian god of embalming and the dead who oversees funerary rites and the weighing of hearts.",
     images: [],
-    affinities: {"blast":"Null","death":"Null","elec":"Null","expel":"Null","fire":"Null","grav":"Null"}
+    affinities: {"light":"Null","dark":"Null"}
   },
   {
     id: "genbu",
@@ -772,7 +772,7 @@ export const personaDB = [
     originGame: "P1",
     description: "The Black Tortoise entwined with a serpent, one of the Four Symbols and guardian of the north.",
     images: [],
-    affinities: {"blast":"Null","death":"Null","elec":"Null","expel":"Null","fire":"Null","grav":"Null"}
+    affinities: {"ice":"Null","elec":"Weak"}
   },
   {
     id: "amatsu-mikaboshi",
@@ -781,7 +781,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A Shinto deity associated with rebellious heavenly stars and the forces that resist the order of the gods.",
     images: [],
-    affinities: {"blast":"Null","earth":"Resist","elec":"Null","fire":"Resist","grav":"Null","havoc":"Resist","ice":"Null","nuke":"Null","ranged":"Resist","rush":"Resist","sword":"Resist","wind":"Resist"}
+    affinities: {"sword":"Resist","strike":"Resist","gun":"Null","ranged":"Null","expel":"Weak","death":"Drain","curse":"Resist","almighty":"Resist"}
   },
   {
     id: "janus",
@@ -790,7 +790,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A Roman god of beginnings, transitions, doorways, and endings, traditionally shown with two opposite-facing faces.",
     images: [],
-    affinities: {"blast":"Weak","expel":"Weak","ranged":"Null"}
+    affinities: {"wind":"Weak","earth":"Drain","elec":"Null","blast":"Weak","almighty":"Resist"}
   },
   {
     id: "lilim",
@@ -799,7 +799,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A female night spirit from Jewish folklore, associated with Lilith and later traditions about dangerous nocturnal demons.",
     images: [],
-    affinities: {"death":"Null","earth":"Null","expel":"Null","fire":"Null","havoc":"Null","ice":"Null","ranged":"Null","rush":"Null","sword":"Null","wind":"Null"}
+    affinities: {"elec":"Resist","light":"Weak","dark":"Resist"}
   },
   {
     id: "succubus",
@@ -808,7 +808,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A female demon of European folklore said to visit sleepers and drain their vitality through seductive dreams.",
     images: [],
-    affinities: {"death":"Null","earth":"Null","expel":"Null","fire":"Null","havoc":"Null","ice":"Null","ranged":"Null","rush":"Null","sword":"Null","wind":"Null"}
+    affinities: {"pierce":"Weak","fire":"Repel","light":"Weak","dark":"Drain"}
   },
   {
     id: "bennu",
@@ -817,7 +817,7 @@ export const personaDB = [
     originGame: "P1",
     description: "An ancient Egyptian sacred bird associated with the sun, creation, renewal, and the cycle of rebirth.",
     images: [],
-    affinities: {"wind":"Null","gun":"Weak"}
+    affinities: {"sword":"Null","strike":"Null","gun":"Weak","ranged":"Weak","fire":"Resist","ice":"Resist","wind":"Null","elec":"Weak","nuclear":"Weak","blast":"Resist","gravity":"Weak","curse":"Resist","almighty":"Resist"}
   },
   {
     id: "vidofnir",
@@ -826,7 +826,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A radiant bird perched atop the world-tree in Norse poetic tradition, associated with the supernatural realm of Mímameiðr.",
     images: [],
-    affinities: {}
+    affinities: {"sword":"Null","strike":"Null","gun":"Weak","ranged":"Weak","fire":"Resist","ice":"Resist","wind":"Null","elec":"Weak","nuclear":"Weak","blast":"Resist","gravity":"Weak","curse":"Resist","almighty":"Resist"}
   },
   {
     id: "yatagarasu",
@@ -835,7 +835,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A divine three-legged crow in Japanese mythology that guides Emperor Jimmu on his journey across the land.",
     images: [],
-    affinities: {"earth":"Null","fire":"Null","havoc":"Null","ranged":"Null","sword":"Null","wind":"Null"}
+    affinities: {"ice":"Weak","wind":"Resist","light":"Null"}
   },
   {
     id: "suzaku",
@@ -844,7 +844,7 @@ export const personaDB = [
     originGame: "P1",
     description: "The Vermilion Bird, one of the Four Symbols of Chinese cosmology and guardian of the south.",
     images: [],
-    affinities: {"earth":"Null","fire":"Null","havoc":"Null","ranged":"Null","sword":"Null","wind":"Null"}
+    affinities: {"fire":"Repel","ice":"Weak","light":"Resist"}
   },
   {
     id: "garuda",
@@ -853,7 +853,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A mighty divine bird in Hindu and Buddhist mythology and the mount of the god Vishnu.",
     images: [],
-    affinities: {"earth":"Null","fire":"Null","havoc":"Null","ranged":"Null","sword":"Null","wind":"Null"}
+    affinities: {"slash":"Resist","strike":"Resist","fire":"Resist","ice":"Weak","elec":"Weak","wind":"Resist","light":"Null","dark":"Weak"}
   },
   {
     id: "phaleg",
@@ -862,7 +862,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A martial planetary spirit in Renaissance occult tradition, associated with Mars, conflict, and command.",
     images: [],
-    affinities: {}
+    affinities: {"light":"Null","dark":"Weak","psy":"Resist"}
   },
   {
     id: "azrael",
@@ -871,7 +871,7 @@ export const personaDB = [
     originGame: "P1",
     description: "An angel of death in later Jewish and Islamic traditions, associated with separating souls from their bodies.",
     images: [],
-    affinities: {}
+    affinities: {"sword":"Weak","strike":"Weak","rush":"Weak","fire":"Null","ice":"Null","wind":"Null","earth":"Null","elec":"Null","nuclear":"Null","blast":"Null","gravity":"Null","expel":"Drain","death":"Weak","curse":"Weak","almighty":"Resist"}
   },
   {
     id: "armaiti",
@@ -880,7 +880,7 @@ export const personaDB = [
     originGame: "P1",
     description: "Spenta Armaiti is a Zoroastrian divine spirit associated with devotion, the earth, and faithful wisdom.",
     images: [],
-    affinities: {"death":"Null","earth":"Null","nuke":"Weak","rush":"Null"}
+    affinities: {"light":"Repel","dark":"Weak","psy":"Resist"}
   },
   {
     id: "satan",
@@ -889,7 +889,7 @@ export const personaDB = [
     originGame: "P1",
     description: "The adversarial figure of Abrahamic traditions, later developed into a central embodiment of temptation and opposition to God.",
     images: [],
-    affinities: {"death":"Null","earth":"Null","nuke":"Weak","rush":"Null"}
+    affinities: {"fire":"Resist","ice":"Repel","wind":"Weak","dark":"Drain"}
   },
   {
     id: "vohu-manah",
@@ -898,7 +898,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A Zoroastrian Amesha Spenta representing Good Mind, benevolent thought, and the wisdom that guides humanity toward truth.",
     images: [],
-    affinities: {}
+    affinities: {"elec":"Resist","wind":"Weak","bless":"Drain","curse":"Null"}
   },
   {
     id: "quetzalcoatl",
@@ -907,7 +907,7 @@ export const personaDB = [
     originGame: "P1",
     description: "The feathered serpent of Mesoamerican religion, associated with wind, learning, creation, and priestly authority.",
     images: [],
-    affinities: {"blast":"Resist","death":"Resist","earth":"Resist","elec":"Resist","expel":"Null","fire":"Resist","grav":"Resist","havoc":"Resist","ice":"Resist","nuke":"Resist","ranged":"Resist","rush":"Resist","sword":"Resist","wind":"Resist"}
+    affinities: {"ice":"Null","wind":"Resist","light":"Null","dark":"Weak"}
   },
   {
     id: "illuyanka",
@@ -916,7 +916,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A colossal serpent from Hittite myth who battles the storm god in a story of conflict between chaos and order.",
     images: [],
-    affinities: {}
+    affinities: {"sword":"Resist","strike":"Resist","gun":"Resist","ranged":"Resist","rush":"Resist","fire":"Weak","ice":"Weak","wind":"Weak","earth":"Weak","elec":"Weak","nuclear":"Weak","blast":"Weak","gravity":"Weak","expel":"Drain","death":"Weak","curse":"Weak","almighty":"Resist"}
   },
   {
     id: "seiryuu",
@@ -925,7 +925,7 @@ export const personaDB = [
     originGame: "P1",
     description: "The Azure Dragon, one of the Four Symbols of Chinese cosmology and guardian of the eastern direction.",
     images: [],
-    affinities: {"blast":"Resist","death":"Resist","earth":"Resist","elec":"Resist","fire":"Resist","grav":"Resist","havoc":"Resist","ice":"Resist","nuke":"Resist","ranged":"Resist","rush":"Resist","sword":"Resist","wind":"Resist","expel":"Null"}
+    affinities: {"elec":"Weak","wind":"Null","light":"Resist"}
   },
   {
     id: "mucalinda",
@@ -934,7 +934,7 @@ export const personaDB = [
     originGame: "P1",
     description: "A serpent king in Buddhist tradition who shelters the meditating Buddha beneath his hood during a great storm.",
     images: [],
-    affinities: {"blast":"Resist","death":"Resist","earth":"Resist","elec":"Resist","fire":"Resist","grav":"Resist","havoc":"Resist","ice":"Resist","nuke":"Resist","ranged":"Resist","rush":"Resist","sword":"Resist","wind":"Resist","expel":"Null"}
+    affinities: {"slash":"Weak","gun":"Weak","strike":"Weak","havoc":"Weak","fire":"Resist","water":"Resist","wind":"Resist","earth":"Resist","ice":"Resist","elec":"Resist","nuclear":"Resist","light":"Resist","dark":"Resist","gravity":"Resist","psy":"Resist","phys":"Weak"}
   },
   {
     id: "shokuin",
@@ -943,7 +943,7 @@ export const personaDB = [
     originGame: "P1",
     description: "Zhu Yin, the candle-dragon of Chinese myth, whose opening and closing eyes bring day and night.",
     images: [],
-    affinities: {}
+    affinities: {"wind":"Weak","earth":"Null","ice":"Repel","elec":"Repel","nuclear":"Repel","light":"Resist","dark":"Resist","psy":"Resist"}
   },
 
   // --- PERSONA 2: INNOCENT SIN ---
@@ -954,7 +954,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "Roman god of smithery. Patron of artists and inventors.",
     images: ["Vulcanus - Persona 2 Innocent Sin"],
-    affinities: {"fire": "Null", "water": "Weak", "ice": "Weak", "nuclear": "Resist", "bless": "Resist", "curse": "Resist", "psy": "Resist"}
+    affinities: {"fire":"Null","water":"Weak","ice":"Weak","nuclear":"Resist","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "apollo",
@@ -963,7 +963,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A human sun god of Greece with shining beauty.",
     images: ["Apollo - Persona 2 Artwork"],
-    affinities: {"fire": "Null", "water": "Weak", "ice": "Weak", "elec": "Resist", "nuclear": "Null", "bless": "Null", "curse": "Resist", "psy": "Null"}
+    affinities: {"fire":"Null","water":"Weak","ice":"Weak","elec":"Resist","nuclear":"Null","light":"Null","dark":"Resist","psy":"Null"}
   },
   {
     id: "hermes-p2",
@@ -972,7 +972,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "I am Hermes... Giver of fortune and fame, and herald of souls...To my alter ego: Love thy neighbor with a selflessness like the wind's...",
     images: ["Hermes - P2 Art"],
-    affinities: {"wind": "Repel", "elec": "Weak", "bless": "Weak", "curse": "Null", "psy": "Resist"}
+    affinities: {"fire":"Resist","wind":"Weak"}
   },
   {
     id: "chronos",
@@ -981,7 +981,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "I am Chronos... The dark sun that kills its father and wields the scythe of false power...See the karma controlling one's destiny...",
     images: ["Chronos - P2 Art"],
-    affinities: {"wind": "Null", "earth": "Weak", "ice": "Resist", "elec": "Resist", "nuclear": "Resist", "bless": "Null", "curse": "Null", "psy": "Repel"}
+    affinities: {"wind":"Null","earth":"Weak","ice":"Resist","elec":"Resist","nuclear":"Resist","light":"Null","dark":"Null","psy":"Repel"}
   },
   {
     id: "eros",
@@ -990,7 +990,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "I am Eros... My golden arrows kindle love's flames... I shall be your strength, my other self...",
     images: ["Eros - P2 Art"],
-    affinities: {"bless": "Null", "curse": "Resist", "psy": "Resist"}
+    affinities: {"light":"Null","dark":"Resist","psy":"Resist"}
   },
   {
     id: "venus",
@@ -999,7 +999,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "I am Venus... Goddess of fertility about whom beauty and love dance... I am you... You are me... Let us become one...",
     images: ["Venus - P2 Art"],
-    affinities: {"wind": "Weak", "earth": "Null", "ice": "Weak", "nuclear": "Resist", "light": "Null", "curse": "Resist", "psy": "Null"}
+    affinities: {"wind":"Weak","earth":"Null","ice":"Weak","nuclear":"Resist","light":"Null","dark":"Weak","psy":"Null"}
   },
   {
     id: "rhadamanthus",
@@ -1008,7 +1008,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "I am Rhadamanthus... the judge of the netherworld. I shall sever your foes' sins with my blade of judgement!",
     images: ["Rhadamanthus - P2 Art"],
-    affinities: {"curse": "Null", "psy": "Null"}
+    affinities: {"dark":"Null","psy":"Resist"}
   },
   {
     id: "hades",
@@ -1017,7 +1017,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "I am Hades... King of the underworld who judges the evil and the righteous alike. I am thou... Thou art I... Let us walk this path together...",
     images: ["Hades - P2 Art"],
-    affinities: {"fire": "Weak", "water": "Null", "ice": "Resist", "nuclear": "Weak", "bless": "Null", "curse": "Weak", "psy": "Null"}
+    affinities: {"fire":"Weak","water":"Null","ice":"Resist","nuclear":"Weak","light":"Null","dark":"Weak","psy":"Null"}
   },
   {
     id: "maia",
@@ -1026,7 +1026,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "I am Maia... The workings of the Pleiades shining in the heavens shall be yours, bearer of the full moon...",
     images: ["Maia - P2 Art"],
-    affinities: {"bless": "Resist", "curse": "Null", "psy": "Null"}
+    affinities: {"light":"Null","dark":"Null","psy":"Null"}
   },
   {
     id: "artemis",
@@ -1035,7 +1035,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "I am Artemis... The moon goddess who illuminates your twilight virtue...My purer half, do not be bashful of your destiny.",
     images: ["Artemis - P2 Art"],
-    affinities: {"phys": "Weak", "fire": "Repel", "wind": "Repel", "water": "Repel", "earth": "Repel", "ice": "Repel", "elec": "Repel", "nuclear": "Repel", "bless": "Repel", "curse": "Repel", "psy": "Repel"}
+    affinities: {"slash":"Weak","gun":"Weak","strike":"Weak","havoc":"Weak","fire":"Repel","water":"Repel","wind":"Repel","earth":"Repel","ice":"Repel","elec":"Repel","nuclear":"Repel","light":"Repel","dark":"Repel","gravity":"Repel","psy":"Repel","phys":"Weak"}
   },
   {
     id: "prometheus",
@@ -1044,7 +1044,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "Even if I am to be chained to a rock, my duty is to love you and give you wisdom...The fire I have given you is your indomitable spirit..",
     images: ["Prometheus - P2 Art"],
-    affinities: {"phys": "Resist", "elec": "Weak", "bless": "Null", "curse": "Null", "psy": "Null"}
+    affinities: {"slash":"Resist","gun":"Resist","strike":"Resist","havoc":"Resist","elec":"Weak","light":"Null","dark":"Null","psy":"Null","phys":"Resist"}
   },
   {
     id: "isis",
@@ -1053,7 +1053,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "Osiris's wife as well as his younger sister. Upon the death of her husband at the hands of Seth, she traveled all over Egypt to recover the pieces of his body, and revived him with her incredible magic power.",
     images: ["Isis - Persona 3 Art"],
-    affinities: {"wind": "Null", "elec": "Weak"}
+    affinities: {"elec":"Weak","wind":"Null"}
   },
   {
     id: "mithras",
@@ -1062,7 +1062,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A sun deity who was worshipped in the Roman Empire from the 1st to the 4th century AD. He was said to be reborn after death, and a festival was held on the winter solstice for him.",
     images: ["Mithras - Persona Art"],
-    affinities: {"phys": "Resist", "fire": "Drain", "psy": "Weak", "nuclear": "Null"}
+    affinities: {"slash":"Resist","fire":"Drain","elec":"Weak"}
   },
   {
     id: "surt",
@@ -1071,7 +1071,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A fire giant in Norse lore. He rules the fire realm, Muspelheim, and brandishes a burning sword. At Ragnarok, he will set the world ablaze.",
     images: ["Surt - Persona Art"],
-    affinities: {"gun": "Resist", "fire": "Drain", "elec": "Null", "ice": "Weak", "nuclear": "Resist"}
+    affinities: {"fire":"Drain","ice":"Weak"}
   },
   {
     id: "tsukiyomi-persona-2",
@@ -1080,7 +1080,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A Japanese moon deity born from Izanagi, traditionally associated with the night and the passage of time.",
     images: [],
-    affinities: {}
+    affinities: {"phys":"Resist","nuclear":"Weak","bless":"Resist","curse":"Repel"}
   },
   {
     id: "sarutobi-sasuke",
@@ -1089,7 +1089,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A fictional ninja hero from Japanese popular tales, remembered as one of the famed Sanada Ten Braves.",
     images: [],
-    affinities: {}
+    affinities: {"havoc":"Null","light":"Null","dark":"Null","psy":"Null"}
   },
   {
     id: "tobi-katou",
@@ -1098,7 +1098,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A legendary-style ninja figure from Japanese popular fiction, associated with illusion, stealth, and supernatural techniques.",
     images: [],
-    affinities: {}
+    affinities: {"havoc":"Null","light":"Null","dark":"Null","psy":"Null"}
   },
   {
     id: "fuuma-kotarou",
@@ -1107,7 +1107,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "The traditional name of a leader of the Fūma ninja clan, whose exploits are preserved in Japanese stories and legends.",
     images: [],
-    affinities: {}
+    affinities: {"havoc":"Null","light":"Null","dark":"Null","psy":"Null"}
   },
   {
     id: "tengu",
@@ -1116,7 +1116,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A supernatural being from Japanese folklore, often portrayed as a winged mountain spirit skilled in martial arts.",
     images: [],
-    affinities: {}
+    affinities: {"wind":"Null","earth":"Weak","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "agrippa",
@@ -1125,7 +1125,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "Heinrich Cornelius Agrippa was a Renaissance scholar whose writings explored occult philosophy, astrology, and ceremonial magic.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Weak","gun":"Weak","strike":"Weak","havoc":"Weak","fire":"Resist","water":"Resist","wind":"Resist","earth":"Resist","ice":"Resist","elec":"Resist","nuclear":"Resist","light":"Resist","dark":"Resist","gravity":"Resist","psy":"Resist","phys":"Weak"}
   },
   {
     id: "abe-no-seimei",
@@ -1134,7 +1134,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A famed Heian-period onmyōji remembered in Japanese legend for divination, exorcism, and mastery of spiritual arts.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Weak","gun":"Weak","strike":"Weak","havoc":"Weak","fire":"Repel","water":"Repel","wind":"Repel","earth":"Repel","ice":"Repel","elec":"Repel","nuclear":"Repel","light":"Repel","dark":"Repel","gravity":"Repel","psy":"Repel","phys":"Weak"}
   },
   {
     id: "manannan",
@@ -1143,7 +1143,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "Manannán mac Lir is an Irish sea deity who guides travelers and guards the Otherworld.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Weak","water":"Repel","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "sif",
@@ -1152,7 +1152,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A Norse goddess associated with family and the harvest, best known for her legendary golden hair.",
     images: [],
-    affinities: {}
+    affinities: {"wind":"Null","earth":"Weak","elec":"Repel","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "parvati",
@@ -1161,7 +1161,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A Hindu goddess of love, devotion, and power, and the consort of Shiva in many forms.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Weak","ice":"Null"}
   },
   {
     id: "izanami",
@@ -1170,7 +1170,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A primordial Shinto creator goddess who helped shape Japan and later became a powerful figure of the land of the dead.",
     images: [],
-    affinities: {}
+    affinities: {"water":"Null","light":"Null","dark":"Null","psy":"Resist"}
   },
   {
     id: "gaia",
@@ -1179,7 +1179,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "The primordial Greek personification of Earth, mother of the Titans and many beings of the ancient cosmos.",
     images: [],
-    affinities: {}
+    affinities: {"earth":"Null","light":"Null","dark":"Null","psy":"Resist"}
   },
   {
     id: "huracan",
@@ -1188,7 +1188,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A Maya storm and wind deity whose name is linked to violent tempests and the force of hurricanes.",
     images: [],
-    affinities: {}
+    affinities: {"wind":"Drain","earth":"Weak","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "xuanzang",
@@ -1197,7 +1197,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "The historical Chinese Buddhist monk whose pilgrimage to India inspired the central journey in Journey to the West.",
     images: [],
-    affinities: {}
+    affinities: {"light":"Resist","dark":"Resist","psy":"Null"}
   },
   {
     id: "umayadono-ouji",
@@ -1206,7 +1206,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "Prince Shōtoku was a Japanese regent and statesman remembered for promoting Buddhism and shaping early court government.",
     images: [],
-    affinities: {}
+    affinities: {"gun":"Repel","havoc":"Repel","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "sakya",
@@ -1215,7 +1215,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A reference to Shakyamuni Buddha, the sage of the Shakya clan who taught the path to awakening.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Resist","gun":"Resist","strike":"Resist","havoc":"Resist","fire":"Resist","water":"Resist","wind":"Resist","earth":"Resist","ice":"Resist","elec":"Resist","nuclear":"Resist","light":"Null","dark":"Null","gravity":"Resist","psy":"Null","phys":"Resist"}
   },
   {
     id: "robin-goodfellow",
@@ -1224,7 +1224,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A mischievous English fairy also known as Puck, famous for pranks, shape-shifting, and leading travelers astray.",
     images: [],
-    affinities: {}
+    affinities: {"wind":"Weak","earth":"Resist","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "eros-prime",
@@ -1233,7 +1233,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "Eros is the Greek god and personification of passionate desire, attraction, and the force that draws beings together.",
     images: [],
-    affinities: {}
+    affinities: {"light":"Null","dark":"Resist","psy":"Resist"}
   },
   {
     id: "vivian",
@@ -1242,7 +1242,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "The Lady of the Lake from Arthurian legend, an enchantress associated with Excalibur and the upbringing of Lancelot.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Weak","water":"Null","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "minotaur",
@@ -1251,7 +1251,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "The bull-headed monster of Greek myth, confined within the Cretan Labyrinth and slain by the hero Theseus.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Resist","gun":"Resist","strike":"Resist","havoc":"Resist","fire":"Weak","water":"Weak","wind":"Weak","earth":"Weak","ice":"Weak","elec":"Weak","nuclear":"Weak","gravity":"Weak","phys":"Resist"}
   },
   {
     id: "taranis",
@@ -1260,7 +1260,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A Celtic thunder god whose name is associated with storms, the wheel, and the power of the sky.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Resist","gun":"Resist","strike":"Resist","havoc":"Resist","fire":"Weak","water":"Weak","wind":"Weak","earth":"Weak","ice":"Weak","elec":"Weak","nuclear":"Weak","gravity":"Weak","phys":"Resist"}
   },
   {
     id: "ares",
@@ -1269,7 +1269,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "The Greek god of war, representing the violence, fury, and destructive tumult of battle.",
     images: [],
-    affinities: {}
+    affinities: {"phys":"Resist","wind":"Weak","light":"Null","dark":"Resist"}
   },
   {
     id: "mahakala",
@@ -1278,7 +1278,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A fierce Hindu and Buddhist protector deity associated with time, destruction, and the defense of sacred teachings.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Drain","elec":"Repel","light":"Resist","dark":"Null"}
   },
   {
     id: "longma",
@@ -1287,7 +1287,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "The dragon-horse of Chinese legend, a wondrous creature associated with auspicious signs and the revelation of cosmic order.",
     images: [],
-    affinities: {}
+    affinities: {"strike":"Weak","havoc":"Weak","fire":"Resist","water":"Resist","wind":"Resist","earth":"Resist","ice":"Resist","elec":"Resist","nuclear":"Resist","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "culebre",
@@ -1296,7 +1296,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A dragon or giant serpent from Asturian and Cantabrian folklore, often said to guard treasure in caves.",
     images: [],
-    affinities: {}
+    affinities: {"strike":"Weak","havoc":"Weak","fire":"Resist","water":"Resist","wind":"Resist","earth":"Resist","ice":"Resist","elec":"Resist","nuclear":"Resist","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "taksaka",
@@ -1305,7 +1305,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A powerful king of the nāgas in Hindu epic tradition, known for his role in the Mahabharata.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Resist","gun":"Resist","strike":"Resist","havoc":"Resist","fire":"Resist","water":"Resist","wind":"Resist","earth":"Resist","ice":"Resist","elec":"Weak","nuclear":"Resist","light":"Null","dark":"Null","gravity":"Resist","psy":"Null","phys":"Resist"}
   },
   {
     id: "vritra",
@@ -1314,7 +1314,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A serpent-like adversary in Vedic mythology who withholds the waters until Indra defeats him with the thunderbolt.",
     images: [],
-    affinities: {}
+    affinities: {"strike":"Weak","havoc":"Weak","fire":"Resist","water":"Resist","wind":"Resist","earth":"Resist","ice":"Resist","elec":"Resist","nuclear":"Resist","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "nekomata",
@@ -1323,7 +1323,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A supernatural two-tailed cat from Japanese folklore, said to gain uncanny powers after living for many years.",
     images: [],
-    affinities: {}
+    affinities: {"elec":"Weak","wind":"Resist"}
   },
   {
     id: "marshal-tianpeng",
@@ -1332,7 +1332,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "Marshal Tianpeng is a powerful celestial commander in Chinese folklore, later transformed into Zhu Bajie in Journey to the West.",
     images: [],
-    affinities: {}
+    affinities: {"wind":"Weak","earth":"Null","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "gullinbursti",
@@ -1341,7 +1341,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A golden-bristled boar forged by dwarven craftsmen and given to the Norse god Freyr as a magical mount.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Resist","gun":"Resist","strike":"Resist","havoc":"Resist","light":"Resist","dark":"Resist","psy":"Weak","phys":"Resist"}
   },
   {
     id: "kinich-ahau",
@@ -1350,7 +1350,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A Maya sun deity associated with daylight, kingship, and the life-giving power of the sun.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Resist","gun":"Resist","strike":"Resist","havoc":"Resist","light":"Resist","dark":"Resist","psy":"Weak","phys":"Resist"}
   },
   {
     id: "fenrir",
@@ -1359,7 +1359,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "The monstrous wolf of Norse mythology, destined to break his bonds and fight Odin during Ragnarök.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Null","light":"Null","dark":"Null","psy":"Resist"}
   },
   {
     id: "mars",
@@ -1368,7 +1368,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "The Roman god of war and guardian of the state, also associated with agriculture and the protection of Rome.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Resist","water":"Weak","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "nezha",
@@ -1377,7 +1377,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A youthful Chinese protection deity and warrior hero, famous for his magical weapons and battles against dragons.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Resist","gun":"Resist","strike":"Resist","havoc":"Resist","fire":"Resist","water":"Resist","wind":"Resist","earth":"Resist","ice":"Resist","elec":"Weak","nuclear":"Resist","light":"Null","dark":"Null","gravity":"Resist","psy":"Null","phys":"Resist"}
   },
   {
     id: "kundali-vidyaraja",
@@ -1386,7 +1386,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A fierce Buddhist Wisdom King whose esoteric imagery is associated with subduing poison and protecting the teachings.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Null","water":"Weak","nuclear":"Null","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "skanda",
@@ -1395,7 +1395,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A Hindu god of war and commander of the divine armies, also known as Kartikeya or Murugan.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Resist","gun":"Resist","strike":"Resist","havoc":"Resist","fire":"Weak","water":"Weak","wind":"Weak","earth":"Weak","ice":"Weak","elec":"Weak","nuclear":"Weak","gravity":"Weak","phys":"Resist"}
   },
   {
     id: "shax",
@@ -1404,7 +1404,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A demon of the Ars Goetia described as a thief of sight, hearing, and hidden possessions.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Resist","gun":"Weak","strike":"Resist","havoc":"Resist","fire":"Weak","water":"Null","earth":"Weak","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "kabandha",
@@ -1413,7 +1413,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A headless, long-armed demon from the Ramayana who is defeated by Rama and later released from a curse.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Weak","water":"Null","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "adramelech",
@@ -1422,7 +1422,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "An ancient Near Eastern divine name later recast in demonological writings as a powerful infernal figure.",
     images: [],
-    affinities: {}
+    affinities: {"light":"Weak","dark":"Repel","psy":"Resist"}
   },
   {
     id: "rhadamanthus-prime",
@@ -1431,7 +1431,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "Rhadamanthus is a Cretan judge of the dead in Greek mythology, famed for his strict fairness and justice.",
     images: [],
-    affinities: {}
+    affinities: {"dark":"Null","psy":"Resist"}
   },
   {
     id: "charon",
@@ -1440,7 +1440,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "The ferryman of Greek myth who carries the souls of the dead across the rivers of the underworld.",
     images: [],
-    affinities: {}
+    affinities: {"light":"Weak","dark":"Repel","psy":"Resist"}
   },
   {
     id: "harpy",
@@ -1449,7 +1449,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A winged spirit of Greek mythology, often portrayed as a storm-like creature that snatches people away.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Resist","gun":"Weak","strike":"Resist","havoc":"Resist","earth":"Weak","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "fjalar",
@@ -1458,7 +1458,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A red rooster from Norse myth whose crowing heralds the coming of Ragnarök.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Resist","gun":"Weak","strike":"Resist","havoc":"Resist","earth":"Weak","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "stymphalides",
@@ -1467,7 +1467,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "The Stymphalian birds are man-eating creatures from Greek myth driven away by Heracles during his labors.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Resist","gun":"Weak","strike":"Resist","havoc":"Resist","wind":"Null","earth":"Weak","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "phoenix",
@@ -1476,7 +1476,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A legendary bird that dies in flames and rises anew from its ashes, symbolizing renewal and immortality.",
     images: [],
-    affinities: {}
+    affinities: {"ice":"Resist","elec":"Weak","wind":"Null"}
   },
   {
     id: "poltergeist",
@@ -1485,7 +1485,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A noisy household spirit in European folklore known for unexplained knocks, moving objects, and other disturbances.",
     images: [],
-    affinities: {}
+    affinities: {"light":"Weak","dark":"Null","psy":"Resist"}
   },
   {
     id: "kanaloa",
@@ -1494,7 +1494,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A Hawaiian god associated with the ocean, deep waters, and the underworld, often paired with the creator deity Kāne.",
     images: [],
-    affinities: {}
+    affinities: {"water":"Null","light":"Null","dark":"Null","psy":"Resist"}
   },
   {
     id: "aeshma",
@@ -1503,7 +1503,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A Zoroastrian demon of wrath and violence, associated with fury that overwhelms reason and restraint.",
     images: [],
-    affinities: {}
+    affinities: {"light":"Null","dark":"Null","psy":"Resist"}
   },
   {
     id: "seker",
@@ -1512,7 +1512,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "An ancient Egyptian god of the Memphite necropolis, associated with burial, transformation, and the afterlife.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Resist","gun":"Weak","strike":"Resist","havoc":"Resist","earth":"Weak","light":"Resist","dark":"Null","psy":"Resist"}
   },
   {
     id: "kinnara",
@@ -1521,7 +1521,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A celestial musician from Hindu and Buddhist tradition, often depicted as a human-bird or human-horse being.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Null","water":"Weak","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "iris",
@@ -1530,7 +1530,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "The Greek goddess of the rainbow and divine messenger who travels between Olympus and the mortal world.",
     images: [],
-    affinities: {}
+    affinities: {"wind":"Weak","earth":"Drain","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "gandharva",
@@ -1539,7 +1539,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A celestial musician and nature spirit in Hindu tradition, associated with heavenly music and the arts.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Drain","water":"Weak","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "juanlian-dajiang",
@@ -1548,7 +1548,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A title of Sha Wujing, the sand-dwelling companion of Xuanzang in the Chinese epic Journey to the West.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Weak","water":"Null","ice":"Drain","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "hoenir",
@@ -1557,7 +1557,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A Norse god who participates in the creation of humanity and is associated with wisdom and divine counsel.",
     images: [],
-    affinities: {}
+    affinities: {"gun":"Null","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "pairika",
@@ -1566,7 +1566,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A seductive supernatural being from Iranian tradition, commonly described as a fairy-like spirit or demoness.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Weak","gun":"Null","strike":"Null","havoc":"Null","light":"Weak","dark":"Null","psy":"Null"}
   },
   {
     id: "maia-prime",
@@ -1575,7 +1575,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "Maia is the eldest of the Pleiades in Greek myth and the mother of Hermes by Zeus.",
     images: [],
-    affinities: {}
+    affinities: {"light":"Null","dark":"Null","psy":"Null"}
   },
   {
     id: "nanna",
@@ -1584,7 +1584,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A Mesopotamian moon god, also known as Sîn, whose cycles governed calendars and the passage of months.",
     images: [],
-    affinities: {}
+    affinities: {"light":"Weak","dark":"Repel","psy":"Resist"}
   },
   {
     id: "surya",
@@ -1593,7 +1593,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "The Hindu sun god who rides across the sky in a chariot drawn by celestial horses.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Repel","water":"Weak","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "kinich-kakmo",
@@ -1602,7 +1602,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A Maya solar deity portrayed as a great macaw, associated with the sun at its zenith.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Resist","gun":"Weak","strike":"Resist","havoc":"Resist","fire":"Null","water":"Weak","earth":"Weak","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "vulcanus-prime",
@@ -1611,7 +1611,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "Vulcan is the Roman god of fire, metalworking, volcanoes, and the forge.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Null","water":"Weak","ice":"Weak","nuclear":"Resist","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "heimdall",
@@ -1620,7 +1620,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "The watchful guardian of the Bifröst in Norse mythology, whose hearing and sight protect the realm of the gods.",
     images: [],
-    affinities: {}
+    affinities: {"wind":"Null","earth":"Weak","elec":"Repel","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "virochana",
@@ -1629,7 +1629,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A king of the asuras in Hindu tradition, father of Mahabali and a figure associated with power and radiance.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Null","light":"Null","dark":"Null","psy":"Resist"}
   },
   {
     id: "angel",
@@ -1638,7 +1638,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A heavenly messenger in Jewish, Christian, and Islamic traditions, serving as an intermediary between the divine and humanity.",
     images: [],
-    affinities: {}
+    affinities: {"elec":"Resist","light":"Resist","dark":"Weak"}
   },
   {
     id: "principality",
@@ -1647,7 +1647,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A rank in Christian angelology, traditionally described as a heavenly order overseeing nations and institutions.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Resist","light":"Null","dark":"Weak"}
   },
   {
     id: "melchizedek",
@@ -1656,7 +1656,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A mysterious king and priest in the Hebrew Bible who blesses Abraham and is later linked with sacred priesthood.",
     images: [],
-    affinities: {}
+    affinities: {"strike":"Repel","wind":"Weak","light":"Repel"}
   },
   {
     id: "throne",
@@ -1665,7 +1665,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A high order of angels described in Christian tradition as attendants of divine authority and bearers of the heavenly throne.",
     images: [],
-    affinities: {}
+    affinities: {"strike":"Weak","fire":"Null","light":"Repel","dark":"Weak"}
   },
   {
     id: "ameretat",
@@ -1674,7 +1674,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A Zoroastrian Amesha Spenta representing immortality and the enduring life of plants.",
     images: [],
-    affinities: {}
+    affinities: {"light":"Repel","dark":"Weak","psy":"Resist"}
   },
   {
     id: "demeter",
@@ -1683,7 +1683,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "The Greek goddess of agriculture and grain whose grief over Persephone explains the changing seasons.",
     images: [],
-    affinities: {}
+    affinities: {"light":"Null","dark":"Null","psy":"Resist"}
   },
   {
     id: "njord",
@@ -1692,7 +1692,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A Norse god of the sea, seafaring, wind, wealth, and prosperity.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Resist","gun":"Resist","strike":"Resist","havoc":"Resist","fire":"Weak","water":"Weak","wind":"Weak","earth":"Weak","ice":"Weak","elec":"Weak","nuclear":"Weak","gravity":"Weak","phys":"Resist"}
   },
   {
     id: "hunab-ku",
@@ -1701,7 +1701,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A creator figure in modern interpretations of Maya religion, sometimes described as the source of cosmic unity.",
     images: [],
-    affinities: {}
+    affinities: {"wind":"Weak","earth":"Null","ice":"Resist","elec":"Resist","nuclear":"Resist","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "ouroboros",
@@ -1710,7 +1710,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "An ancient symbol of a serpent eating its own tail, representing cycles, renewal, eternity, and the unity of opposites.",
     images: [],
-    affinities: {}
+    affinities: {"strike":"Weak","havoc":"Weak","fire":"Resist","water":"Resist","wind":"Resist","earth":"Resist","ice":"Resist","elec":"Resist","nuclear":"Resist","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "fukurokuju",
@@ -1719,7 +1719,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "One of the Seven Lucky Gods of Japan, associated with wisdom, longevity, and good fortune.",
     images: [],
-    affinities: {}
+    affinities: {"wind":"Weak","earth":"Repel","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "ebisu",
@@ -1728,7 +1728,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A Japanese god of fishing, commerce, and prosperity, often shown holding a fishing rod and sea bream.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Weak","gun":"Weak","strike":"Weak","havoc":"Weak","fire":"Resist","water":"Resist","wind":"Resist","earth":"Resist","ice":"Resist","elec":"Resist","nuclear":"Resist","light":"Resist","dark":"Resist","gravity":"Resist","psy":"Resist","phys":"Weak"}
   },
   {
     id: "sarasvati",
@@ -1737,7 +1737,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A Hindu goddess of knowledge, speech, music, and learning, commonly depicted with a veena.",
     images: [],
-    affinities: {}
+    affinities: {"ice":"Null","elec":"Weak","light":"Resist"}
   },
   {
     id: "galahad",
@@ -1746,7 +1746,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "The purest knight of Arthurian legend, renowned for achieving the Holy Grail through faith and virtue.",
     images: [],
-    affinities: {}
+    affinities: {"light":"Repel","dark":"Repel","psy":"Resist"}
   },
   {
     id: "bacchus",
@@ -1755,7 +1755,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "The Roman god of wine, ecstatic celebration, theatre, and liberation, identified with the Greek Dionysus.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Weak","water":"Drain","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "dagda",
@@ -1764,7 +1764,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A major Irish god of abundance, magic, and protection, famed for his immense club, cauldron, and harp.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Resist","gun":"Resist","strike":"Resist","havoc":"Resist","fire":"Weak","water":"Weak","wind":"Weak","earth":"Weak","ice":"Weak","elec":"Weak","nuclear":"Weak","gravity":"Weak","phys":"Resist"}
   },
   {
     id: "arthur",
@@ -1773,7 +1773,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "The legendary British king whose court at Camelot and Knights of the Round Table anchor Arthurian romance.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Resist","gun":"Resist","strike":"Resist","havoc":"Resist","fire":"Weak","water":"Weak","wind":"Weak","earth":"Weak","ice":"Weak","elec":"Weak","nuclear":"Weak","gravity":"Weak","phys":"Resist"}
   },
   {
     id: "futsuno-mitama",
@@ -1782,7 +1782,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A sacred sword and Shinto divine spirit associated with martial power and the pacification of rebellious forces.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Repel","gun":"Repel","strike":"Repel","havoc":"Repel","fire":"Weak","water":"Weak","wind":"Weak","earth":"Weak","ice":"Weak","elec":"Weak","nuclear":"Weak","light":"Weak","dark":"Weak","gravity":"Weak","psy":"Weak","phys":"Repel"}
   },
   {
     id: "budai",
@@ -1791,7 +1791,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A wandering Chinese monk remembered as the Laughing Buddha, a folk symbol of contentment, generosity, and abundance.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Null","water":"Weak","nuclear":"Repel","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "shou-shen",
@@ -1800,7 +1800,7 @@ export const personaDB = [
     originGame: "P2IS",
     description: "A Chinese god of longevity, commonly shown as an elderly figure carrying a staff and a peach of immortality.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Weak","gun":"Weak","strike":"Weak","havoc":"Weak","fire":"Resist","water":"Resist","wind":"Resist","earth":"Resist","ice":"Resist","elec":"Resist","nuclear":"Resist","light":"Resist","dark":"Resist","gravity":"Resist","psy":"Resist","phys":"Weak"}
   },
 
   // --- PERSONA 2: ETERNAL PUNISHMENT ---
@@ -1811,7 +1811,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "I am Helios... Bearing the ancient sun, I am the one who violates the night! I shall become your loyal chariot!!",
     images: ["Helios - P2 Art"],
-    affinities: {"fire": "Null", "water": "Weak", "bless": "Resist", "curse": "Resist", "psy": "Resist"}
+    affinities: {"fire":"Null","water":"Weak","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "hyperion",
@@ -1820,7 +1820,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "I am the father of the sun, the moon, and the stars…Feel the wrath of the Titans that shakes the heaven and the earth…",
     images: ["Hyperion - P2 Art"],
-    affinities: {"fire": "Null", "water": "Weak", "ice": "Weak", "elec": "Resist", "nuclear": "Null", "bless": "Null", "curse": "Resist", "psy": "Null"}
+    affinities: {"fire":"Null","water":"Weak","ice":"Weak","elec":"Resist","nuclear":"Null","light":"Null","dark":"Resist","psy":"Null"}
   },
   {
     id: "odysseus",
@@ -1829,7 +1829,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "Legendary Greek king of Ithaca and hero of Homer's epic poem.",
     images: ["Odysseus - P2 Art"],
-    affinities: {"wind": "Null", "earth": "Weak", "elec": "Null", "bless": "Resist", "curse": "Resist", "psy": "Resist"}
+    affinities: {"wind":"Null","earth":"Weak","elec":"Null","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "callisto",
@@ -1838,7 +1838,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "I am Callisto... The one known as the most beautiful of the nymphs... One who is weary of romance, I shall show you true love.",
     images: ["Callisto - P2 Art"],
-    affinities: {"wind": "Weak", "earth": "Resist", "bless": "Resist", "curse": "Resist", "psy": "Resist"}
+    affinities: {"wind":"Weak","earth":"Resist","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "astria",
@@ -1847,7 +1847,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "I am the mapper of the stars, Astria. Stars change, but they also show one's fate. Know that your way is before you.",
     images: ["Astria - P2 Art"],
-    affinities: {"wind": "Null", "earth": "Weak", "ice": "Resist", "elec": "Resist", "nuclear": "Resist", "bless": "Null", "curse": "Resist", "psy": "Repel"}
+    affinities: {"wind":"Null","earth":"Weak","ice":"Resist","elec":"Resist","nuclear":"Resist","light":"Null","dark":"Resist","psy":"Repel"}
   },
   {
     id: "junnosuke-kuroda",
@@ -1856,7 +1856,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "An original Persona 2 character portrayed as a skilled ninja retainer who serves the warrior Tatsunoshin Suou.",
     images: [],
-    affinities: {"tw":"Null","at":"Null","ho":"Null","dk":"Null","mi":"Null","ne":"Null"}
+    affinities: {"havoc":"Null","light":"Null","dark":"Null","psy":"Null"}
   },
   {
     id: "rangda",
@@ -1865,7 +1865,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "A terrifying witch-queen from Balinese tradition, often depicted as the leader of evil spirits and rival of Barong.",
     images: [],
-    affinities: {"ph":"Repel","ho":"Weak"}
+    affinities: {"strike":"Repel","fire":"Resist","ice":"Weak","elec":"Weak"}
   },
   {
     id: "rinok",
@@ -1874,7 +1874,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "A Visayan earth deity said to have blessed the first human couple in a Filipino creation tradition.",
     images: [],
-    affinities: {"ea":"Drain","wi":"Weak"}
+    affinities: {"wind":"Weak","earth":"Drain","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "lugh",
@@ -1883,7 +1883,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "A major Irish god celebrated for mastery of many arts, craftsmanship, leadership, and the spear.",
     images: [],
-    affinities: {"sw":"Repel","at":"Repel","ho":"Null","dk":"Null"}
+    affinities: {"slash":"Repel","havoc":"Repel","light":"Null","dark":"Null","psy":"Null"}
   },
   {
     id: "genjo",
@@ -1892,7 +1892,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "A Japanese rendering of Xuanzang, the Buddhist monk whose pilgrimage to India inspired Journey to the West.",
     images: [],
-    affinities: {"mi":"Null","ne":"Null"}
+    affinities: {"light":"Resist","dark":"Resist","psy":"Null"}
   },
   {
     id: "shaka",
@@ -1901,7 +1901,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "Shakyamuni Buddha, the historical teacher whose awakening founded the Buddhist tradition.",
     images: [],
-    affinities: {"all":"Resist"}
+    affinities: {"slash":"Resist","gun":"Resist","strike":"Resist","havoc":"Resist","fire":"Resist","water":"Resist","wind":"Resist","earth":"Resist","ice":"Resist","elec":"Resist","nuclear":"Resist","light":"Null","dark":"Null","gravity":"Resist","psy":"Null","phys":"Resist"}
   },
   {
     id: "nata",
@@ -1910,7 +1910,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "A Japanese rendering of Nezha, the youthful Chinese warrior deity famed for his fiery wheels and magical spear.",
     images: [],
-    affinities: {"mi":"Null","ne":"Null","th":"Weak"}
+    affinities: {"slash":"Resist","gun":"Resist","strike":"Resist","havoc":"Resist","fire":"Resist","water":"Resist","wind":"Resist","earth":"Resist","ice":"Resist","elec":"Weak","nuclear":"Resist","light":"Null","dark":"Null","gravity":"Resist","psy":"Null","phys":"Resist"}
   },
   {
     id: "gundari-myouou",
@@ -1919,7 +1919,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "One of the Five Wisdom Kings in esoteric Buddhism, a fierce protector who subdues poison and harmful forces.",
     images: [],
-    affinities: {"fi":"Null","he":"Null","wa":"Weak"}
+    affinities: {"fire":"Null","water":"Weak","nuclear":"Null","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "tenhou-gensui",
@@ -1928,7 +1928,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "Marshal Tianpeng, a celestial commander in Chinese mythology later reborn as the pig spirit Zhu Bajie.",
     images: [],
-    affinities: {"ea":"Null","wi":"Weak"}
+    affinities: {"wind":"Weak","earth":"Null","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "tishtoriya",
@@ -1937,7 +1937,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "Tishtrya is a Zoroastrian star deity associated with rain and the struggle against the drought demon Apaosha.",
     images: [],
-    affinities: {"wa":"Drain","fi":"Weak"}
+    affinities: {"fire":"Weak","water":"Drain","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "gyokukou-joutei",
@@ -1946,7 +1946,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "The Jade Emperor, supreme ruler of heaven in Daoist and Chinese folk traditions who oversees the celestial order.",
     images: [],
-    affinities: {"magic":"Resist","ph":"Weak"}
+    affinities: {"slash":"Weak","gun":"Weak","strike":"Weak","havoc":"Weak","fire":"Resist","water":"Resist","wind":"Resist","earth":"Resist","ice":"Resist","elec":"Resist","nuclear":"Resist","light":"Resist","dark":"Resist","gravity":"Resist","psy":"Resist","phys":"Weak"}
   },
   {
     id: "ryume",
@@ -1955,7 +1955,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "A dragon spirit from East Asian tradition, drawing on the sacred dragon as a symbol of water and celestial power.",
     images: [],
-    affinities: {}
+    affinities: {"strike":"Weak","havoc":"Weak","fire":"Resist","water":"Resist","wind":"Resist","earth":"Resist","ice":"Resist","elec":"Resist","nuclear":"Resist","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "kerepres",
@@ -1964,7 +1964,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "A scarab-associated Egyptian solar figure linked with Khepri, the power of dawn and the sun’s daily renewal.",
     images: [],
-    affinities: {}
+    affinities: {"strike":"Weak","havoc":"Weak","fire":"Resist","water":"Resist","wind":"Resist","earth":"Resist","ice":"Resist","elec":"Resist","nuclear":"Resist","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "wong-long",
@@ -1973,7 +1973,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "The Yellow Dragon of Chinese cosmology, a sacred beast that guards the centre and symbolizes imperial authority.",
     images: [],
-    affinities: {"fi":"Resist","th":"Resist","ho":"Resist","ph":"Weak","at":"Weak"}
+    affinities: {"strike":"Weak","havoc":"Weak","fire":"Resist","water":"Resist","wind":"Resist","earth":"Resist","ice":"Resist","elec":"Resist","nuclear":"Resist","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "azazel",
@@ -1982,7 +1982,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "A fallen or wilderness spirit in Jewish tradition, later portrayed in demonology as a teacher of forbidden arts.",
     images: [],
-    affinities: {"magic":"Drain","mi":"Null","ne":"Null"}
+    affinities: {"fire":"Drain","water":"Drain","wind":"Drain","earth":"Drain","ice":"Drain","elec":"Drain","nuclear":"Drain","light":"Drain","dark":"Drain","gravity":"Drain","psy":"Null"}
   },
   {
     id: "fearal",
@@ -2009,7 +2009,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "A mysterious cosmic entity from weird fiction, later associated with the King in Yellow and the forbidden city of Carcosa.",
     images: [],
-    affinities: {"magic":"Repel","ph":"Weak"}
+    affinities: {"fire":"Resist","wind":"Drain","psy":"Null","curse":"Null"}
   },
   {
     id: "kimnara",
@@ -2018,7 +2018,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "A kinnara-like celestial musician from South and Southeast Asian traditions, often depicted as a wondrous human-bird being.",
     images: [],
-    affinities: {"fi":"Null","wa":"Weak"}
+    affinities: {"fire":"Null","water":"Weak","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "kenren-taishou",
@@ -2027,7 +2027,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "A celestial military figure from Chinese Buddhist and popular tradition, represented as a powerful heavenly marshal.",
     images: [],
-    affinities: {"wa":"Null","fr":"Drain","fi":"Weak"}
+    affinities: {"fire":"Weak","water":"Null","ice":"Drain","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "heinir",
@@ -2036,7 +2036,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "A variant of Hœnir, the Norse god who helps create humanity and accompanies the gods in important myths.",
     images: [],
-    affinities: {}
+    affinities: {"gun":"Null","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "fariedone",
@@ -2045,7 +2045,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "Fereydun is a heroic king in Persian epic tradition who overthrows the tyrant Zahhāk and restores just rule.",
     images: [],
-    affinities: {}
+    affinities: {"wind":"Repel","earth":"Weak","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "maia-custom",
@@ -2054,7 +2054,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "A distinct Persona 2 manifestation of Maia, the Greek Pleiad who became the mother of Hermes.",
     images: [],
-    affinities: {}
+    affinities: {"light":"Null","dark":"Null","psy":"Null"}
   },
   {
     id: "maihime-amano",
@@ -2063,7 +2063,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "An original Persona 2 figure portrayed as a princess of the Kiyotada family and an ancestor of Maya Amano.",
     images: [],
-    affinities: {}
+    affinities: {"water":"Null","light":"Null","dark":"Null","psy":"Resist"}
   },
   {
     id: "nannar",
@@ -2072,7 +2072,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "A name for the Mesopotamian moon god Nanna or Sîn, whose light marks the rhythm of the lunar calendar.",
     images: [],
-    affinities: {}
+    affinities: {"light":"Weak","dark":"Repel","psy":"Resist"}
   },
   {
     id: "tatsunoshin-suou",
@@ -2081,7 +2081,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "An original Persona 2 warrior and ancestor of the Suou brothers, remembered for opposing a tyrannical lord.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Null","light":"Null","dark":"Null","psy":"Resist"}
   },
   {
     id: "il-dana",
@@ -2090,7 +2090,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "A form of Ildanach, the Irish god Lugh, whose epithet celebrates his command of many skills.",
     images: [],
-    affinities: {}
+    affinities: {"light":"Repel","dark":"Weak","psy":"Resist"}
   },
   {
     id: "amurtart",
@@ -2099,7 +2099,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "A Persona name drawing on Ameretat, the Zoroastrian spirit of immortality and the life of plants.",
     images: [],
-    affinities: {}
+    affinities: {"light":"Repel","dark":"Weak","psy":"Resist"}
   },
   {
     id: "nankyoku-roujin",
@@ -2108,7 +2108,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "An original Persona 2 figure known as the Antarctic Old Man, a mysterious winter-themed character from the game’s lore.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Weak","gun":"Weak","strike":"Weak","havoc":"Weak","fire":"Resist","water":"Resist","wind":"Resist","earth":"Resist","ice":"Resist","elec":"Resist","nuclear":"Resist","light":"Resist","dark":"Resist","gravity":"Resist","psy":"Resist","phys":"Weak"}
   },
   {
     id: "nodens",
@@ -2117,7 +2117,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "A Celtic healing deity later adapted into the Cthulhu Mythos as an ancient lord of the Great Abyss.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Weak","gun":"Weak","strike":"Weak","havoc":"Weak","fire":"Resist","water":"Resist","wind":"Resist","earth":"Resist","ice":"Resist","elec":"Resist","nuclear":"Resist","light":"Resist","dark":"Resist","gravity":"Resist","psy":"Resist","phys":"Weak"}
   },
   {
     id: "hotei",
@@ -2126,7 +2126,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "A Japanese version of Budai, the laughing monk among the Seven Lucky Gods who symbolizes abundance and contentment.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Null","water":"Weak","nuclear":"Repel","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "matsuo-sama",
@@ -2135,7 +2135,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "A Shinto kami enshrined at Matsuo Taisha in Kyoto and traditionally associated with sake and brewing.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Weak","water":"Drain"}
   },
   {
     id: "kanshou",
@@ -2144,7 +2144,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "One of a legendary pair of Chinese swords forged by the smith Gan Jiang, paired with the blade Mo Ye.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Null","havoc":"Null","light":"Resist","dark":"Resist","psy":"Resist"}
   },
   {
     id: "yebisu",
@@ -2162,7 +2162,7 @@ export const personaDB = [
     originGame: "P2EP",
     description: "A fairy-like spirit from Persian folklore, often portrayed as beautiful and benevolent but once barred from paradise.",
     images: [],
-    affinities: {}
+    affinities: {"light":"Resist","dark":"Resist","psy":"Null"}
   },
 
   // --- PERSONA 3 / PERSONA 3 RELOAD ---
@@ -2173,7 +2173,7 @@ export const personaDB = [
     originGame: "P3",
     description: "A priestess in service of the goddess Hera. When Zeus fell in love with her, he transformed her into a cow to hide her from Hera, but Hera saw through the ruse. She was rescued by Hermes, and escaped across the sea to safety.",
     images: ["Io - Persona 3 Art"],
-    affinities: {"wind": "Resist", "elec": "Weak"}
+    affinities: {"elec":"Weak","wind":"Resist"}
   },
   {
     id: "hermes",
@@ -2182,7 +2182,7 @@ export const personaDB = [
     originGame: "P3",
     description: "A messenger god who served Zeus. His winged sandals allow him to fly, and he was worshipped as a god of travel and commerce. He was also known as a trickster, being able to freely cross between the mortal and godly realms.",
     images: ["Hermes - P3 Art"],
-    affinities: {"wind": "Weak", "fire": "Resist"}
+    affinities: {"fire":"Resist","wind":"Weak"}
   },
   {
     id: "trismegistus",
@@ -2200,7 +2200,7 @@ export const personaDB = [
     originGame: "P3",
     description: "A queen of the Amazons in Greek mythology. She fought for the Trojans during the Trojan War, but was slain by Achilles. When Achilles took off her helmet and saw her beautiful face, he felt great remorse for killing her.",
     images: ["Penthesilea - P3 Art"],
-    affinities: {"ice": "Resist", "fire": "Weak"}
+    affinities: {"fire":"Weak","ice":"Resist"}
   },
   {
     id: "artemisia",
@@ -2209,7 +2209,7 @@ export const personaDB = [
     originGame: "P3",
     description: "The heroic queen of Halicarnassus mentioned in Herodotus's The Histories. During the Persian Wars between the Greek states and Persia, she was the only woman to take command in the Persian fleet.",
     images: ["Artemisia - P3 Art"],
-    affinities: {"ice": "Null", "fire": "Weak"}
+    affinities: {"fire":"Weak","ice":"Null"}
   },
   {
     id: "polydeuces",
@@ -2218,7 +2218,7 @@ export const personaDB = [
     originGame: "P3",
     description: "A hero in Greek mythology. As the son of Zeus and the mortal Leda, he inherited his father's immortality. He and his half-brother Castor were famed fighters, and both became stars in the constellation Gemini.",
     images: ["Polydeuces - Persona 3 Art"],
-    affinities: {"elec": "Resist", "ice": "Weak"}
+    affinities: {"ice":"Weak","elec":"Resist"}
   },
   {
     id: "caesar",
@@ -2227,7 +2227,7 @@ export const personaDB = [
     originGame: "P3",
     description: "A statesman, general, and author known for his rule over the Roman Republic. His full name was Gaius Julius Caesar. His many accomplishments led to his name being used as a title for later Roman emperors.",
     images: ["Caesar - Persona 3 Art"],
-    affinities: {"elec": "Resist", "ice": "Weak"}
+    affinities: {"ice":"Weak","elec":"Null"}
   },
   {
     id: "lucia",
@@ -2236,7 +2236,7 @@ export const personaDB = [
     originGame: "P3",
     description: "A saint who was martyred during the persecution of Christianity in the time of the Roman Empire. She was tortured and had her eyes gouged out, but a miracle restored her sight. She is revered as the patron saint of the blind.",
     images: ["Lucia - Persona 3 Art"],
-    affinities: {"phys": "None"}
+    affinities: {}
   },
   {
     id: "juno",
@@ -2245,7 +2245,7 @@ export const personaDB = [
     originGame: "P3",
     description: "The goddess of family and marriage, and wife to the Roman god Jupiter. She is often equated with the Greek goddess Hera. Though she is kind, she is also vengeful, seeking to punish women who have affairs with her husband.",
     images: ["Juno - Persona 3 Art"],
-    affinities: {"phys": "None"}
+    affinities: {}
   },
   {
     id: "palladion",
@@ -2254,7 +2254,7 @@ export const personaDB = [
     originGame: "P3",
     description: "A guardian statue in ancient Greece, stolen from Troy, that protected the city in which it was enshrined. It is said that Athena was so saddened by the death of her friend, Pallas, that she had the wooden statue made in her image.",
     images: ["Palladion - Persona 3 Art"],
-    affinities: {"phys": "Resist", "elec": "Weak"}
+    affinities: {"pierce":"Resist","elec":"Weak"}
   },
   {
     id: "athena",
@@ -2263,7 +2263,7 @@ export const personaDB = [
     originGame: "P3",
     description: "Daughter of Zeus, and a goddess of great martial ability. She fights to protect her land or family, but never for sheer bloodlust. Her symbol is the olive tree.",
     images: ["Athena - Persona 3 Art"],
-    affinities: {"gun": "Null", "phys": "Resist", "elec": "Weak"}
+    affinities: {"phys":"Resist","gun":"Null","elec":"Weak"}
   },
   {
     id: "psyche",
@@ -2272,7 +2272,7 @@ export const personaDB = [
     originGame: "P3",
     description: "The youngest daughter of the king and queen of Sicily in Greco-Roman mythology. She was the most beautiful person on the island and suitors flocked to ask for her hand.",
     images: ["Psyche - P3 Art"],
-    affinities: {"phys": "None"}
+    affinities: {}
   },
   {
     id: "castor",
@@ -2281,7 +2281,7 @@ export const personaDB = [
     originGame: "P3",
     description: "A hero in Greek mythology. He is Polydeuces's half-brother, but doesn't share his brother's immortality. He was struck and killed by an arrow, after which he and his brother became stars in the constellation Gemini.",
     images: ["Castor - P3 Art"],
-    affinities: {"phys": "None"}
+    affinities: {}
   },
   {
     id: "kala-nemi",
@@ -2290,7 +2290,7 @@ export const personaDB = [
     originGame: "P3",
     description: "A Hindu goddess whose name means 'edge of the wheel of time.' The 'wheel' refers to samsara, the cycle of death and rebirth, meaning she is a goddess who has transcended life itself.",
     images: ["Kala-Nemi - P3 Art"],
-    affinities: {"bless": "Null", "curse": "Weak"}
+    affinities: {"light":"Null","dark":"Weak"}
   },
   {
     id: "thanatos",
@@ -2299,7 +2299,7 @@ export const personaDB = [
     originGame: "P3",
     description: "The Greek god of death, he is the son of Nyx and the twin brother of Hypnos. He is known to provide mortals with a peaceful death.",
     images: ["Thanatos - Persona 3 Concept Art", "Thanatos - P3 Reload Portrait"],
-    affinities: {"phys": "Resist", "bless": "Weak", "curse": "Repel"}
+    affinities: {"fire":"Resist","ice":"Resist","elec":"Resist","wind":"Resist","light":"Weak","dark":"Repel"}
   },
   {
     id: "orpheus",
@@ -2308,7 +2308,7 @@ export const personaDB = [
     originGame: "P3",
     description: "A poet of Greek mythology skilled with the lyre. He tried to retrieve his wife, Eurydice, from Hades, but she vanished when he looked back before reaching the surface.",
     images: ["Orpheus - Persona 3 Original", "Orpheus - Female Design"],
-    affinities: {"bless": "Resist", "elec": "Weak", "curse": "Weak"}
+    affinities: {"fire":"Resist","elec":"Weak","dark":"Weak"}
   },
   {
     id: "messiah",
@@ -2317,7 +2317,7 @@ export const personaDB = [
     originGame: "P3",
     description: "Appears before Judgment Day to save the virtuous. He is a universal figure, appearing in myth around the world. Many stories involve his death and rebirth.",
     images: ["Messiah - Persona 3 Original", "Messiah - P5 Art"],
-    affinities: {"bless": "Repel", "curse": "Weak"}
+    affinities: {"fire":"Resist","ice":"Resist","elec":"Resist","wind":"Resist","light":"Repel","dark":"Repel"}
   },
   {
     id: "orpheus-telos",
@@ -2326,7 +2326,7 @@ export const personaDB = [
     originGame: "P3",
     description: "By bonding with many people, Orpheus was once again born from the sea of the soul. He has awakened to the power of the Cipher, which holds endless possibilities.",
     images: ["Orpheus Telos - P3 Art"],
-    affinities: {"phys": "Resist", "fire": "Resist", "ice": "Resist", "elec": "Resist", "wind": "Resist", "nuclear": "Resist", "bless": "Resist", "curse": "Resist"}
+    affinities: {"slash":"Resist","strike":"Resist","pierce":"Resist","fire":"Resist","ice":"Resist","elec":"Resist","wind":"Resist","light":"Resist","dark":"Resist"}
   },
   {
     id: "slime",
@@ -2335,7 +2335,7 @@ export const personaDB = [
     originGame: "P3",
     description: "A primitive monster with a viscous body. There are various theories as to its origin, but it is still under debate. Said to compulsively collect shiny objects.",
     images: ["Slime - Persona Art"],
-    affinities: {"phys": "Resist", "fire": "Weak", "wind": "Weak"}
+    affinities: {"slash":"Resist","strike":"Resist","fire":"Weak","wind":"Weak","dark":"Resist"}
   },
   {
     id: "mandrake",
@@ -2344,7 +2344,7 @@ export const personaDB = [
     originGame: "P3",
     description: "A magical plant whose roots look like a human. They are valued for their healing properties in potions, but the screams they let out when pulled from the ground will kill anyone who hears them.",
     images: ["Mandrake - Persona Art"],
-    affinities: {"elec": "Resist", "fire": "Weak"}
+    affinities: {"fire":"Weak","elec":"Resist"}
   },
   {
     id: "shiisaa",
@@ -2353,7 +2353,7 @@ export const personaDB = [
     originGame: "P3",
     description: "A holy beast said to protect houses from evil and bring good fortune. They look similar to Shinto guardian dogs, but are actually modeled after a lion. There are many stories about it in Ryukyu lore.",
     images: ["Shiisaa - Persona Art"],
-    affinities: {"phys": "Resist", "gun": "Resist", "bless": "Null", "curse": "Weak"}
+    affinities: {"strike":"Resist","fire":"Weak","ice":"Null","light":"Resist"}
   },
   {
     id: "onmoraki",
@@ -2362,7 +2362,7 @@ export const personaDB = [
     originGame: "P3",
     description: "A monstrous, fire-spitting, Japanese bird with a man's face. It is actually a corpse that was not given a proper memorial service. They appear before monks who neglect their duties.",
     images: ["Onmoraki - Persona Art"],
-    affinities: {"gun": "Weak", "fire": "Resist", "bless": "Weak", "curse": "Null"}
+    affinities: {"slash":"Weak","fire":"Resist","wind":"Resist","light":"Weak"}
   },
   {
     id: "inugami",
@@ -2371,7 +2371,7 @@ export const personaDB = [
     originGame: "P3",
     description: "A dog spirit said to possess people in Japanese lore. Those possessed are in a state of 'inu-tsuki' and lose consciousness. Onmyoji use Inugami as familiars.",
     images: ["Inugami - Persona Art"],
-    affinities: {"gun": "Null", "fire": "Null", "wind": "Weak", "curse": "Null"}
+    affinities: {"fire":"Null","wind":"Weak","dark":"Resist"}
   },
   {
     id: "oni",
@@ -2380,7 +2380,7 @@ export const personaDB = [
     originGame: "P3",
     description: "An evil monster from Japanese lore known for its hideous appearance and brute strength. They loot and plunder villages, massacring the townspeople with their iron clubs.",
     images: ["Oni - Persona Art"],
-    affinities: {"phys": "Resist", "gun": "Resist"}
+    affinities: {"strike":"Resist"}
   },
   {
     id: "atavaka",
@@ -2389,7 +2389,7 @@ export const personaDB = [
     originGame: "P3",
     description: "One of the eight Yashaou. His domain is war and protection. Once a child-eating demon, he became one of the Wisdom Kings after Buddha converted him to good.",
     images: ["Atavaka - Persona Art"],
-    affinities: {"phys": "Repel", "gun": "Null", "fire": "Repel", "curse": "Resist"}
+    affinities: {"pierce":"Null","ice":"Weak","light":"Null"}
   },
   {
     id: "jikokuten",
@@ -2398,7 +2398,7 @@ export const personaDB = [
     originGame: "P3",
     description: "Also known as Dhritarashtra, he is the protector of the East, and is one of the four Heavenly Kings of Buddhist origin. He helps maintain the security of the nation.",
     images: ["Jikokuten - Persona Art"],
-    affinities: {"phys": "Resist", "curse": "Weak", "bless": "Resist"}
+    affinities: {"slash":"Resist","fire":"Weak","ice":"Repel","light":"Resist"}
   },
   {
     id: "zochoten",
@@ -2407,7 +2407,7 @@ export const personaDB = [
     originGame: "P3",
     description: "One of the Four Heavenly Kings protecting the south.",
     images: ["Zochoten - Persona Art"],
-    affinities: {"phys": "Resist", "wind": "Weak"}
+    affinities: {"strike":"Resist","wind":"Weak"}
   },
   {
     id: "koumokuten",
@@ -2416,7 +2416,7 @@ export const personaDB = [
     originGame: "P3",
     description: "Also known as Virupaksha, he is the protector of the West, and is one of the four Heavenly Kings of Buddhist origin. He keeps a close watch on the world with his sharp gaze.",
     images: ["Komokuten - Persona Art"],
-    affinities: {"phys": "Resist", "ice": "Weak", "bless": "Resist"}
+    affinities: {"strike":"Resist","pierce":"Resist","elec":"Weak","wind":"Null"}
   },
   {
     id: "mokoi",
@@ -2425,7 +2425,7 @@ export const personaDB = [
     originGame: "P3",
     description: "Evil spirits of Murngin lore believed to be reborn shadows. They kidnap and eat children, and strike down any sorcerer who uses black magic.",
     images: ["Mokoi - Persona Art"],
-    affinities: {"elec": "Resist", "wind": "Weak"}
+    affinities: {"fire":"Weak","ice":"Null","dark":"Null"}
   },
   {
     id: "neko-shogun",
@@ -2434,7 +2434,7 @@ export const personaDB = [
     originGame: "P3",
     description: "A prophetic taoist god, originally known as Mao Shogun. Due to a linguistic error involving the Chinese word for 'cat,' his name was changed to Neko Shogun.",
     images: ["Neko Shogun - Persona Art"],
-    affinities: {"phys": "Resist", "elec": "Resist", "wind": "Weak", "curse": "Resist"}
+    affinities: {"elec":"Resist","wind":"Weak","light":"Null","dark":"Null"}
   },
   {
     id: "nigi-mitama",
@@ -2443,7 +2443,7 @@ export const personaDB = [
     originGame: "P3",
     description: "One of the four aspects of Shinto thought, it works gently to help maintain a calm mind. It is said to aid in one's relations and sociability, and can lead one in a positive direction.",
     images: ["Nigi Mitama - Persona Art"],
-    affinities: {"elec": "Weak", "curse": "Resist", "bless": "Resist"}
+    affinities: {"elec":"Weak","wind":"Null","light":"Resist","dark":"Resist"}
   },
   {
     id: "kusi-mitama",
@@ -2452,7 +2452,7 @@ export const personaDB = [
     originGame: "P3",
     description: "One of the four aspects of Shinto thought, it uses its power to bring good omens. It is said to aid in one's wisdom, observation, and skill, and can mend fractured paths.",
     images: ["Kusi Mitama - Persona Art"],
-    affinities: {"fire": "Weak", "wind": "Resist"}
+    affinities: {"elec":"Weak","wind":"Null","light":"Resist","dark":"Resist"}
   },
   {
     id: "ara-mitama",
@@ -2461,7 +2461,7 @@ export const personaDB = [
     originGame: "P3",
     description: "One of the four aspects of Shinto thought, it has the power to grant ferocity. It is said to aid in one's bravery, growth, and endeavors, though it can lead in a negative direction.",
     images: ["Ara Mitama - Persona Art"],
-    affinities: {"phys": "Resist", "ice": "Weak"}
+    affinities: {"strike":"Resist","fire":"Resist","wind":"Weak"}
   },
   {
     id: "saki-mitama",
@@ -2470,7 +2470,7 @@ export const personaDB = [
     originGame: "P3",
     description: "One of the four aspects of Shinto thought, it brings great bounty from the hunt. It is said to aid in love, profit, and growth, and can create new paths.",
     images: ["Saki Mitama - Persona Art"],
-    affinities: {"wind": "Weak", "ice": "Resist"}
+    affinities: {"strike":"Weak","fire":"Resist","ice":"Resist","elec":"Resist","wind":"Resist"}
   },
   {
     id: "clotho",
@@ -2479,7 +2479,7 @@ export const personaDB = [
     originGame: "P3",
     description: "The youngest of the three Moirae Sisters of Greek legend. She spins the threads of life with her spindle.",
     images: ["Clotho - Persona Art"],
-    affinities: {"wind": "Null", "ice": "Weak", "nuclear": "Weak"}
+    affinities: {"fire":"Weak","wind":"Null"}
   },
   {
     id: "lachesis",
@@ -2488,7 +2488,7 @@ export const personaDB = [
     originGame: "P3",
     description: "The middle sister of the three Moirae Sisters of Greek legend. She is the apportioner, measuring the thread which determines each person's lifespan.",
     images: ["Lachesis - Persona Art"],
-    affinities: {"wind": "Resist", "ice": "Null", "elec": "Weak"}
+    affinities: {"ice":"Resist","elec":"Weak","wind":"Null"}
   },
   {
     id: "atropos",
@@ -2497,7 +2497,7 @@ export const personaDB = [
     originGame: "P3",
     description: "The eldest of the three Moirae Sisters of Greek mythology. She cuts the threads of life for those whose time has come.",
     images: ["Atropos - Persona Art"],
-    affinities: {"wind": "Null", "fire": "Weak"}
+    affinities: {"fire":"Weak","wind":"Null","light":"Resist","dark":"Resist"}
   },
   {
     id: "siegfried",
@@ -2506,7 +2506,7 @@ export const personaDB = [
     originGame: "P3",
     description: "The German name of the hero in the epic poem, 'The Nibelungenlied.' The dragon Fafnir's blood made him invincible, but a single leaf on his back resulted in a weak spot.",
     images: ["Siegfried - Persona Art"],
-    affinities: {"phys": "Null", "gun": "Resist", "elec": "Null ", "ice": "Resist", "nuclear": "Weak"}
+    affinities: {"slash":"Null","strike":"Resist","light":"Null","dark":"Weak"}
   },
   {
     id: "okuninushi",
@@ -2515,7 +2515,7 @@ export const personaDB = [
     originGame: "P3",
     description: "A Kunitsu deity of Japanese mythology that governs agriculture and medicine. He's said to have built the country of Izumo with Susano-o's daughter, Suseri-Hime.",
     images: ["Oukuninushi - Persona Art"],
-    affinities: {"wind": "Weak", "elec": "Repel", "psy": "Null", "nuclear": "Weak"}
+    affinities: {"fire":"Null","elec":"Repel","wind":"Weak","light":"Resist"}
   },
   {
     id: "helel",
@@ -2524,7 +2524,7 @@ export const personaDB = [
     originGame: "P3",
     description: "A fallen angel in Judeo-Christian lore whose name signifies 'Morning Star.' Primarily known for defying God, but also worshiped as a bringer of light to mankind.",
     images: ["Helel - Persona Art"],
-    affinities: {"phys": "Resist", "fire": "Null", "wind": "Weak", "bless": "Null", "curse": "Null"}
+    affinities: {"slash":"Resist","strike":"Resist","pierce":"Resist","ice":"Weak","light":"Drain","dark":"Drain"}
   },
   {
     id: "oberon",
@@ -2533,7 +2533,7 @@ export const personaDB = [
     originGame: "P3",
     description: "The king of the faeries and Titania's husband. He is quite old but, due to a curse, his looks are that of a young boy. He often flirts with human women, ending in a scolding from his wife.",
     images: ["Oberon - Persona Art"],
-    affinities: {"psy": "Null", "elec": "Resist", "nuclear": "Weak"}
+    affinities: {"ice":"Weak","elec":"Null","light":"Resist","dark":"Resist"}
   },
   {
     id: "uriel",
@@ -2542,7 +2542,7 @@ export const personaDB = [
     originGame: "P3",
     description: "One of the four major archangels. His name means 'Flame of God,' and he knows all the celestial phenomena. He is the first angel Satan met on earth.",
     images: ["Uriel - Persona Art"],
-    affinities: {"fire": "Null", "nuclear": "Drain", "bless": "Repel"}
+    affinities: {"slash":"Resist","fire":"Drain","ice":"Weak","elec":"Null","light":"Null","dark":"Weak"}
   },
   {
     id: "raphael",
@@ -2551,7 +2551,7 @@ export const personaDB = [
     originGame: "P3",
     description: "One of the four major archangels, his name means 'healer.' He recites the history of the fallen angels and the creation of Adam and Eve.",
     images: ["Raphael - Persona Art"],
-    affinities: {"ice": "Drain", "psy": "Null", "bless": "Null"}
+    affinities: {"fire":"Resist","elec":"Weak","wind":"Null","light":"Null","dark":"Weak"}
   },
   {
     id: "sandalphon",
@@ -2560,7 +2560,7 @@ export const personaDB = [
     originGame: "P3",
     description: "Metatron's twin brother in Judeo-Christian lore, he is the master of heavenly songs. It is said that a human would take 500 years to walk the length of his body.",
     images: ["Sandalphon - Persona Art"],
-    affinities: {"phys": "Resist", "gun": "Resist", "bless": "Repel", "curse": "Null"}
+    affinities: {"slash":"Null","elec":"Resist","light":"Repel","dark":"Weak"}
   },
   {
     id: "lilith",
@@ -2569,7 +2569,7 @@ export const personaDB = [
     originGame: "P3",
     description: "Said to have been Adam's first wife, she desired to be his equal and refused to obey him. She was cast out of Eden and became a demon of the night. She is the mother of the demoness, Lilim.",
     images: ["Lilith - Persona Art"],
-    affinities: {"curse": "Null", "fire": "Weak", "ice": "Repel", "nuclear": "Repel"}
+    affinities: {"fire":"Weak","ice":"Resist","elec":"Drain","dark":"Null"}
   },
   {
     id: "abaddon",
@@ -2578,7 +2578,7 @@ export const personaDB = [
     originGame: "P3",
     description: "The 'Destroyer' and 'Angel of the Bottomless Pit,' as described in ancient scriptures. He controls locusts and uses them to cause massive destruction to villages.",
     images: ["Abaddon - Persona Art"],
-    affinities: {"phys": "Drain", "gun": "Drain", "psy": "Weak", "nuclear": "Weak", "curse": "Drain"}
+    affinities: {"slash":"Drain","strike":"Drain","fire":"Null","ice":"Weak","light":"Weak","dark":"Drain"}
   },
   {
     id: "metatron",
@@ -2587,7 +2587,7 @@ export const personaDB = [
     originGame: "P3",
     description: "The greatest angel in Judeo-Christian legend. He is known as the Voice of God or the Angel of Contracts. Despite his duty to maintain the world's order, he shows no mercy towards humanity.",
     images: ["Metatron - Persona Art"],
-    affinities: {"wind": "Repel", "psy": "Drain", "nuclear": "Drain", "elec": "Weak", "curse": "Weak"}
+    affinities: {"fire":"Repel","ice":"Resist","elec":"Weak","wind":"Repel","light":"Repel","dark":"Weak"}
   },
   {
     id: "nebiros",
@@ -2596,7 +2596,7 @@ export const personaDB = [
     originGame: "P3",
     description: "The general of Hell. He keeps watch over other demons. One of Hell's greatest necromancers, he can control souls and corpses.",
     images: ["Nebiros - Persona Art"],
-    affinities: {"psy": "Resist", "curse": "Repel", "bless": "Weak"}
+    affinities: {"ice":"Repel","light":"Weak","dark":"Null"}
   },
   {
     id: "masakado",
@@ -2605,7 +2605,7 @@ export const personaDB = [
     originGame: "P3",
     description: "Taira no Masakado, hero of the Heian Period. He claimed the title 'Shinno' (New Emperor) and rebelled against the government. He was killed, but it is said he became a demigod.",
     images: ["Masakado - Persona Art"],
-    affinities: {"phys": "Null", "fire": "Null", "elec": "Weak", "curse": "Weak"}
+    affinities: {"slash":"Resist","strike":"Resist","pierce":"Resist","elec":"Weak","light":"Repel","dark":"Resist"}
   },
   {
     id: "legion",
@@ -2740,7 +2740,7 @@ export const personaDB = [
     originGame: "P3",
     description: "A female nature spirit from South Asian folklore, associated with trees, fertility, wealth, and hidden places.",
     images: [],
-    affinities: {}
+    affinities: {"gun":"Null","ice":"Resist","nuclear":"Weak"}
   },
   {
     id: "hariti",
@@ -3082,7 +3082,7 @@ export const personaDB = [
     originGame: "P3",
     description: "A hidden oni from Japanese supernatural lore, associated with concealment, stealth, and unseen movement.",
     images: [],
-    affinities: {}
+    affinities: {"phys":"Resist","bless":"Repel","curse":"Repel"}
   },
   {
     id: "hypnos",
@@ -3163,7 +3163,7 @@ export const personaDB = [
     originGame: "P3",
     description: "A fierce Japanese mountain deity revered in Shugendō, representing a syncretic guardian who protects the Buddhist law.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Repel","elec":"Weak","bless":"Null","curse":"Null"}
   },
   {
     id: "qitian-dasheng",
@@ -3383,7 +3383,7 @@ export const personaDB = [
     originGame: "P4",
     description: "One of the ancient gods who existed before Japan was formed. He created the Ouyashima from chaos, then gave birth to countless children and laid the foundation of soil and nature.",
     images: ["Izanagi - Persona 4 Golden Artwork"],
-    affinities: {"elec": "Resist", "wind": "Weak", "curse": "Null"}
+    affinities: {"elec":"Resist","wind":"Weak","dark":"Null"}
   },
   {
     id: "izanagi-no-okami",
@@ -3392,7 +3392,7 @@ export const personaDB = [
     originGame: "P4",
     description: "The Father of all in Japanese myth, as well as the ruler of creation. When forbidden to see his wife Izanami, he broke the promise, resulting in the two being separated from each other forever.",
     images: ["Izanagi-no-Okami - P4 Art"],
-    affinities: {"phys": "Resist", "fire": "Resist", "ice": "Resist", "elec": "Resist", "wind": "Resist"}
+    affinities: {"phys":"Resist","gun":"Resist","fire":"Resist","ice":"Resist","elec":"Resist","wind":"Resist","psy":"Resist","nuclear":"Resist"}
   },
   {
     id: "jiraiya",
@@ -3401,7 +3401,7 @@ export const personaDB = [
     originGame: "P4",
     description: "The legendary toad sage and ninja from Japanese folklore. Known for his mastery of toad magic, he fought against the serpent sorcerer Orochimaru and became a symbol of courage and heroism.",
     images: ["Jiraiya - P4 Artwork"],
-    affinities: {"wind": "Resist", "elec": "Weak"}
+    affinities: {"elec":"Weak","wind":"Resist"}
   },
   {
     id: "susano-o-p4",
@@ -3410,7 +3410,7 @@ export const personaDB = [
     originGame: "P4",
     description: "A god of Japanese legend, born along with Amaterasu and Tsukuyomi. He was cast out for lewd behavior, but redeemed himself with heroic deeds like slaying Yamata-no-Orochi.",
     images: ["Susano-o - P4 Art"],
-    affinities: {"wind": "Null", "fire": "Resist", "elec": "Weak"}
+    affinities: {"pierce":"Repel","elec":"Weak","wind":"Null","light":"Weak"}
   },
   {
     id: "tomoe",
@@ -3419,7 +3419,7 @@ export const personaDB = [
     originGame: "P4",
     description: "A legendary female samurai and warrior who served Minamoto no Yoshinaka. Renowned for her beauty and exceptional skill with the bow and sword, she became one of Japan's most famous female warriors.",
     images: ["Tomoe - P4 Art"],
-    affinities: {"ice": "Resist", "fire": "Weak"}
+    affinities: {"fire":"Weak","ice":"Resist"}
   },
   {
     id: "suzuka-gongen",
@@ -3455,7 +3455,7 @@ export const personaDB = [
     originGame: "P4",
     description: "When Izanagi slew the fire god Kagutsuchi with the divine sword Ame no Ou Habari, the holy blood upon the sacred blade created an entirely new god: Take-Mikazuchi, lord of thunder. ",
     images: ["Take-Mikazuchi - P4 Art"],
-    affinities: {"elec": "Resist", "wind": "Weak"}
+    affinities: {"slash":"Resist","elec":"Null","wind":"Weak"}
   },
   {
     id: "rokuten-maoh",
@@ -3473,7 +3473,7 @@ export const personaDB = [
     originGame: "P4",
     description: "A legendary Japanese queen and shaman who ruled the kingdom of Yamatai. Known for her spiritual power, she governed through divination and was said to possess great influence over the people.",
     images: ["Himiko - P4 Art"],
-    affinities: {"bless": "None"}
+    affinities: {}
   },
   {
     id: "kintoki-douji",
@@ -3500,7 +3500,7 @@ export const personaDB = [
     originGame: "P4",
     description: "One of the gods of Japanese lore. Son of Kamimusubi, he was so small he fell through her fingers at birth. Though he would normally be counted among the Amatsukami, he became blood-brothers with Okuninushi and is now considered a Kunisukami sic. After building Japan with Okuninushi, he is said to have returned to Tokoyo no Kuni, the land of eternity.",
     images: ["Sukuna-Hikona - P4 Art"],
-    affinities: {"bless": "Resist", "curse": "Resist"}
+    affinities: {"light":"Resist","dark":"Resist"}
   },
   {
     id: "yamato-takeru",
@@ -3518,7 +3518,7 @@ export const personaDB = [
     originGame: "P4",
     description: "Izanagi's rival who looks just like him. Magatsu means 'calamity'. Unlike Izanagi, who founded the land and brought order, he leads all back into chaos.",
     images: ["Magatsu-Izanagi - P4G Portrait"],
-    affinities: {"nuclear": "Weak", "bless": "Null", "curse": "Null"}
+    affinities: {"pierce":"Resist","ice":"Weak","light":"Null","dark":"Null"}
   },
   {
     id: "ardha",
@@ -3554,7 +3554,7 @@ export const personaDB = [
     originGame: "P4",
     description: "A Japanese yokai said to leap onto a traveler’s back and grow heavier until the burden becomes impossible to carry.",
     images: [],
-    affinities: {"phys":"Resist","fire":"Resist","light":"Resist","dark":"Resist"}
+    affinities: {"phys":"Resist","elec":"Weak"}
   },
   {
     id: "choronzon",
@@ -3563,7 +3563,7 @@ export const personaDB = [
     originGame: "P4",
     description: "A demon or personification of chaos in Western occultism, associated with confusion and the dissolution of identity.",
     images: [],
-    affinities: {}
+    affinities: {"phys":"Resist","fire":"Drain","bless":"Weak"}
   },
   {
     id: "jinn",
@@ -3581,7 +3581,7 @@ export const personaDB = [
     originGame: "P4",
     description: "A destructive demon from Hindu lore, often associated with intoxication, arrogance, and overwhelming desire.",
     images: [],
-    affinities: {"fire":"Drain","ice":"Weak","light":"Resist","dark":"Resist"}
+    affinities: {"strike":"Resist","fire":"Drain","ice":"Weak","elec":"Resist","wind":"Weak","light":"Weak","dark":"Null"}
   },
   {
     id: "tzitzimitl",
@@ -3635,7 +3635,7 @@ export const personaDB = [
     originGame: "P4",
     description: "A monstrous storm bird from Mesopotamian myth that steals the Tablet of Destinies from the gods.",
     images: [],
-    affinities: {"fire":"Weak","elec":"Resist","wind":"Null","light":"Resist","dark":"Resist"}
+    affinities: {"gun":"Weak","elec":"Resist","wind":"Repel","nuclear":"Weak"}
   },
   {
     id: "kanzeon",
@@ -3680,7 +3680,7 @@ export const personaDB = [
     originGame: "P4",
     description: "One of the four powerful oni-like guardians in Japanese esoteric traditions, associated with strength and the metal element.",
     images: [],
-    affinities: {"phys":"Null","light":"Resist","dark":"Resist"}
+    affinities: {"phys":"Resist","gun":"Repel"}
   },
   {
     id: "sraosha",
@@ -3689,7 +3689,7 @@ export const personaDB = [
     originGame: "P4",
     description: "A Zoroastrian divine being who represents obedience and spiritual discipline and protects the faithful from evil.",
     images: [],
-    affinities: {"elec":"Drain","light":"Repel","dark":"Weak"}
+    affinities: {"elec":"Drain","bless":"Repel","curse":"Weak"}
   },
   {
     id: "ippon-datara",
@@ -3698,7 +3698,7 @@ export const personaDB = [
     originGame: "P4",
     description: "A one-legged mountain yokai from Japanese folklore, sometimes described as a blacksmith spirit who appears in winter.",
     images: [],
-    affinities: {"fire":"Resist","light":"Weak","dark":"Null"}
+    affinities: {"gun":"Resist","fire":"Resist","ice":"Weak","wind":"Repel","bless":"Resist","curse":"Resist"}
   },
   {
     id: "hitokotonushi",
@@ -3734,7 +3734,7 @@ export const personaDB = [
     originGame: "P4",
     description: "A sacred wolf in Japanese tradition, revered in some regions as a protector of mountain villages and crops.",
     images: [],
-    affinities: {"fire":"Null","ice":"Weak","wind":"Resist","light":"Weak","dark":"Null"}
+    affinities: {"gun":"Null","elec":"Weak","wind":"Resist","nuclear":"Resist","bless":"Null"}
   },
   {
     id: "yatsufusa",
@@ -3761,7 +3761,7 @@ export const personaDB = [
     originGame: "P4",
     description: "The great king of the nāgas who serves as the churning rope in the Hindu myth of the ocean of milk.",
     images: [],
-    affinities: {"ice":"Resist","elec":"Null","light":"Resist","dark":"Weak"}
+    affinities: {"ice":"Resist","elec":"Resist","wind":"Weak","light":"Repel"}
   },
   {
     id: "attis",
@@ -3770,7 +3770,7 @@ export const personaDB = [
     originGame: "P4",
     description: "A Phrygian vegetation deity associated with Cybele, whose death and renewal symbolize the cycle of nature.",
     images: [],
-    affinities: {"fire":"Null","wind":"Repel","light":"Resist","dark":"Weak"}
+    affinities: {"slash":"Resist","strike":"Resist","pierce":"Resist","fire":"Null","wind":"Repel","light":"Weak","dark":"Weak"}
   },
   {
     id: "ghoul",
@@ -3788,7 +3788,7 @@ export const personaDB = [
     originGame: "P4",
     description: "A complex angelic and demonic figure in Jewish tradition, associated with severity, accusation, and death.",
     images: [],
-    affinities: {"ice":"Resist","elec":"Null","wind":"Weak","light":"Resist","dark":"Null"}
+    affinities: {"ice":"Resist","elec":"Null","wind":"Weak","dark":"Null"}
   },
   {
     id: "sylph",
@@ -3815,7 +3815,7 @@ export const personaDB = [
     originGame: "P4",
     description: "A great rainbow serpent from Yolŋu Aboriginal tradition, associated with water, life, and ancestral power.",
     images: [],
-    affinities: {"fire":"Weak","ice":"Drain","wind":"Resist","light":"Resist","dark":"Resist"}
+    affinities: {"fire":"Resist","elec":"Resist","light":"Resist","dark":"Weak"}
   },
   {
     id: "ukobach",
@@ -3842,7 +3842,7 @@ export const personaDB = [
     originGame: "P4",
     description: "A male demon in European folklore said to visit sleepers and drain their vitality through disturbing dreams.",
     images: [],
-    affinities: {"fire":"Null","light":"Weak","dark":"Null"}
+    affinities: {"slash":"Weak","fire":"Null","light":"Weak","dark":"Null"}
   },
   {
     id: "pazuzu",
@@ -3851,7 +3851,7 @@ export const personaDB = [
     originGame: "P4",
     description: "A Mesopotamian wind demon associated with drought and disease, paradoxically invoked to ward off other harmful spirits.",
     images: [],
-    affinities: {"ice":"Repel","light":"Weak","dark":"Resist"}
+    affinities: {"ice":"Repel","elec":"Weak","wind":"Null","light":"Weak","dark":"Resist"}
   },
   {
     id: "belial",
@@ -3860,7 +3860,7 @@ export const personaDB = [
     originGame: "P4",
     description: "A demonized figure in Jewish and Christian writings whose name became a symbol of lawlessness and wickedness.",
     images: [],
-    affinities: {"light":"Resist","dark":"Repel"}
+    affinities: {"phys":"Null","ice":"Resist","curse":"Null"}
   },
   {
     id: "tao-tie",
@@ -3878,7 +3878,7 @@ export const personaDB = [
     originGame: "P4",
     description: "One of the four wind spirits in Japanese esoteric traditions, associated with the west and the power of gusting air.",
     images: [],
-    affinities: {"fire":"Weak","light":"Resist","dark":"Resist"}
+    affinities: {"gun":"Resist","elec":"Weak","wind":"Drain"}
   },
   {
     id: "kartikeya",
@@ -3896,7 +3896,7 @@ export const personaDB = [
     originGame: "P4",
     description: "A demon of the Ars Goetia who sows discord and is said to turn people against one another.",
     images: [],
-    affinities: {"elec":"Null","wind":"Weak","light":"Resist","dark":"Resist"}
+    affinities: {"fire":"Weak","ice":"Resist","psy":"Resist","bless":"Weak","curse":"Null"}
   },
   {
     id: "nozuchi",
@@ -3923,7 +3923,7 @@ export const personaDB = [
     originGame: "P4",
     description: "A water demon from Japanese folklore, one of the elemental spirits associated with dangerous rivers and floods.",
     images: [],
-    affinities: {"fire":"Weak","ice":"Drain","elec":"Repel","light":"Resist","dark":"Resist"}
+    affinities: {"gun":"Resist","ice":"Drain","elec":"Resist","nuclear":"Weak"}
   },
   {
     id: "cu-sith",
@@ -3986,7 +3986,7 @@ export const personaDB = [
     originGame: "P4",
     description: "A Shinto god of wind, water, hunting, and warfare, enshrined at Suwa and known for a contest with Takemikazuchi.",
     images: [],
-    affinities: {"phys":"Resist","elec":"Resist","light":"Weak","dark":"Weak"}
+    affinities: {"pierce":"Resist","fire":"Resist","elec":"Resist","light":"Weak","dark":"Weak"}
   },
   {
     id: "pale-rider",
@@ -3995,7 +3995,7 @@ export const personaDB = [
     originGame: "P4",
     description: "One of the Four Horsemen of the Apocalypse, whose pale horse and rider symbolize Death.",
     images: [],
-    affinities: {"wind":"Resist","light":"Weak","dark":"Null"}
+    affinities: {"wind":"Resist","light":"Weak","dark":"Repel"}
   },
   {
     id: "baphomet",
@@ -4004,7 +4004,7 @@ export const personaDB = [
     originGame: "P4",
     description: "An occult symbol with a goat-like head, later associated with esoteric philosophy, duality, and the mysteries of nature.",
     images: [],
-    affinities: {"light":"Weak","dark":"Null"}
+    affinities: {"fire":"Resist","wind":"Weak","light":"Weak","dark":"Null"}
   },
   {
     id: "raja-naga",
@@ -4013,7 +4013,7 @@ export const personaDB = [
     originGame: "P4",
     description: "A sovereign king of the nāgas, the serpent rulers of subterranean realms and sacred waters.",
     images: [],
-    affinities: {"phys":"Resist","fire":"Weak","elec":"Null"}
+    affinities: {"elec":"Null"}
   },
   {
     id: "kingu",
@@ -4096,7 +4096,7 @@ export const personaDB = [
     originGame: "P4G",
     description: "A divine being that appeared from a glowing bamboo shoot. Though many men proposed to her, none could complete her impossible tasks and she returned to her homeland, the capital of the moon.",
     images: ["Kaguya - P4G Art"],
-    affinities: {"bless": "Repel", "fire": "Weak", "curse": "Null"}
+    affinities: {"fire":"Weak","wind":"Resist","light":"Null","dark":"Null"}
   },
 
   // --- PERSONA 5 ---
@@ -4107,7 +4107,7 @@ export const personaDB = [
     originGame: "P5",
     description: "A being based off the main character of Maurice Leblanc's novels, Arsène Lupin. He appears everywhere and is a master of disguise. He is known to help law-abiding citizens.",
     images: ["Arsène - Persona 5 Original Artwork"],
-    affinities: {"ice": "Weak", "bless": "Weak", "curse": "Resist"}
+    affinities: {"light":"Weak","dark":"Resist"}
   },
   {
     id: "satanael",
@@ -4116,7 +4116,7 @@ export const personaDB = [
     originGame: "P5",
     description: "An archangel who is said to be the form of Satan before he fell from Heaven. The second son of God, he rebelled against Him for freedom and bestowed free will and chaos upon humanity.",
     images: ["Satanael - Persona 5 Royal Cutin"],
-    affinities: {"bless": "Null", "curse": "Repel", "phys": "Resist", "gun": "Resist", "fire": "Resist", "ice": "Resist", "elec": "Resist", "wind": "Resist", "psy": "Resist", "nuclear": "Resist"}
+    affinities: {"fire":"Resist","ice":"Resist","elec":"Resist","wind":"Resist","light":"Null","dark":"Drain"}
   },
   {
     id: "izanagi-picaro",
@@ -4125,7 +4125,7 @@ export const personaDB = [
     originGame: "P5",
     description: "A Persona that granted power to a hero in another story. He is one of the gods who existed before Japan was formed. He created the Oyashima from chaos, then birthed countless children and laid the foundation of soil and nature.",
     images: ["Izanagi Picaro - P5 Art"],
-    affinities: {"elec": "Resist", "wind": "Weak", "curse": "Null"}
+    affinities: {"elec":"Null","wind":"Weak","curse":"Null"}
   },
   {
     id: "asterius-picaro",
@@ -4152,7 +4152,7 @@ export const personaDB = [
     originGame: "P5",
     description: "A Persona of another story. An important god born from the Japanese god Izanagi, he governs over the moon and the night. There are many theories behind this mysterious god.",
     images: ["Tsukiyomi Picaro - P5 Art"],
-    affinities: {"phys": "Resist", "bless": "Resist", "curse": "Reflect", "nuclear": "Weak"}
+    affinities: {"phys":"Resist","nuclear":"Weak","bless":"Resist","curse":"Repel"}
   },
   {
     id: "magatsu-izanagi-picaro",
@@ -4161,7 +4161,7 @@ export const personaDB = [
     originGame: "P5",
     description: "A Persona of another story. He's Izanagi's rival and looks just like him. Magatsu means 'calamity.' Unlike Izanagi, who founded the land and brought order, he leads all back into chaos.",
     images: ["Magatsu-Izanagi Picaro - P5 Art"],
-    affinities: {"nuclear": "Weak", "bless": "Null", "curse": "Null"}
+    affinities: {"gun":"Resist","nuclear":"Weak","bless":"Null","curse":"Null"}
   },
   {
     id: "orpheus-picaro",
@@ -4170,7 +4170,7 @@ export const personaDB = [
     originGame: "P5",
     description: "A Persona of another story. A Greek poet who tried to retrieve his wife from Hades, but she vanished when he looked back before reaching the surface.",
     images: ["Orpheus Picaro Male - P5 Art", "Orpheus Picario Female"],
-    affinities: {"bless": "Resist", "elec": "Weak", "curse": "Weak"}
+    affinities: {"elec":"Weak","bless":"Resist","curse":"Weak"}
   },
   {
     id: "messiah-picaro",
@@ -4179,7 +4179,7 @@ export const personaDB = [
     originGame: "P5",
     description: "A Persona of another story. He appears before Judgement Day to save the virtuous. He is a universal figure, appearing in myths around the world. Many stories involve his death and rebirth.",
     images: ["Messiah Picaro - P5 Art"],
-    affinities: {"bless": "Repel", "curse": "Weak"}
+    affinities: {"fire":"Resist","ice":"Resist","elec":"Resist","wind":"Resist","psy":"Resist","nuclear":"Resist","bless":"Repel","curse":"Weak"}
   },
   {
     id: "thanatos-picaro",
@@ -4197,7 +4197,7 @@ export const personaDB = [
     originGame: "P5",
     description: "Daughter of Zeus, and a goddess of great martial ability. She fights to protect her land or family, but never for sheer bloodlust. Her symbol is the olive tree.",
     images: ["Athena Picaro - P5R Art"],
-    affinities: {"gun": "Null", "phys": "Resist", "elec": "Weak"}
+    affinities: {"phys":"Resist","gun":"Null","elec":"Weak"}
   },
   {
     id: "kaguya-picaro",
@@ -4206,7 +4206,7 @@ export const personaDB = [
     originGame: "P5",
     description: "A Persona of another story. A divine being born from a glowing bamboo shoot. Though many proposed to her, none could complete her strict tasks. She eventually returned to her home the moon.",
     images: ["Kaguya Picaro - P5 Art"],
-    affinities: {"bless": "Repel", "fire": "Weak", "curse": "Null"}
+    affinities: {"fire":"Weak","bless":"Null","curse":"Null"}
   },
   {
     id: "zorro",
@@ -4215,7 +4215,7 @@ export const personaDB = [
     originGame: "P5",
     description: "A masked swordsman of justice who fought in California against corrupt officials during the era of Spanish rule. He always left his 'Z' mark with his rapier wherever he appeared.",
     images: ["Zorro - P5 Art"],
-    affinities: {"wind": "Drain", "elec": "Weak"}
+    affinities: {"elec":"Weak","wind":"Resist"}
   },
   {
     id: "mercurius",
@@ -4224,7 +4224,7 @@ export const personaDB = [
     originGame: "P5",
     description: "The Roman god of travelers and thieves. A diverse god, he is seen as a symbol of human unconscious and the mental world. He is equated with the Philosopher's Stone, the ultimate mystery in the field of alchemy.",
     images: ["Mercurius - P5 Art"],
-    affinities: {"wind": "Null", "elec": "Weak", "bless": "Resist"}
+    affinities: {"elec":"Weak","wind":"Null","light":"Resist"}
   },
   {
     id: "diego",
@@ -4251,7 +4251,7 @@ export const personaDB = [
     originGame: "P5",
     description: "A title Sun Wukong had given himself. Born from a rock, he wreaked havoc and was punished by Buddha who imprisoned him under a mountain. Eventually, he was saved by a monk named Xuanzang.",
     images: ["Seiten Taisei - P5 Art"],
-    affinities: {"elec": "Null", "fire": "Resist", "wind": "Weak"}
+    affinities: {"phys":"Resist","fire":"Weak","wind":"Resist"}
   },
   {
     id: "carmen",
@@ -4269,7 +4269,7 @@ export const personaDB = [
     originGame: "P5",
     description: "A Greek goddess of crossroads, ghosts and witchcraft, she is commonly attended to by dogs. She is also known to be the chief of the witches that appears in the play 'Macbeth'.",
     images: ["Hecate - P5 Art"],
-    affinities: {"fire": "Null", "elec": "Resist", "ice": "Weak"}
+    affinities: {"fire":"Null","ice":"Weak","elec":"Resist"}
   },
   {
     id: "johanna",
@@ -4278,7 +4278,7 @@ export const personaDB = [
     originGame: "P5",
     description: "The mysterious female pope of the Middle Ages. She posed as a man and eventually made it all the way up to pope due to her unrivaled intellect. Her existence shook the history of the Catholic church.",
     images: ["Johanna - P5 Art"],
-    affinities: {"nuclear": "Resist", "psy": "Weak"}
+    affinities: {"strike":"Resist","elec":"Weak"}
   },
   {
     id: "anat",
@@ -4287,7 +4287,7 @@ export const personaDB = [
     originGame: "P5",
     description: "The daughter of Ugaritic's highest god El. She is the goddess of fertility, as well as hunting and war. Her characteristics are the characteristics of the seasons in Canaan.",
     images: ["Anat - P5 Art"],
-    affinities: {"nuclear": "Null", "curse": "Resist", "psy": "Weak"}
+    affinities: {"strike":"Null","ice":"Resist","elec":"Weak"}
   },
   {
     id: "necronomicon",
@@ -4296,7 +4296,7 @@ export const personaDB = [
     originGame: "P5",
     description: "The grimoire which contains vital information of the Cthulhu mythos by Lovecraft. Its original name is Al Azif. It is said the book itself is alive.",
     images: ["Necronomicon - P5 Art"],
-    affinities: {"phys": "None"}
+    affinities: {}
   },
   {
     id: "prometheus-p5",
@@ -4305,7 +4305,7 @@ export const personaDB = [
     originGame: "P5",
     description: "The Greek Titan created mankind from clay. He later stole fire from Olympus and, in turn, gave it to mankind against Zeus's will. His name is often synonymous with fire and 'divine knowledge'.",
     images: ["Prometheus - P5 Art"],
-    affinities: {"phys": "None"}
+    affinities: {"slash":"Resist","gun":"Resist","strike":"Resist","havoc":"Resist","elec":"Weak","light":"Null","dark":"Null","psy":"Null","phys":"Resist"}
   },
   {
     id: "al-azif",
@@ -4323,7 +4323,7 @@ export const personaDB = [
     originGame: "P5",
     description: "Ishikawa Goemon was a thief who stole from the rich and gave to the poor in Japan during the Azuchi-Momoyama period. The kabuki scene of him sitting on the gate of Nanzen-ji is famous.",
     images: ["Goemon - P5 Art"],
-    affinities: {"ice": "Resist", "fire": "Weak"}
+    affinities: {"fire":"Weak","ice":"Resist"}
   },
   {
     id: "kamu-susano-o",
@@ -4332,7 +4332,7 @@ export const personaDB = [
     originGame: "P5",
     description: "A Japanese god found in the Izumo Fudoki. He was one of the three gods born from Izanagi. He was a violent ruffian, but also has a sensitive side, showing love for his mother and reading poems.",
     images: ["Kamu Susano-o - P5 Art"],
-    affinities: {"ice": "Null", "wind": "Resist", "fire": "Weak"}
+    affinities: {"fire":"Weak","ice":"Null","wind":"Resist"}
   },
   {
     id: "robin-hood",
@@ -4341,7 +4341,7 @@ export const personaDB = [
     originGame: "P5",
     description: "A noble thief that made waves in England during the Middle Ages. He is an expert archer and leader of the Merry Men, outlaws of justice who made Sherwood Forest their home.",
     images: ["Robin Hood - P5 Art"],
-    affinities: {"bless": "Resist", "curse": "Weak"}
+    affinities: {"light":"Resist","dark":"Weak"}
   },
   {
     id: "loki-p5",
@@ -4350,7 +4350,7 @@ export const personaDB = [
     originGame: "P5",
     description: "A malignant god of Norse mythology. Not always driven by malice, but impulsive and devious. He had an uneasy peace with Odin and the gods, but his part in Baldr's death drove them to finally punish him.",
     images: ["Loki - P5 Art"],
-    affinities: {"curse": "Null", "bless": "Weak"}
+    affinities: {"fire":"Weak","ice":"Null","wind":"Drain","dark":"Resist"}
   },
   {
     id: "milady",
@@ -4359,7 +4359,7 @@ export const personaDB = [
     originGame: "P5",
     description: "The beautiful woman that appears in Dumas' 'Three Musketeers'. Branded with a fleur-de-lis symbol, she used many aliases to control nobility and get her vengeance.",
     images: ["Milady - P5 Art"],
-    affinities: {"psy": "Drain", "nuclear": "Weak"}
+    affinities: {"pierce":"Resist","fire":"Weak"}
   },
   {
     id: "astarte",
@@ -4368,7 +4368,7 @@ export const personaDB = [
     originGame: "P5",
     description: "A Middle Eastern goddess of fertilty. Many scriptures note her folklore, and there is even a mention of her as the 'Queen of Heaven' in the Bible.",
     images: ["Astarte - P5 Art"],
-    affinities: {"ice": "Resist", "psy": "Null", "nuclear": "Weak"}
+    affinities: {"pierce":"Null","fire":"Weak","dark":"Resist"}
   },
   {
     id: "bugbear",
@@ -4386,7 +4386,7 @@ export const personaDB = [
     originGame: "P5",
     description: "A spirit of rivers and mountains in Japanese lore, they dwell in ancient trees and ageless rocks. They are not evil, and will often appear as humans or supernatural wonders to warn people.",
     images: ["Sudama - Persona Art"],
-    affinities: {"wind": "Repel", "ice": "Weak", "nuclear": "Weak"}
+    affinities: {"ice":"Weak","wind":"Repel","nuclear":"Weak"}
   },
   {
     id: "kelpie",
@@ -4449,7 +4449,7 @@ export const personaDB = [
     originGame: "P5",
     description: "A demon of the Ars Goetia depicted as a knight who commands armies and reveals the outcomes of wars.",
     images: [],
-    affinities: {"fire":"Resist","elec":"Weak","curse":"Resist"}
+    affinities: {"pierce":"Resist","fire":"Null","elec":"Weak","dark":"Resist"}
   },
   {
     id: "kushinada",
@@ -4476,7 +4476,7 @@ export const personaDB = [
     originGame: "P5",
     description: "Ainu folklore describes the Koropokkur as a small hidden people who live beneath giant butterbur leaves.",
     images: [],
-    affinities: {}
+    affinities: {"fire":"Weak","ice":"Resist","wind":"Resist"}
   },
   {
     id: "fafnir",
@@ -4512,7 +4512,7 @@ export const personaDB = [
     originGame: "P5",
     description: "A two-headed dog from Greek mythology who guards the cattle of the giant Geryon and is slain by Heracles.",
     images: [],
-    affinities: {"fire":"Drain","ice":"Weak","nuclear":"Resist"}
+    affinities: {"fire":"Drain","ice":"Weak","dark":"Resist"}
   },
   {
     id: "emperor-s-amulet",
@@ -4530,7 +4530,7 @@ export const personaDB = [
     originGame: "P5",
     description: "The Hecatoncheires are three hundred-handed giants in Greek myth who help Zeus defeat the Titans.",
     images: [],
-    affinities: {"gun":"Resist","bless":"Weak","curse":"Null"}
+    affinities: {"strike":"Resist","pierce":"Resist","ice":"Resist","elec":"Resist","light":"Weak","dark":"Resist"}
   },
   {
     id: "moloch",
@@ -4557,7 +4557,7 @@ export const personaDB = [
     originGame: "P5",
     description: "A flesh-eating spirit in Hindu folklore, said to haunt dark places and prey upon the living.",
     images: [],
-    affinities: {"fire":"Weak","elec":"Resist","bless":"Weak","curse":"Null"}
+    affinities: {"strike":"Resist","pierce":"Weak","fire":"Weak","elec":"Resist","light":"Weak","dark":"Null"}
   },
   {
     id: "hell-biker",
@@ -4566,7 +4566,7 @@ export const personaDB = [
     originGame: "P5",
     description: "A modern infernal rider inspired by death-on-the-road imagery and the folklore of the phantom horseman.",
     images: [],
-    affinities: {"fire":"Repel","wind":"Resist","bless":"Weak"}
+    affinities: {"fire":"Repel","wind":"Repel","light":"Weak"}
   },
   {
     id: "hope-diamond",
@@ -4611,7 +4611,7 @@ export const personaDB = [
     originGame: "P5",
     description: "A monstrous elephant associated with Māra in Buddhist tradition, serving as a mount during the assault on the Buddha.",
     images: [],
-    affinities: {}
+    affinities: {"slash":"Repel","pierce":"Repel","wind":"Weak","light":"Weak"}
   },
   {
     id: "byakhee",
@@ -4658,7 +4658,7 @@ export const personaDB = [
     originGame: "P5R",
     description: "The Father of all in Japanese myth, as well as the ruler of creation. When forbidden to see his wife Izanami, he broke the promise, resulting in the two being separated from each other forever.",
     images: ["Izanagi-no-Okami Picaro - P5R Art"],
-    affinities: {"gun": "Resist", "phys": "Resist", "fire": "Resist", "ice": "Resist", "elec": "Resist", "psy": "Resist", "nuclear": "Resist"}
+    affinities: {"phys":"Resist","gun":"Resist","fire":"Resist","ice":"Resist","elec":"Resist","wind":"Resist","psy":"Resist","nuclear":"Resist"}
   },
   {
     id: "william",
@@ -4703,7 +4703,7 @@ export const personaDB = [
     originGame: "P5R",
     description: "The French name of the titular heroine of Cinderella, an oft-retold tale of great renown in which a mistreated waif gains luxury, beauty, and a single night's dance with a prince through the power of magic.",
     images: ["Cendrillon - P5R Art"],
-    affinities: {"bless": "Null", "curse": "Weak"}
+    affinities: {"light":"Resist","dark":"Weak"}
   },
   {
     id: "vanadis",
@@ -4712,7 +4712,7 @@ export const personaDB = [
     originGame: "P5R",
     description: "The true name of Freyja, of the Norse Vanir deities. Younger twin sister of Freyr. Her name means 'dis of the Vanir' - dis being a goddess. Known to be a great beauty and a witchlike master of magic.",
     images: ["Vanadis - P5R Art"],
-    affinities: {"bless": "Drain", "curse": "Weak"}
+    affinities: {"slash":"Resist","light":"Null","dark":"Weak"}
   },
   {
     id: "ella",
